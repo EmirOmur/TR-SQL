@@ -1,0 +1,8 @@
+<PYTHON> -u <REPO>\scripts\ts_eval_safe.py --cache <REPO>\results\ts_eval_exec_cache.sqlite --timeouts <REPO>\results\ts_eval_spider500\eval_EX_tr.log.timeouts.csv --gold <REPO>\results\ts_eval_spider500\gold.sql --pred <REPO>\results\ts_eval_spider500\pred_tr.sql --db <REPO>\data\spider\database --table <REPO>\data\spider\tables.json --etype exec
+
+                     easy                 medium               hard                 extra                all                 
+count                115                  225                  78                   82                   500                 
+=====================   EXECUTION ACCURACY     =====================
+execution            0.730                0.644                0.603                0.366                0.612               
+
+[ts_eval_safe] query timeout 60s; cache hits 1000, executions 0

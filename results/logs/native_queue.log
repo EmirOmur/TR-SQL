@@ -1,0 +1,69 @@
+[2026-12-15 22:46:48] native queue started (waiting for GPU jobs to finish and for native databases)
+[2026-12-16 02:19:59] starting: native databases present, no other inference job running
+{
+  "summary": {
+    "native_200": {
+      "n": 200,
+      "execution_status": {
+        "SUCCESS": 200
+      },
+      "empty_results": 1,
+      "flags": {
+        "empty_result_needs_inspection": 1,
+        "question_asks_count_but_sql_has_no_count_or_sum": 16
+      },
+      "static_parse_failures": 0
+    }
+  },
+  "unavailable_databases": []
+}
+{
+ "spider_500": {
+  "exactly_500_unique": true,
+  "en_and_tr_present": true,
+  "gold_sql_present": true,
+  "databases_exist": true,
+  "gold_sql_unchanged_vs_spider_dev": true,
+  "difficulty_labels_consistent_with_official_evaluator": true,
+  "difficulty_distribution_matches_expected": true,
+  "human_verification_metadata_present": true,
+  "utf8_no_mojibake": true,
+  "all_gold_sql_execute": true
+ },
+ "native_200": {
+  "exactly_200_unique": true,
+  "gold_sql_present": true,
+  "gold_sql_parses_statically": true,
+  "3_to_4_schemas": true,
+  "databases_exist": true,
+  "questions_look_turkish": true,
+  "no_encoding_issues": true,
+  "gold_sql_executed": true,
+  "second_verifier_recorded": true
+ },
+ "spider_gold": {
+  "SUCCESS": 500
+ },
+ "native_gold": {
+  "SUCCESS": 200
+ },
+ "difficulty_mismatches": 0,
+ "full_dev_hardness": {
+  "easy": 248,
+  "medium": 446,
+  "hard": 174,
+  "extra": 166
+ }
+}
+2026-12-16 02:20:09,757 INFO trsql.runner: run exp3_native__native_200__tr__zero_shot__qwen25_coder_7b__c839c83713: 200 total, 0 already done, 200 to do
+2026-12-16 02:20:11,843 ERROR root: run failed (qwen25_coder_7b/zero_shot/native_200/tr): HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/tags (Caused by NewConnectionError("HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10048] Normal olarak her yuva adresi (iletişim kuralı/ağ adresi/bağlantı noktası) için yalnızca bir kullanıma izin veriliyor"))
+[
+  {
+    "model": "qwen25_coder_7b",
+    "method": "zero_shot",
+    "dataset": "native_200",
+    "language": "tr",
+    "error": "ConnectionError: HTTPConnectionPool(host='localhost', port=11434): Max retries exceeded with url: /api/tags (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=11434): Failed to establish a new connection: [WinError 10048] Normal olarak her yuva adresi (iletişim kuralı/ağ adresi/bağlantı noktası) için yalnızca bir kullanıma izin veriliyor\"))"
+  }
+]
+[2026-12-16 02:20:11] native evaluation finished with exit code 0

@@ -1,0 +1,83 @@
+{
+  "reviewer": "Muhammed Emir Ömür",
+  "date": "2026-12-16",
+  "source": "Review instructions and approvals given by the reviewer in the project chat on 2026-12-16. Final approval for tr_017, tr_042 and tr_045 given by the reviewer on 2026-12-16 after the verification queries in reports/native_review_checks.md; no PENDING items remain.",
+  "decisions": {
+    "tr_013": {
+      "decision": "APPROVE (keep as is)",
+      "comment": "Count unchanged (8); only the internal announcement id changed (14 -> 10)."
+    },
+    "tr_017": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Validation (reports/native_review_checks.md): 0 announcements affect zero routes; 31 announcements, 31 with >= 1 line, 0 links to unknown routes. Gold SQL unchanged in v1.1. Final human approval given by Muhammed Emir Ömür on 2026-12-16; existing v1.1 gold SQL retained."
+    },
+    "tr_029": {
+      "decision": "REVISE (versioned v1.1)",
+      "comment": "Approved by the reviewer 2026-12-16 ('Yes, apply v1.1'). KARAYA and KARYA are the same stop (reports/native_review_checks.md). v1.1 question: 'Karya durağı duyurusundan etkilenen hatların başlangıç noktalarını listele.'; gold filter LIKE '%KARYA%' (16 rows, identical to the authoring-time result). Applied by scripts/make_native_v1_1.py; v1.0 archived in data/turkish/versions/native_200_v1.0/. Item re-inferred (run exp3_native_v11_tr029): incorrect (model filter '%Karya durağı%' does not match 'KARYA DURAĞIMIZA' because SQLite LIKE does not fold ğ/Ğ). In v1.0 the item was scored correct only because both results were empty."
+    },
+    "tr_032": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Reviewer instruction 2026-12-16: preserve the name-based gold SQL if it correctly represents the question. Verified: 'TINAZTEPE - LOZAN MEYDANI' is route 470 (unique name), matching the question; the authoring hint used route 34 ('ESENTEPE - GÜMRÜK'), so its recorded result does not apply to this gold query. Gold unchanged; source-data drift noted."
+    },
+    "tr_036": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Source-data drift (announcement list republished)."
+    },
+    "tr_039": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Source-data drift (announcement list republished)."
+    },
+    "tr_042": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Reviewer instruction 2026-12-16: preserve the existing gold SQL in v1.1 and document the ambiguity of time-dependent ring services. Gold SQL kept unchanged in v1.1 (9 lines: 327, 532-537, 598, 651; 651 'OTOGAR - YILDIZEVLER' is a ring route, 'ring hat' in lower case). Documented ambiguity: route 566 'EVKA 4 - BORNOVA METRO' operates as a ring only 06:00-09:00 ('Hattımız 06:00 - 09:00 saatleri arasında ring yapmaktadır.'), is affected by an announcement, and is NOT counted by the gold pattern. Final human approval given by Muhammed Emir Ömür on 2026-12-16; existing v1.1 gold SQL retained. Interpretation preserved: 'ring line' = a route whose description marks it as a ring service; time-dependent ring operation (route 566, 06:00-09:00) is not counted and is reported as a limitation."
+    },
+    "tr_045": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Validation (reports/native_review_checks.md): gidiş_son_sefer has 359 HH:MM values, 89 NULL, 0 empty strings, 0 other formats; NULLs are not counted; gold count 88 = strict HH:MM-validated count 88. Gold SQL unchanged in v1.1. Final human approval given by Muhammed Emir Ömür on 2026-12-16; existing v1.1 gold SQL retained."
+    },
+    "tr_048": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Source-data drift (stop list republished)."
+    },
+    "tr_054": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Source-data drift (stop list republished)."
+    },
+    "tr_055": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Source-data drift (stop list republished)."
+    },
+    "tr_062": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Source-data drift (announcement list republished)."
+    },
+    "tr_063": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Source-data drift (stop list republished)."
+    },
+    "tr_065": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Source-data drift (announcement list republished; KARAYA -> KARYA spelling)."
+    },
+    "tr_066": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Source-data drift (stop list republished)."
+    },
+    "tr_086": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Source-data drift (one pharmacy added)."
+    },
+    "tr_113": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Source-data drift (one pharmacy added)."
+    },
+    "tr_120": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Source-data drift (one pharmacy added)."
+    },
+    "tr_124": {
+      "decision": "APPROVE WITH NOTE",
+      "comment": "Source-data drift (one pharmacy added)."
+    }
+  }
+}

@@ -1,0 +1,3880 @@
+{
+  "spider_500": {
+    "n_records": 500,
+    "issues": [
+      {
+        "id": "spider_dev_0009",
+        "severity": "warning",
+        "issue": "whitespace_question_en",
+        "detail": "'What are  the different countries with singers above age 20?'"
+      },
+      {
+        "id": "spider_dev_0190",
+        "severity": "warning",
+        "issue": "whitespace_question_en",
+        "detail": "'Return the number of  airports.'"
+      },
+      {
+        "id": "spider_dev_0045",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0046",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0048",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0051",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0052",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0055",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0057",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0058",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0059",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0060",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0061",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0062",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0065",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0067",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0069",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0070",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0071",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0072",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0073",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0074",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0075",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0077",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0080",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0081",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0082",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0083",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0087",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0093",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0094",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0095",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0096",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0099",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0100",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0102",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0103",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0104",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0105",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0106",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0108",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0109",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0110",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0111",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0112",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0114",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0117",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0118",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0122",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0123",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0127",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0128",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0130",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0131",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0133",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0134",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0135",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0137",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0141",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0142",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0143",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0146",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0151",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0152",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0156",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0158",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0159",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0161",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0163",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0165",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0166",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0167",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0168",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0169",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0170",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0175",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0178",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0181",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0182",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0183",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0187",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0190",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0194",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0196",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0197",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0203",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0204",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0205",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0208",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0209",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0214",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0215",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0216",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0217",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0218",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0219",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0220",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0222",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0223",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0224",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0225",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0227",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0228",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0230",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0233",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0234",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0235",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0238",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0240",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0242",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0243",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0244",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0245",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0246",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0248",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0250",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0252",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0253",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0254",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0255",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0257",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0267",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0268",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0269",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0270",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0271",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0273",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0274",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0276",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0278",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0283",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0284",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0285",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0288",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0291",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0292",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0296",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0300",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0303",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0305",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0306",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0307",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0309",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0312",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0314",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0315",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0319",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0321",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0322",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0323",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0331",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0332",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0338",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0340",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0341",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0344",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0346",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0347",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0348",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0351",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0352",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0357",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0358",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0362",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0363",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0366",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0367",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0370",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0371",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0373",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0378",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0379",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0382",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0387",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0388",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0389",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0390",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0391",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0394",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0399",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0405",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0408",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0410",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0412",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0413",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0416",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0420",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0421",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0422",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0429",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0432",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0433",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0437",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0438",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0440",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0441",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0445",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0448",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0452",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0453",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0457",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0459",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0462",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0464",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0465",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0468",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0469",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0470",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0471",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0473",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0478",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0479",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0481",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0484",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0486",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0488",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0492",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0497",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0498",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0500",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0501",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0505",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0511",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0512",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0514",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0517",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0518",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0519",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0520",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0521",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0526",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0529",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0535",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0540",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0541",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0543",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0545",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0546",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0549",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0550",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0551",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0552",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0553",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0555",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0556",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0558",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0562",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0563",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0564",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0565",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0566",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0567",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0569",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0570",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0574",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0576",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0578",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0580",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0583",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0584",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0590",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0591",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0592",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0593",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0597",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0598",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0601",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0602",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0603",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0608",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0609",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0610",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0613",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0616",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0618",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0620",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0621",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0623",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0633",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0634",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0640",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0642",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0643",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0645",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0646",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0650",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0652",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0653",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0654",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0655",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0656",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0658",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0661",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0662",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0663",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0665",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0667",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0669",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0671",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0673",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0674",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0675",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0677",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0682",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0685",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0686",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0687",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0689",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0696",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0698",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0699",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0701",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0704",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0705",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0706",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0710",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0711",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0714",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0718",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0719",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0721",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0724",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0725",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0726",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0729",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0730",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0733",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0734",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0735",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0736",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0738",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0739",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0740",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0743",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0746",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0747",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0749",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0750",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0752",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0758",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0760",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0762",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0763",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0764",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0768",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0769",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0773",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0777",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0778",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0780",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0781",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0782",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0784",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0786",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0787",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0789",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0791",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0794",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0797",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0803",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0804",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0805",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0811",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0815",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0817",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0821",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0823",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0824",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0825",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0826",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0828",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0833",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0835",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0837",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0840",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0841",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0842",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0844",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0847",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0849",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0850",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0851",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0852",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0853",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0854",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0857",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0859",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0860",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0861",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0863",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0864",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0866",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0867",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0868",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0869",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0870",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0871",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0873",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0875",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0876",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0882",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0883",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0884",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0886",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0887",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0888",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0890",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0892",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0894",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0896",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0897",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0898",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0905",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0906",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0909",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0910",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0911",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0912",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0913",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0914",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0916",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0917",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0920",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0921",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0926",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0927",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0929",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0930",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0934",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0937",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0939",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0940",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0944",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0945",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0947",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0948",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0957",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0958",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0959",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0962",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0963",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0965",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0967",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0968",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0971",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0972",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0973",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0975",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0977",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0979",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0980",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0981",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0982",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0985",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0987",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0988",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0989",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0995",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0996",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0997",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_0998",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1000",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1004",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1006",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1008",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1009",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1010",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1011",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1012",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1013",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1014",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1015",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1016",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1019",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1020",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1022",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1024",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1027",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1028",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1031",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1032",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      },
+      {
+        "id": "spider_dev_1033",
+        "severity": "info",
+        "issue": "translation_review_csv_differs",
+        "detail": "CSV export is older/different from the JSONL source"
+      }
+    ],
+    "issue_counts": {
+      "whitespace_question_en": 2,
+      "translation_review_csv_differs": 480
+    },
+    "duplicate_questions": {
+      "en": [],
+      "tr": []
+    },
+    "identical_gold_sql_groups": [
+      [
+        "spider_dev_0002",
+        "spider_dev_0003"
+      ],
+      [
+        "spider_dev_0006",
+        "spider_dev_0007"
+      ],
+      [
+        "spider_dev_0008",
+        "spider_dev_0009"
+      ],
+      [
+        "spider_dev_0039",
+        "spider_dev_0040"
+      ],
+      [
+        "spider_dev_0045",
+        "spider_dev_0046"
+      ],
+      [
+        "spider_dev_0051",
+        "spider_dev_0052"
+      ],
+      [
+        "spider_dev_0057",
+        "spider_dev_0058"
+      ],
+      [
+        "spider_dev_0061",
+        "spider_dev_0062"
+      ],
+      [
+        "spider_dev_0069",
+        "spider_dev_0070"
+      ],
+      [
+        "spider_dev_0071",
+        "spider_dev_0072"
+      ],
+      [
+        "spider_dev_0073",
+        "spider_dev_0074"
+      ],
+      [
+        "spider_dev_0081",
+        "spider_dev_0082"
+      ],
+      [
+        "spider_dev_0093",
+        "spider_dev_0094"
+      ],
+      [
+        "spider_dev_0095",
+        "spider_dev_0096"
+      ],
+      [
+        "spider_dev_0099",
+        "spider_dev_0100"
+      ],
+      [
+        "spider_dev_0103",
+        "spider_dev_0104"
+      ],
+      [
+        "spider_dev_0105",
+        "spider_dev_0106"
+      ],
+      [
+        "spider_dev_0111",
+        "spider_dev_0112"
+      ],
+      [
+        "spider_dev_0117",
+        "spider_dev_0118"
+      ],
+      [
+        "spider_dev_0127",
+        "spider_dev_0128"
+      ],
+      [
+        "spider_dev_0141",
+        "spider_dev_0142"
+      ],
+      [
+        "spider_dev_0151",
+        "spider_dev_0152"
+      ],
+      [
+        "spider_dev_0165",
+        "spider_dev_0166"
+      ],
+      [
+        "spider_dev_0169",
+        "spider_dev_0170"
+      ],
+      [
+        "spider_dev_0181",
+        "spider_dev_0182"
+      ],
+      [
+        "spider_dev_0203",
+        "spider_dev_0204"
+      ],
+      [
+        "spider_dev_0215",
+        "spider_dev_0216"
+      ],
+      [
+        "spider_dev_0217",
+        "spider_dev_0218"
+      ],
+      [
+        "spider_dev_0219",
+        "spider_dev_0220"
+      ],
+      [
+        "spider_dev_0223",
+        "spider_dev_0224"
+      ],
+      [
+        "spider_dev_0227",
+        "spider_dev_0228"
+      ],
+      [
+        "spider_dev_0233",
+        "spider_dev_0234"
+      ],
+      [
+        "spider_dev_0243",
+        "spider_dev_0244"
+      ],
+      [
+        "spider_dev_0245",
+        "spider_dev_0246"
+      ],
+      [
+        "spider_dev_0253",
+        "spider_dev_0254"
+      ],
+      [
+        "spider_dev_0267",
+        "spider_dev_0268"
+      ],
+      [
+        "spider_dev_0269",
+        "spider_dev_0270"
+      ],
+      [
+        "spider_dev_0273",
+        "spider_dev_0274"
+      ],
+      [
+        "spider_dev_0283",
+        "spider_dev_0284"
+      ],
+      [
+        "spider_dev_0291",
+        "spider_dev_0292"
+      ],
+      [
+        "spider_dev_0305",
+        "spider_dev_0306"
+      ],
+      [
+        "spider_dev_0321",
+        "spider_dev_0322"
+      ],
+      [
+        "spider_dev_0331",
+        "spider_dev_0332"
+      ],
+      [
+        "spider_dev_0347",
+        "spider_dev_0348"
+      ],
+      [
+        "spider_dev_0351",
+        "spider_dev_0352"
+      ],
+      [
+        "spider_dev_0357",
+        "spider_dev_0358"
+      ],
+      [
+        "spider_dev_0387",
+        "spider_dev_0388"
+      ],
+      [
+        "spider_dev_0389",
+        "spider_dev_0390"
+      ],
+      [
+        "spider_dev_0437",
+        "spider_dev_0438"
+      ],
+      [
+        "spider_dev_0469",
+        "spider_dev_0470"
+      ],
+      [
+        "spider_dev_0511",
+        "spider_dev_0512"
+      ],
+      [
+        "spider_dev_0517",
+        "spider_dev_0518"
+      ],
+      [
+        "spider_dev_0519",
+        "spider_dev_0520"
+      ],
+      [
+        "spider_dev_0545",
+        "spider_dev_0546"
+      ],
+      [
+        "spider_dev_0549",
+        "spider_dev_0550"
+      ],
+      [
+        "spider_dev_0551",
+        "spider_dev_0552"
+      ],
+      [
+        "spider_dev_0555",
+        "spider_dev_0556"
+      ],
+      [
+        "spider_dev_0563",
+        "spider_dev_0564"
+      ],
+      [
+        "spider_dev_0565",
+        "spider_dev_0566"
+      ],
+      [
+        "spider_dev_0569",
+        "spider_dev_0570"
+      ],
+      [
+        "spider_dev_0583",
+        "spider_dev_0584"
+      ],
+      [
+        "spider_dev_0591",
+        "spider_dev_0592"
+      ],
+      [
+        "spider_dev_0597",
+        "spider_dev_0598"
+      ],
+      [
+        "spider_dev_0601",
+        "spider_dev_0602"
+      ],
+      [
+        "spider_dev_0609",
+        "spider_dev_0610"
+      ],
+      [
+        "spider_dev_0633",
+        "spider_dev_0634"
+      ],
+      [
+        "spider_dev_0645",
+        "spider_dev_0646"
+      ],
+      [
+        "spider_dev_0653",
+        "spider_dev_0654"
+      ],
+      [
+        "spider_dev_0655",
+        "spider_dev_0656"
+      ],
+      [
+        "spider_dev_0661",
+        "spider_dev_0662"
+      ],
+      [
+        "spider_dev_0673",
+        "spider_dev_0674"
+      ],
+      [
+        "spider_dev_0685",
+        "spider_dev_0686"
+      ],
+      [
+        "spider_dev_0704",
+        "spider_dev_0705"
+      ],
+      [
+        "spider_dev_0710",
+        "spider_dev_0711"
+      ],
+      [
+        "spider_dev_0718",
+        "spider_dev_0719"
+      ],
+      [
+        "spider_dev_0724",
+        "spider_dev_0725"
+      ],
+      [
+        "spider_dev_0734",
+        "spider_dev_0735"
+      ],
+      [
+        "spider_dev_0738",
+        "spider_dev_0739"
+      ],
+      [
+        "spider_dev_0746",
+        "spider_dev_0747"
+      ],
+      [
+        "spider_dev_0762",
+        "spider_dev_0763"
+      ],
+      [
+        "spider_dev_0768",
+        "spider_dev_0769"
+      ],
+      [
+        "spider_dev_0780",
+        "spider_dev_0781"
+      ],
+      [
+        "spider_dev_0804",
+        "spider_dev_0805"
+      ],
+      [
+        "spider_dev_0824",
+        "spider_dev_0825"
+      ],
+      [
+        "spider_dev_0840",
+        "spider_dev_0841"
+      ],
+      [
+        "spider_dev_0850",
+        "spider_dev_0851"
+      ],
+      [
+        "spider_dev_0852",
+        "spider_dev_0853"
+      ],
+      [
+        "spider_dev_0860",
+        "spider_dev_0861"
+      ],
+      [
+        "spider_dev_0866",
+        "spider_dev_0867"
+      ],
+      [
+        "spider_dev_0868",
+        "spider_dev_0869"
+      ],
+      [
+        "spider_dev_0870",
+        "spider_dev_0871"
+      ],
+      [
+        "spider_dev_0882",
+        "spider_dev_0883"
+      ],
+      [
+        "spider_dev_0886",
+        "spider_dev_0887"
+      ],
+      [
+        "spider_dev_0896",
+        "spider_dev_0897"
+      ],
+      [
+        "spider_dev_0910",
+        "spider_dev_0911"
+      ],
+      [
+        "spider_dev_0912",
+        "spider_dev_0913"
+      ],
+      [
+        "spider_dev_0916",
+        "spider_dev_0917"
+      ],
+      [
+        "spider_dev_0920",
+        "spider_dev_0921"
+      ],
+      [
+        "spider_dev_0926",
+        "spider_dev_0927"
+      ],
+      [
+        "spider_dev_0944",
+        "spider_dev_0945"
+      ],
+      [
+        "spider_dev_0958",
+        "spider_dev_0959"
+      ],
+      [
+        "spider_dev_0962",
+        "spider_dev_0963"
+      ],
+      [
+        "spider_dev_0972",
+        "spider_dev_0973"
+      ],
+      [
+        "spider_dev_0980",
+        "spider_dev_0981"
+      ],
+      [
+        "spider_dev_0988",
+        "spider_dev_0989"
+      ],
+      [
+        "spider_dev_0996",
+        "spider_dev_0997"
+      ],
+      [
+        "spider_dev_1008",
+        "spider_dev_1009"
+      ],
+      [
+        "spider_dev_1010",
+        "spider_dev_1011"
+      ],
+      [
+        "spider_dev_1012",
+        "spider_dev_1013"
+      ]
+    ],
+    "similar_sql_template_groups": [
+      [
+        "spider_dev_0002",
+        "spider_dev_0003"
+      ],
+      [
+        "spider_dev_0006",
+        "spider_dev_0007"
+      ],
+      [
+        "spider_dev_0008",
+        "spider_dev_0009"
+      ],
+      [
+        "spider_dev_0039",
+        "spider_dev_0040"
+      ],
+      [
+        "spider_dev_0045",
+        "spider_dev_0046"
+      ],
+      [
+        "spider_dev_0051",
+        "spider_dev_0052"
+      ],
+      [
+        "spider_dev_0057",
+        "spider_dev_0058"
+      ],
+      [
+        "spider_dev_0059",
+        "spider_dev_0060"
+      ],
+      [
+        "spider_dev_0061",
+        "spider_dev_0062"
+      ],
+      [
+        "spider_dev_0069",
+        "spider_dev_0070"
+      ],
+      [
+        "spider_dev_0071",
+        "spider_dev_0072"
+      ],
+      [
+        "spider_dev_0073",
+        "spider_dev_0074"
+      ],
+      [
+        "spider_dev_0081",
+        "spider_dev_0082"
+      ],
+      [
+        "spider_dev_0093",
+        "spider_dev_0094"
+      ],
+      [
+        "spider_dev_0095",
+        "spider_dev_0096"
+      ],
+      [
+        "spider_dev_0099",
+        "spider_dev_0100"
+      ],
+      [
+        "spider_dev_0103",
+        "spider_dev_0104"
+      ],
+      [
+        "spider_dev_0105",
+        "spider_dev_0106"
+      ],
+      [
+        "spider_dev_0111",
+        "spider_dev_0112"
+      ],
+      [
+        "spider_dev_0117",
+        "spider_dev_0118"
+      ],
+      [
+        "spider_dev_0127",
+        "spider_dev_0128"
+      ],
+      [
+        "spider_dev_0133",
+        "spider_dev_0134"
+      ],
+      [
+        "spider_dev_0141",
+        "spider_dev_0142"
+      ],
+      [
+        "spider_dev_0143",
+        "spider_dev_0163"
+      ],
+      [
+        "spider_dev_0151",
+        "spider_dev_0152"
+      ],
+      [
+        "spider_dev_0165",
+        "spider_dev_0166"
+      ],
+      [
+        "spider_dev_0169",
+        "spider_dev_0170"
+      ],
+      [
+        "spider_dev_0181",
+        "spider_dev_0182"
+      ],
+      [
+        "spider_dev_0203",
+        "spider_dev_0204"
+      ],
+      [
+        "spider_dev_0215",
+        "spider_dev_0216"
+      ],
+      [
+        "spider_dev_0217",
+        "spider_dev_0218"
+      ],
+      [
+        "spider_dev_0219",
+        "spider_dev_0220"
+      ],
+      [
+        "spider_dev_0223",
+        "spider_dev_0224"
+      ],
+      [
+        "spider_dev_0227",
+        "spider_dev_0228"
+      ],
+      [
+        "spider_dev_0233",
+        "spider_dev_0234"
+      ],
+      [
+        "spider_dev_0243",
+        "spider_dev_0244"
+      ],
+      [
+        "spider_dev_0245",
+        "spider_dev_0246"
+      ],
+      [
+        "spider_dev_0253",
+        "spider_dev_0254"
+      ],
+      [
+        "spider_dev_0267",
+        "spider_dev_0268"
+      ],
+      [
+        "spider_dev_0269",
+        "spider_dev_0270"
+      ],
+      [
+        "spider_dev_0273",
+        "spider_dev_0274"
+      ],
+      [
+        "spider_dev_0283",
+        "spider_dev_0284"
+      ],
+      [
+        "spider_dev_0291",
+        "spider_dev_0292"
+      ],
+      [
+        "spider_dev_0305",
+        "spider_dev_0306"
+      ],
+      [
+        "spider_dev_0321",
+        "spider_dev_0322"
+      ],
+      [
+        "spider_dev_0331",
+        "spider_dev_0332"
+      ],
+      [
+        "spider_dev_0347",
+        "spider_dev_0348"
+      ],
+      [
+        "spider_dev_0351",
+        "spider_dev_0352"
+      ],
+      [
+        "spider_dev_0357",
+        "spider_dev_0358"
+      ],
+      [
+        "spider_dev_0387",
+        "spider_dev_0388"
+      ],
+      [
+        "spider_dev_0389",
+        "spider_dev_0390"
+      ],
+      [
+        "spider_dev_0437",
+        "spider_dev_0438"
+      ],
+      [
+        "spider_dev_0469",
+        "spider_dev_0470"
+      ],
+      [
+        "spider_dev_0511",
+        "spider_dev_0512"
+      ],
+      [
+        "spider_dev_0517",
+        "spider_dev_0518"
+      ],
+      [
+        "spider_dev_0519",
+        "spider_dev_0520"
+      ],
+      [
+        "spider_dev_0545",
+        "spider_dev_0546"
+      ],
+      [
+        "spider_dev_0549",
+        "spider_dev_0550"
+      ],
+      [
+        "spider_dev_0551",
+        "spider_dev_0552"
+      ],
+      [
+        "spider_dev_0555",
+        "spider_dev_0556"
+      ],
+      [
+        "spider_dev_0563",
+        "spider_dev_0564"
+      ],
+      [
+        "spider_dev_0565",
+        "spider_dev_0566"
+      ],
+      [
+        "spider_dev_0569",
+        "spider_dev_0570"
+      ],
+      [
+        "spider_dev_0583",
+        "spider_dev_0584"
+      ],
+      [
+        "spider_dev_0591",
+        "spider_dev_0592"
+      ],
+      [
+        "spider_dev_0597",
+        "spider_dev_0598"
+      ],
+      [
+        "spider_dev_0601",
+        "spider_dev_0602"
+      ],
+      [
+        "spider_dev_0609",
+        "spider_dev_0610"
+      ],
+      [
+        "spider_dev_0633",
+        "spider_dev_0634"
+      ],
+      [
+        "spider_dev_0645",
+        "spider_dev_0646"
+      ],
+      [
+        "spider_dev_0653",
+        "spider_dev_0654"
+      ],
+      [
+        "spider_dev_0655",
+        "spider_dev_0656"
+      ],
+      [
+        "spider_dev_0661",
+        "spider_dev_0662"
+      ],
+      [
+        "spider_dev_0673",
+        "spider_dev_0674"
+      ],
+      [
+        "spider_dev_0685",
+        "spider_dev_0686"
+      ],
+      [
+        "spider_dev_0704",
+        "spider_dev_0705"
+      ],
+      [
+        "spider_dev_0710",
+        "spider_dev_0711"
+      ],
+      [
+        "spider_dev_0718",
+        "spider_dev_0719"
+      ],
+      [
+        "spider_dev_0724",
+        "spider_dev_0725"
+      ],
+      [
+        "spider_dev_0734",
+        "spider_dev_0735"
+      ],
+      [
+        "spider_dev_0738",
+        "spider_dev_0739"
+      ],
+      [
+        "spider_dev_0746",
+        "spider_dev_0747"
+      ],
+      [
+        "spider_dev_0762",
+        "spider_dev_0763"
+      ],
+      [
+        "spider_dev_0768",
+        "spider_dev_0769"
+      ],
+      [
+        "spider_dev_0780",
+        "spider_dev_0781"
+      ],
+      [
+        "spider_dev_0786",
+        "spider_dev_0787"
+      ],
+      [
+        "spider_dev_0804",
+        "spider_dev_0805"
+      ],
+      [
+        "spider_dev_0824",
+        "spider_dev_0825"
+      ],
+      [
+        "spider_dev_0840",
+        "spider_dev_0841"
+      ],
+      [
+        "spider_dev_0850",
+        "spider_dev_0851"
+      ],
+      [
+        "spider_dev_0852",
+        "spider_dev_0853"
+      ],
+      [
+        "spider_dev_0860",
+        "spider_dev_0861"
+      ],
+      [
+        "spider_dev_0866",
+        "spider_dev_0867"
+      ],
+      [
+        "spider_dev_0868",
+        "spider_dev_0869"
+      ],
+      [
+        "spider_dev_0870",
+        "spider_dev_0871"
+      ],
+      [
+        "spider_dev_0882",
+        "spider_dev_0883"
+      ],
+      [
+        "spider_dev_0886",
+        "spider_dev_0887"
+      ],
+      [
+        "spider_dev_0896",
+        "spider_dev_0897"
+      ],
+      [
+        "spider_dev_0910",
+        "spider_dev_0911"
+      ],
+      [
+        "spider_dev_0912",
+        "spider_dev_0913"
+      ],
+      [
+        "spider_dev_0916",
+        "spider_dev_0917"
+      ],
+      [
+        "spider_dev_0920",
+        "spider_dev_0921"
+      ],
+      [
+        "spider_dev_0926",
+        "spider_dev_0927"
+      ],
+      [
+        "spider_dev_0944",
+        "spider_dev_0945"
+      ],
+      [
+        "spider_dev_0958",
+        "spider_dev_0959"
+      ],
+      [
+        "spider_dev_0962",
+        "spider_dev_0963"
+      ],
+      [
+        "spider_dev_0972",
+        "spider_dev_0973"
+      ],
+      [
+        "spider_dev_0980",
+        "spider_dev_0981"
+      ],
+      [
+        "spider_dev_0988",
+        "spider_dev_0989"
+      ],
+      [
+        "spider_dev_0996",
+        "spider_dev_0997"
+      ],
+      [
+        "spider_dev_1008",
+        "spider_dev_1009"
+      ],
+      [
+        "spider_dev_1010",
+        "spider_dev_1011"
+      ],
+      [
+        "spider_dev_1012",
+        "spider_dev_1013"
+      ],
+      [
+        "spider_dev_1014",
+        "spider_dev_1015"
+      ]
+    ],
+    "note": "Similar/identical SQL groups are reported only; no question is removed automatically."
+  },
+  "native_200": {
+    "n_records": 200,
+    "issues": [],
+    "issue_counts": {},
+    "duplicate_questions": {
+      "tr": []
+    },
+    "identical_gold_sql_groups": [],
+    "similar_sql_template_groups": [
+      [
+        "tr_002",
+        "tr_021"
+      ],
+      [
+        "tr_003",
+        "tr_020"
+      ],
+      [
+        "tr_004",
+        "tr_009",
+        "tr_010"
+      ],
+      [
+        "tr_005",
+        "tr_007"
+      ],
+      [
+        "tr_011",
+        "tr_013"
+      ],
+      [
+        "tr_071",
+        "tr_108"
+      ],
+      [
+        "tr_073",
+        "tr_079"
+      ],
+      [
+        "tr_074",
+        "tr_082"
+      ],
+      [
+        "tr_077",
+        "tr_104"
+      ],
+      [
+        "tr_081",
+        "tr_102"
+      ],
+      [
+        "tr_089",
+        "tr_106"
+      ],
+      [
+        "tr_146",
+        "tr_148"
+      ],
+      [
+        "tr_149",
+        "tr_162"
+      ]
+    ],
+    "note": "Similar/identical SQL groups are reported only; no question is removed automatically."
+  },
+  "native_example_overlap": [],
+  "workbook_instructions": [
+    "Nasıl kullanılır",
+    "1. Her satırda 'plan_hedef' ne sorulacağını ve tuzağı, 'plan_veri' veriden gerçek bilgiyi gösterir.",
+    "2. 'soru' kolonuna KENDİ cümlenle doğal bir Türkçe soru yaz. Kolon adlarını aynen kullanma.",
+    "3. 'sql' kolonunu boş bırakabilirsin: Claude senin cümlene göre altın SQL'i yazıp doğrulayacak.",
+    "4. 'yazan' kolonuna adını yaz. 'dogrulayan' ikinci kişi içindir.",
+    "5. Hedefi beğenmezsen aynı şema ve kategoride kendi fikrinle değiştirebilirsin; 'not' kolonuna yaz.",
+    "6. 'plan_ipucu_sql' altın SQL DEĞİLDİR; yalnızca 'plan_veri' bilgisinin nereden geldiğini gösterir.",
+    "7. Sorular sayfasının yapısını (kolon adlarını) değiştirme; dosyayı .xlsx olarak kaydet."
+  ]
+}

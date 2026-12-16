@@ -1,0 +1,15 @@
+2026-12-16 03:01:21,447 INFO trsql.runner: run exp3_native_v11_tr029__native_200__tr__zero_shot__qwen25_coder_7b__4d90c1902f: 1 total, 0 already done, 1 to do
+[exp3_native_v11_tr029__native_200__tr__zero_shot__qwen25_cod] 1/1  elapsed 12s  eta 0s
+[
+  {
+    "run": "exp3_native_v11_tr029__native_200__tr__zero_shot__qwen25_coder_7b__4d90c1902f",
+    "complete": true,
+    "coverage": 1.0,
+    "ex": 0.0,
+    "valid_sql": 1.0,
+    "status_counts": {
+      "SUCCESS": 1
+    },
+    "warning": null
+  }
+]

@@ -1,0 +1,6 @@
+experiment:
+  name: pilot
+  id_file: data/processed/pilot_manifest.json
+prompt:
+  method: zero_shot
+  few_shot_k: 0

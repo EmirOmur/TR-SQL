@@ -1,0 +1,565 @@
+{
+  "created": "2026-12-16T01:00:23+00:00",
+  "type": "automated_validation",
+  "note": "All checks are automated. Human verification status is reported from team-recorded metadata only and is not established by this script.",
+  "spider_500": {
+    "source_file": "data/turkish/spider_500.all_human_verified.jsonl",
+    "n_records": 500,
+    "unique_ids": 500,
+    "duplicate_ids": [],
+    "duplicate_source_indices": [],
+    "missing_question_en": [],
+    "missing_question_tr": [],
+    "missing_gold_sql": [],
+    "db_ids": [
+      "battle_death",
+      "car_1",
+      "concert_singer",
+      "course_teach",
+      "cre_Doc_Template_Mgt",
+      "dog_kennels",
+      "employee_hire_evaluation",
+      "flight_2",
+      "museum_visit",
+      "network_1",
+      "orchestra",
+      "pets_1",
+      "poker_player",
+      "real_estate_properties",
+      "singer",
+      "student_transcripts_tracking",
+      "tvshow",
+      "voter_1",
+      "world_1",
+      "wta_1"
+    ],
+    "missing_databases": [],
+    "db_ids_not_in_tables_json": [],
+    "mismatch_with_original_spider_dev": [],
+    "difficulty_label_mismatch_vs_official_hardness": [],
+    "difficulty_distribution": {
+      "easy": 115,
+      "medium": 225,
+      "extra": 82,
+      "hard": 78
+    },
+    "expected_difficulty_distribution": {
+      "easy": 115,
+      "medium": 225,
+      "hard": 78,
+      "extra": 82
+    },
+    "difficulty_distribution_matches_expected": true,
+    "full_dev_difficulty_distribution": {
+      "easy": 248,
+      "medium": 446,
+      "hard": 174,
+      "extra": 166
+    },
+    "translation_status": {
+      "human_verified": 500
+    },
+    "reviewer": {
+      "Muhammed Emir Ömür": 500
+    },
+    "verification_note": "All 500 Turkish translations were human-verified by Muhammed Emir Ömür (`reviewer`), as stated by the authors; a human attestation, separate from the automated checks.",
+    "human_verification_metadata_present": true,
+    "encoding_issues": {},
+    "tr_questions_with_turkish_letters": 498,
+    "tr_identical_to_en": [],
+    "duplicate_tr_questions_same_db": [],
+    "whitespace_anomalies_en (from original Spider, kept verbatim)": [
+      "spider_dev_0009",
+      "spider_dev_0190"
+    ],
+    "file_utf8_valid": true,
+    "gold_execution_status": {
+      "SUCCESS": 500
+    },
+    "gold_empty_results": [
+      "spider_dev_0015",
+      "spider_dev_0059",
+      "spider_dev_0060",
+      "spider_dev_0197",
+      "spider_dev_0222",
+      "spider_dev_0223",
+      "spider_dev_0224",
+      "spider_dev_0225",
+      "spider_dev_0227",
+      "spider_dev_0228",
+      "spider_dev_0233",
+      "spider_dev_0234",
+      "spider_dev_0235",
+      "spider_dev_0238",
+      "spider_dev_0240",
+      "spider_dev_0248",
+      "spider_dev_0250",
+      "spider_dev_0252",
+      "spider_dev_0253",
+      "spider_dev_0254",
+      "spider_dev_0786",
+      "spider_dev_0842",
+      "spider_dev_0860",
+      "spider_dev_0861",
+      "spider_dev_0909"
+    ],
+    "gold_errors": [],
+    "sql_operation_coverage": {
+      "aggregate": 255,
+      "order_by": 119,
+      "limit": 98,
+      "distinct": 57,
+      "group_by": 129,
+      "join": 208,
+      "except": 16,
+      "like": 7,
+      "intersect": 15,
+      "subquery": 35,
+      "not_in": 20,
+      "having": 31,
+      "union": 5
+    },
+    "db_distribution": {
+      "concert_singer": 20,
+      "pets_1": 26,
+      "car_1": 49,
+      "flight_2": 44,
+      "employee_hire_evaluation": 16,
+      "cre_Doc_Template_Mgt": 35,
+      "course_teach": 11,
+      "museum_visit": 6,
+      "wta_1": 27,
+      "battle_death": 6,
+      "student_transcripts_tracking": 38,
+      "tvshow": 25,
+      "poker_player": 21,
+      "voter_1": 6,
+      "world_1": 54,
+      "orchestra": 23,
+      "network_1": 33,
+      "dog_kennels": 39,
+      "singer": 18,
+      "real_estate_properties": 3
+    },
+    "checks_passed": {
+      "exactly_500_unique": true,
+      "en_and_tr_present": true,
+      "gold_sql_present": true,
+      "databases_exist": true,
+      "gold_sql_unchanged_vs_spider_dev": true,
+      "difficulty_labels_consistent_with_official_evaluator": true,
+      "difficulty_distribution_matches_expected": true,
+      "human_verification_metadata_present": true,
+      "utf8_no_mojibake": true,
+      "all_gold_sql_execute": true
+    }
+  },
+  "native_200": {
+    "source_file": "data/turkish/sorular_v1.1.xlsx (sheet 'sorular')",
+    "dataset_version": "1.1",
+    "n_records": 200,
+    "unique_ids": 200,
+    "duplicate_ids": [],
+    "missing_question": [],
+    "missing_gold_sql": [],
+    "db_ids": {
+      "izmir_ulasim": 70,
+      "izmir_ilce": 70,
+      "istanbul_rayli": 60
+    },
+    "missing_databases": [],
+    "n_schemas": 3,
+    "schemas_requirement_3_to_4_met_by_question_metadata": true,
+    "questions_without_turkish_letters": [
+      "tr_021"
+    ],
+    "questions_more_english_than_turkish_function_words": [],
+    "encoding_issues": {},
+    "static_parse_failures": [],
+    "tables_referenced_by_gold_sql": {
+      "izmir_ulasim": [
+        "bağlantı_tipi",
+        "durak",
+        "durak_hat",
+        "duyuru",
+        "duyuru_hat",
+        "hat",
+        "hat_bağlantı"
+      ],
+      "izmir_ilce": [
+        "abone_tipi",
+        "askıda_fatura_başvuru",
+        "eczane",
+        "ilçe",
+        "mahalle",
+        "nöbet_bölgesi",
+        "nüfus",
+        "su_abone"
+      ],
+      "istanbul_rayli": [
+        "aktarma",
+        "doğalgaz_abone",
+        "hat",
+        "hat_ilçe_uzunluk",
+        "ilçe",
+        "istasyon",
+        "okuryazarlık",
+        "yaşlı_nüfus"
+      ]
+    },
+    "n_distinct_columns_referenced": {
+      "izmir_ulasim": 19,
+      "izmir_ilce": 18,
+      "istanbul_rayli": 20
+    },
+    "turkish_identifiers": {
+      "izmir_ulasim": [
+        "bağlantı_tipi",
+        "hat_bağlantı"
+      ],
+      "izmir_ilce": [
+        "askıda_fatura_başvuru",
+        "ilçe",
+        "nöbet_bölgesi",
+        "nüfus"
+      ],
+      "istanbul_rayli": [
+        "doğalgaz_abone",
+        "hat_ilçe_uzunluk",
+        "ilçe",
+        "okuryazarlık",
+        "yaşlı_nüfus"
+      ]
+    },
+    "n_columns_with_turkish_letters": {
+      "izmir_ulasim": 14,
+      "izmir_ilce": 14,
+      "istanbul_rayli": 10
+    },
+    "gold_sql_uses_tables_not_in_declared_plan": [
+      {
+        "id": "tr_007",
+        "declared": [
+          "durak",
+          "durak_hat"
+        ],
+        "used": [
+          "durak",
+          "durak_hat",
+          "hat"
+        ]
+      },
+      {
+        "id": "tr_034",
+        "declared": [
+          "bağlantı_tipi",
+          "hat_bağlantı"
+        ],
+        "used": [
+          "bağlantı_tipi",
+          "hat",
+          "hat_bağlantı"
+        ]
+      },
+      {
+        "id": "tr_087",
+        "declared": [
+          "askıda_fatura_başvuru",
+          "mahalle"
+        ],
+        "used": [
+          "askıda_fatura_başvuru",
+          "ilçe",
+          "mahalle"
+        ]
+      },
+      {
+        "id": "tr_128",
+        "declared": [
+          "ilçe",
+          "mahalle"
+        ],
+        "used": [
+          "eczane",
+          "ilçe"
+        ]
+      },
+      {
+        "id": "tr_133",
+        "declared": [
+          "askıda_fatura_başvuru",
+          "ilçe",
+          "mahalle"
+        ],
+        "used": [
+          "askıda_fatura_başvuru",
+          "eczane",
+          "mahalle"
+        ]
+      },
+      {
+        "id": "tr_139",
+        "declared": [
+          "abone_tipi",
+          "su_abone"
+        ],
+        "used": [
+          "abone_tipi",
+          "ilçe",
+          "su_abone"
+        ]
+      },
+      {
+        "id": "tr_158",
+        "declared": [
+          "aktarma",
+          "istasyon"
+        ],
+        "used": [
+          "aktarma",
+          "hat",
+          "istasyon"
+        ]
+      },
+      {
+        "id": "tr_166",
+        "declared": [
+          "hat",
+          "istasyon",
+          "yaşlı_nüfus"
+        ],
+        "used": [
+          "hat",
+          "ilçe",
+          "istasyon",
+          "yaşlı_nüfus"
+        ]
+      },
+      {
+        "id": "tr_170",
+        "declared": [
+          "ilçe",
+          "istasyon",
+          "okuryazarlık"
+        ],
+        "used": [
+          "hat",
+          "istasyon",
+          "okuryazarlık"
+        ]
+      },
+      {
+        "id": "tr_174",
+        "declared": [
+          "doğalgaz_abone",
+          "hat_ilçe_uzunluk",
+          "ilçe"
+        ],
+        "used": [
+          "doğalgaz_abone",
+          "hat",
+          "ilçe",
+          "istasyon"
+        ]
+      },
+      {
+        "id": "tr_175",
+        "declared": [
+          "ilçe",
+          "istasyon"
+        ],
+        "used": [
+          "hat",
+          "ilçe",
+          "istasyon"
+        ]
+      },
+      {
+        "id": "tr_176",
+        "declared": [
+          "aktarma",
+          "hat",
+          "istasyon"
+        ],
+        "used": [
+          "aktarma",
+          "hat",
+          "ilçe",
+          "istasyon"
+        ]
+      },
+      {
+        "id": "tr_185",
+        "declared": [
+          "hat"
+        ],
+        "used": [
+          "istasyon"
+        ]
+      },
+      {
+        "id": "tr_187",
+        "declared": [
+          "istasyon"
+        ],
+        "used": [
+          "hat",
+          "istasyon"
+        ]
+      },
+      {
+        "id": "tr_190",
+        "declared": [
+          "istasyon"
+        ],
+        "used": [
+          "hat",
+          "istasyon"
+        ]
+      },
+      {
+        "id": "tr_191",
+        "declared": [
+          "hat",
+          "istasyon"
+        ],
+        "used": [
+          "hat",
+          "ilçe",
+          "istasyon"
+        ]
+      },
+      {
+        "id": "tr_200",
+        "declared": [
+          "istasyon",
+          "okuryazarlık",
+          "yaşlı_nüfus"
+        ],
+        "used": [
+          "ilçe",
+          "istasyon",
+          "okuryazarlık",
+          "yaşlı_nüfus"
+        ]
+      }
+    ],
+    "difficulty_distribution": {
+      "kolay": 26,
+      "orta": 89,
+      "zor": 69,
+      "çok zor": 16
+    },
+    "category_distribution": {
+      "A": 40,
+      "B": 40,
+      "C": 40,
+      "D": 40,
+      "E": 40
+    },
+    "author_distribution": {
+      "Ecesu Aracı": 200
+    },
+    "second_verifier_recorded": 200,
+    "reviewer_distribution": {
+      "Muhammed Emir Ömür": 200
+    },
+    "verification_status_distribution": {
+      "human_verified": 200
+    },
+    "reviewer_differs_from_author": 200,
+    "verification_note": "All 200 questions and their original gold SQL were authored by Ecesu Aracı (`yazan`) and human-verified by Muhammed Emir Ömür (`dogrulayan`), as stated by the authors. This is a human attestation recorded in the workbook; the automated checks in this file (execution, parsing, fidelity) are separate and do not by themselves constitute human verification.",
+    "sql_operation_coverage": {
+      "join": 127,
+      "distinct": 40,
+      "aggregate": 117,
+      "like": 15,
+      "group_by": 52,
+      "order_by": 32,
+      "limit": 32,
+      "subquery": 48,
+      "intersect": 5,
+      "having": 10,
+      "exists": 8,
+      "except": 2,
+      "not_in": 2,
+      "case": 1
+    },
+    "tag_distribution": {
+      "join": 56,
+      "group_by": 30,
+      "case_folding": 29,
+      "alt_sorgu": 26,
+      "iyelik_eki": 22,
+      "çok_join": 18,
+      "m_n": 16,
+      "count": 12,
+      "order_by": 11,
+      "max": 11,
+      "çoğul_eki": 10,
+      "like": 9,
+      "avg": 9,
+      "yazım_varyantı": 8,
+      "ascii_katlama": 7,
+      "bulunma_eki": 7,
+      "türetilmiş_değer": 7,
+      "belirsizlik": 7,
+      "sum": 7,
+      "having": 6,
+      "fiilimsi": 6,
+      "yıl_filtresi": 6,
+      "yönelme_eki": 5,
+      "tamlama": 5,
+      "not_exists": 5,
+      "oran": 5,
+      "noktasız_i": 4,
+      "ayrılma_eki": 4,
+      "ünsüz_yumuşaması": 4,
+      "zaman": 4,
+      "zaman_aralığı": 4,
+      "intersect": 4,
+      "yıl_karşılaştırma": 4,
+      "yıl": 4,
+      "count_distinct": 3,
+      "limit": 3,
+      "except": 3,
+      "not_in": 3,
+      "in": 3,
+      "korelasyonlu": 3,
+      "koordinat": 2,
+      "self_join": 2,
+      "karşılaştırma": 2,
+      "min": 2,
+      "mahalle": 2,
+      "isim_çakışması": 2,
+      "kısaltma": 2,
+      "tablolar_arası_harf": 1,
+      "null": 1,
+      "tahmin": 1,
+      "çok_koşul": 1,
+      "kaynak_çelişkisi": 1,
+      "ek_tutarsızlığı": 1,
+      "ilçe_istasyon": 1,
+      "kod_null": 1
+    },
+    "duplicate_questions": [],
+    "identical_gold_sql": [],
+    "licenses_and_sources": "Databases rebuilt from İzmir BB (CC BY 4.0) and İBB (İBB Açık Veri Lisansı v1.0, CC BY 4.0 compatible) open data downloaded 2026-12-15; per-file URL, licence, date and SHA-256 in archive/native_snapshot_2026-12-15/SOURCES.csv; construction in databases/native/README.md.",
+    "gold_execution_status": {
+      "SUCCESS": 200
+    },
+    "gold_empty_results": [],
+    "gold_errors": [],
+    "checks_passed": {
+      "exactly_200_unique": true,
+      "gold_sql_present": true,
+      "gold_sql_parses_statically": true,
+      "3_to_4_schemas": true,
+      "databases_exist": true,
+      "questions_look_turkish": true,
+      "no_encoding_issues": true,
+      "gold_sql_executed": true,
+      "second_verifier_recorded": true
+    }
+  }
+}

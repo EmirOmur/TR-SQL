@@ -1,0 +1,16 @@
+{
+  "summary": {
+    "native_200": {
+      "n": 200,
+      "execution_status": {
+        "SUCCESS": 200
+      },
+      "empty_results": 0,
+      "flags": {
+        "question_asks_count_but_sql_has_no_count_or_sum": 16
+      },
+      "static_parse_failures": 0
+    }
+  },
+  "unavailable_databases": []
+}

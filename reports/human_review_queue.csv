@@ -1,0 +1,769 @@
+﻿id,dataset,db_id,question_en,question_tr,gold_sql,execution_status,gold_result_preview,auto_flags,current_verification_status,translation_status,review_status,reviewer,review_notes,proposed_gold_sql_correction,correction_reason
+tr_001,native_200,izmir_ulasim,,İzban bağlantısı olan kaç farklı otobüs hattı vardır?,SELECT COUNT(DISTINCT hb.hat_no) FROM hat_bağlantı hb JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id WHERE b.tip_adı = 'IZBAN',SUCCESS,"COUNT(DISTINCT hb.hat_no)
+249",,human_verified,,pending,,,,
+tr_002,native_200,izmir_ulasim,,Tınaztepe'den kalkan hatların numaraları ve adları nelerdir?,"SELECT hat_no, hat_adı FROM hat WHERE başlangıç_noktası = 'TINAZTEPE'",SUCCESS,"hat_no | hat_adı
+171 | TINAZTEPE - KONAK
+304 | TINAZTEPE - KONAK
+390 | TINAZTEPE - BORNOVA METRO
+412 | TINAZTEPE - YERLEŞKE
+465 | TINAZTEPE - KONAK
+... (+8 rows)",,human_verified,,pending,,,,
+tr_003,native_200,izmir_ulasim,,Üçkuyular İskele'ye giden ve orada biten hat sayısı kaçtır?,SELECT COUNT(*) FROM hat WHERE bitiş_noktası = 'ÜÇKUYULAR İSKELE',SUCCESS,"COUNT(*)
+5",,human_verified,,pending,,,,
+tr_004,native_200,izmir_ulasim,,Çocuk Parkı durağından kaç farklı hat geçiyor?,"SELECT COUNT(DISTINCT dh.hat_no) FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id WHERE d.durak_adı IN ('Çocuk Parkı', 'Çocuk parkı')",SUCCESS,"COUNT(DISTINCT dh.hat_no)
+19",,human_verified,,pending,,,,
+tr_005,native_200,izmir_ulasim,,Mehmetçik durağından geçen hatların isimleri nelerdir?,"SELECT DISTINCT h.hat_adı FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id JOIN hat h ON dh.hat_no = h.hat_no WHERE d.durak_adı IN ('Mehmetçik', 'Mehmetcik')",SUCCESS,"hat_adı
+İNCİRALTI - FAHRETTİN ALTAY
+OYAK SİTESİ - İNCİRALTI
+UZUNDERE TOPLU KONUTLARI - FAHRETTİN ALTAY
+NARLIDERE - FAHRETTİN ALTAY
+FAHRETTİN ALTAY - LOZAN MEYDANI
+... (+11 rows)",,human_verified,,pending,,,,
+tr_006,native_200,izmir_ulasim,,Evka 1 Çeşme durağından geçen hatların numaraları nelerdir?,"SELECT DISTINCT dh.hat_no FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id WHERE d.durak_adı IN ('Evka 1 Çeşme', 'Evka 1 Ceşme')",SUCCESS,"hat_no
+284
+285
+374
+874
+875",,human_verified,,pending,,,,
+tr_007,native_200,izmir_ulasim,,Nevvar Salih İşgören Devlet Hastanesi durağından geçen hatların isimleri nelerdir?,"SELECT DISTINCT h.hat_adı FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id JOIN hat h ON dh.hat_no = h.hat_no WHERE d.durak_adı IN ('Nevvar Salih İşgören Devlet Hastanesi', 'Nevvar Salih İŞgören Devlet Hastanesi')",SUCCESS,"hat_adı
+EVKA 7 - ESBAŞ AKTARMA MERKEZİ
+SARNIÇ - YENİ ÇAMLIK",,human_verified,,pending,,,,
+tr_008,native_200,izmir_ulasim,,Adı Toki Konutları olan kaç durak vardır?,"SELECT COUNT(*) FROM durak WHERE durak_adı IN ('TOKİ Konutları', 'Toki Konutları')",SUCCESS,"COUNT(*)
+4",,human_verified,,pending,,,,
+tr_009,native_200,izmir_ulasim,,Hükümet Önü durağından kaç farklı hat geçmektedir?,"SELECT COUNT(DISTINCT dh.hat_no) FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id WHERE d.durak_adı IN ('Hükümet Önü', 'Hükümet önü')",SUCCESS,"COUNT(DISTINCT dh.hat_no)
+4",,human_verified,,pending,,,,
+tr_010,native_200,izmir_ulasim,,Umut Parkı durağından geçen kaç farklı hat vardır?,"SELECT COUNT(DISTINCT dh.hat_no) FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id WHERE d.durak_adı IN ('Umut Parkı', 'Umut parkı')",SUCCESS,"COUNT(DISTINCT dh.hat_no)
+2",,human_verified,,pending,,,,
+tr_011,native_200,izmir_ulasim,,Gümrük ile ilgili duyurulardan etkilenen kaç farklı hat numarası vardır?,SELECT COUNT(DISTINCT dh.hat_no) FROM duyuru d JOIN duyuru_hat dh ON d.duyuru_id = dh.duyuru_id WHERE d.başlık LIKE '%GÜMRÜK%',SUCCESS,"COUNT(DISTINCT dh.hat_no)
+8",,human_verified,,pending,,,,
+tr_012,native_200,izmir_ulasim,,Şirinyer Aktarma Merkezi'nde sona eren hatların isimleri nelerdir?,SELECT DISTINCT hat_adı FROM hat WHERE bitiş_noktası = 'ŞİRİNYER AKTARMA MERKEZİ',SUCCESS,"hat_adı
+YENİGÜN MAHALLESİ - ŞİRİNYER AKTARMA MERKEZİ
+ÇINARTEPE - ŞİRİNYER AKTARMA MERKEZİ
+TINAZTEPE - ŞİRİNYER AKTARMA MERKEZİ
+BAYRAKLI ŞEHİR HASTANESİ - ŞİRİNYER AKTARMA MERKEZİ
+ÇAMLIKULE - ŞİRİNYER AKTARMA MERKEZİ
+... (+7 rows)",,human_verified,,pending,,,,
+tr_013,native_200,izmir_ulasim,,Bayraklı Şehir Hastanesi ile ilgili duyurudan etkilenen hat sayısı kaçtır?,SELECT COUNT(DISTINCT dh.hat_no) FROM duyuru d JOIN duyuru_hat dh ON d.duyuru_id = dh.duyuru_id WHERE d.başlık LIKE '%Bayraklı Şehir Hastanesi%',SUCCESS,"COUNT(DISTINCT dh.hat_no)
+8",,human_verified,,pending,,,,
+tr_014,native_200,izmir_ulasim,,Karşıyaka İskele'de biten ve vapur bağlantısı olan hatlar nelerdir?,"SELECT h.hat_no, h.hat_adı FROM hat h JOIN hat_bağlantı hb ON h.hat_no = hb.hat_no JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id WHERE h.bitiş_noktası = 'KARŞIYAKA İSKELE' AND b.tip_adı = 'VAPUR'",SUCCESS,"hat_no | hat_adı
+126 | CUMHURİYET MAHALLESİ - KARŞIYAKA
+135 | DOĞANÇAY - KARŞIYAKA
+136 | ÖRNEKKÖY - KARŞIYAKA
+137 | YAMANLAR - KARŞIYAKA
+196 | NAFİZ GÜRMAN - KARŞIYAKA İSKELE
+... (+9 rows)",,human_verified,,pending,,,,
+tr_015,native_200,izmir_ulasim,,Farklı hatların rotalarında en çok ortak olarak bulunan durağın adı nedir?,"SELECT d.durak_adı FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id GROUP BY d.durak_id, d.durak_adı ORDER BY COUNT(DISTINCT dh.hat_no) DESC LIMIT 1",SUCCESS,"durak_adı
+Kız Yurdu",,human_verified,,pending,,,,
+tr_016,native_200,izmir_ulasim,,202 numaralı hattın gidiş yönündeki ilk ve son sefer saatleri nedir?,"SELECT gidiş_ilk_sefer, gidiş_son_sefer FROM hat WHERE hat_no = 202",SUCCESS,"gidiş_ilk_sefer | gidiş_son_sefer
+00:00 | 04:00",,human_verified,,pending,,,,
+tr_017,native_200,izmir_ulasim,,Duyuruların her biri kaç hattı etkiliyor?,"SELECT d.başlık, COUNT(*) FROM duyuru d JOIN duyuru_hat dh ON d.duyuru_id = dh.duyuru_id GROUP BY d.duyuru_id, d.başlık",SUCCESS,"başlık | COUNT(*)
+TEİAŞ MİTHATPAŞA CAD. GECE ÇALIŞMASI | 7
+FERAHLI MAHALLESİ 3513 SOKAK ASFALT SERİM ÇALIŞMALARI | 1
+GÜMRÜK HATLARI İZSU ÇALIŞMASI | 8
+41-42-46 VE 475 NO.LU HATLARIMIZDA GEÇİCİ GÜZERGAH DEĞİŞİKLİKLERİ | 4
+177 NO.LU HATTIMIZDA GEÇİCİ GÜZERGAH DEĞİŞİKLİĞİ | 1
+... (+26 rows)",,human_verified,,pending,,,,
+tr_018,native_200,izmir_ulasim,,Durağı 300'den fazla olan hatların sayısı kaçtır?,"SELECT COUNT(*) FROM (SELECT hat_no, COUNT(*) AS n FROM durak_hat GROUP BY hat_no) x WHERE x.n > 300",SUCCESS,"COUNT(*)
+2",,human_verified,,pending,,,,
+tr_019,native_200,izmir_ulasim,,Metroya bağlanan hatlardan ilk seferi 06.00'dan önce olanların sayısı kaçtır?,SELECT COUNT(*) FROM hat h JOIN hat_bağlantı hb ON h.hat_no = hb.hat_no JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id WHERE b.tip_adı = 'METRO' AND h.gidiş_ilk_sefer < '06:00',SUCCESS,"COUNT(*)
+27",,human_verified,,pending,,,,
+tr_020,native_200,izmir_ulasim,,Konak'a giden hatların sayısı nedir?,SELECT COUNT(*) FROM hat WHERE bitiş_noktası = 'KONAK',SUCCESS,"COUNT(*)
+50",,human_verified,,pending,,,,
+tr_021,native_200,izmir_ulasim,,Otogar'dan kalkan hatlar hangileridir?,"SELECT hat_no, hat_adı FROM hat WHERE başlangıç_noktası = 'OTOGAR'",SUCCESS,"hat_no | hat_adı
+54 | OTOGAR - KEMER AKTARMA MERKEZİ
+277 | OTOGAR - ADATEPE
+302 | OTOGAR - KONAK
+555 | OTOGAR - HALKAPINAR METRO
+651 | OTOGAR - YILDIZEVLER
+... (+2 rows)",,human_verified,,pending,,,,
+tr_022,native_200,izmir_ulasim,,Ring hatlarının numaralarını listele.,SELECT hat_no FROM hat WHERE (açıklama LIKE '%RİNG HAT%' OR açıklama LIKE '%ring hat%'),SUCCESS,"hat_no
+18
+19
+20
+21
+23
+... (+29 rows)",,human_verified,,pending,,,,
+tr_023,native_200,izmir_ulasim,,Gidiş yönündeki son seferi gece yarısından sonra ve 05.00'dan önce olan hatları listele.,"SELECT hat_no, hat_adı FROM hat WHERE gidiş_son_sefer > '00:00' AND gidiş_son_sefer < '05:00'",SUCCESS,"hat_no | hat_adı
+8 | GÜZELBAHÇE - FAHRETTİN ALTAY AKTARMA MERKEZİ
+53 | MTK ALTINDAĞ - HALKAPINAR METRO
+82 | SİTELER - FAHRETTİN ALTAY AKTARMA MERKEZİ
+128 | EGEKENT 2 - EGEKENT AKTARMA
+168 | EVKA 4 - HALKAPINAR METRO
+... (+34 rows)",,human_verified,,pending,,,,
+tr_024,native_200,izmir_ulasim,,Havaalanına bağlanan hatların adları nelerdir?,SELECT h.hat_adı FROM hat h JOIN hat_bağlantı hb ON h.hat_no = hb.hat_no JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id WHERE b.tip_adı = 'HAVAALANI',SUCCESS,"hat_adı
+MAVİŞEHİR AKTARMA MERKEZİ - HAVALİMANI
+CUMHURİYET MEYDANI - HAVALİMANI
+BORNOVA METRO - HAVALİMANI
+ŞİRİNYER AKTARMA MERKEZİ - HAVALİMANI",,human_verified,,pending,,,,
+tr_025,native_200,izmir_ulasim,,Kiraz-Otogar hattının duraklarının sayısı kaçtır?,SELECT COUNT(*) FROM hat h JOIN durak_hat dh ON h.hat_no = dh.hat_no WHERE h.hat_adı = 'KİRAZ - OTOGAR',SUCCESS,"COUNT(*)
+384",,human_verified,,pending,,,,
+tr_026,native_200,izmir_ulasim,,Otogara bağlantısı olan hatların geçtiği farklı durakların sayısını ver.,SELECT COUNT(DISTINCT dh.durak_id) FROM hat_bağlantı hb JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id JOIN durak_hat dh ON hb.hat_no = dh.hat_no WHERE b.tip_adı = 'OTOGAR',SUCCESS,"COUNT(DISTINCT dh.durak_id)
+1224",,human_verified,,pending,,,,
+tr_027,native_200,izmir_ulasim,,İskelelerde sona eren hatların sayısı kaçtır?,SELECT COUNT(*) FROM hat WHERE bitiş_noktası LIKE '%İSKELE%',SUCCESS,"COUNT(*)
+39",,human_verified,,pending,,,,
+tr_028,native_200,izmir_ulasim,,Geçerlilik süresi 5 yıldan uzun olan duyuruların başlıklarını listele.,"SELECT başlık FROM duyuru WHERE bitiş_zamanı > (CAST(substr(başlangıç_zamanı, 1, 4) AS INTEGER) + 5) || substr(başlangıç_zamanı, 5)",SUCCESS,"başlık
+Yağışlı havalarda geçerli olmak üzere, İzmir Bayraklı Şehir Hastanesi yerleşkesi içerisinde bulunan taşıt yollarının fiziki durumunun trafik güvenliği açısından risk oluşturması nedeniyle, hastane içerisinde hizmet veren hatlarımız üst kotta bulunan Poliklinik 1 girişine yakın konumda geçici duraktan hizmet verecek olup, Poliklinik 1 ve Poliklinik 2 durakları kullanılmayacaktır.
+Seferihisar...",,human_verified,,pending,,,,
+tr_029,native_200,izmir_ulasim,,Karya durağı duyurusundan etkilenen hatların başlangıç noktalarını listele.,SELECT DISTINCT h.başlangıç_noktası FROM duyuru d JOIN duyuru_hat dh ON d.duyuru_id = dh.duyuru_id JOIN hat h ON dh.hat_no = h.hat_no WHERE d.başlık LIKE '%KARYA%',SUCCESS,"başlangıç_noktası
+YAKAKENT MAHALLESİ
+MUSTAFA KEMAL MAHALLESİ
+İNÖNÜ MAHALLESİ
+ŞİRİNEVLER
+EGEKENT 2
+... (+11 rows)",,human_verified,,pending,,,,
+tr_030,native_200,izmir_ulasim,,Fahrettin Altay Aktarma Merkezi duraklarından geçen ve metro bağlantısı olan hatlar hangileridir?,SELECT DISTINCT dh.hat_no FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id JOIN hat_bağlantı hb ON dh.hat_no = hb.hat_no JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id WHERE d.durak_adı = 'Fahrettin Altay Aktarma Merkezi' AND b.tip_adı = 'METRO',SUCCESS,"hat_no
+6
+7
+24
+945
+946
+... (+22 rows)",,human_verified,,pending,,,,
+tr_031,native_200,izmir_ulasim,,Bahribaba durağından geçen hatların isimleri ve bitiş noktaları nelerdir?,"SELECT DISTINCT h.hat_adı, h.bitiş_noktası FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id JOIN hat h ON dh.hat_no = h.hat_no WHERE d.durak_adı = 'Bahribaba'",SUCCESS,"hat_adı | bitiş_noktası
+ÇİMENTEPE SİTESİ - KONAK | KONAK
+KADRİYE MAHALLESİ - KONAK | KONAK
+KAYNAK - KONAK | KONAK
+İNÖNÜ - KONAK | KONAK
+LİMONTEPE - KONAK | KONAK
+... (+18 rows)",,human_verified,,pending,,,,
+tr_032,native_200,izmir_ulasim,,Tınaztepe - Lozan Meydanı hattının etkilendiği duyuruların başlıklarını ve bitiş tarihlerini listele.,"SELECT d.başlık, d.bitiş_zamanı FROM duyuru d JOIN duyuru_hat dh ON d.duyuru_id = dh.duyuru_id JOIN hat h ON dh.hat_no = h.hat_no WHERE h.hat_adı = 'TINAZTEPE - LOZAN MEYDANI'",SUCCESS,"başlık | bitiş_zamanı
+İZSU GAZİOSMAN PAŞA BLV. ÇALIŞMASI 3. ETAP | 2026-12-31 00:00:00
+ÇANKAYA DURAĞININ GEÇİCİ OLARAK HİZMET DIŞI KALMASI | 2026-12-31 00:00:00",,human_verified,,pending,,,,
+tr_033,native_200,izmir_ulasim,,Narlıdere'den kalkan hatların geçtiği duraklarda kaç farklı durak adı kullanılmış?,SELECT COUNT(DISTINCT d.durak_adı) FROM hat h JOIN durak_hat dh ON h.hat_no = dh.hat_no JOIN durak d ON dh.durak_id = d.durak_id WHERE h.başlangıç_noktası = 'NARLIDERE',SUCCESS,"COUNT(DISTINCT d.durak_adı)
+97",,human_verified,,pending,,,,
+tr_034,native_200,izmir_ulasim,,Bornova Metro-Havalimanı hattı hangi bağlantı tiplerine sahiptir?,SELECT b.tip_adı FROM hat h JOIN hat_bağlantı hb ON h.hat_no = hb.hat_no JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id WHERE h.hat_adı = 'BORNOVA METRO - HAVALİMANI',SUCCESS,"tip_adı
+METRO
+IZBAN
+HAVAALANI
+OTOGAR",,human_verified,,pending,,,,
+tr_035,native_200,izmir_ulasim,,Adı Çiftlik olan duraklardan geçen hatların başlangıç noktalarını listele.,SELECT DISTINCT h.başlangıç_noktası FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id JOIN hat h ON dh.hat_no = h.hat_no WHERE d.durak_adı = 'Çiftlik',SUCCESS,"başlangıç_noktası
+ÖZDERE
+TORBALI
+DEMİRCİ
+PANCAR AKTARMA MERKEZİ
+BAYINDIR
+... (+29 rows)",,human_verified,,pending,,,,
+tr_036,native_200,izmir_ulasim,,Aralık 2026'da başlayan duyurulardan etkilenen hatlar hangileri?,SELECT DISTINCT dh.hat_no FROM duyuru d JOIN duyuru_hat dh ON d.duyuru_id = dh.duyuru_id WHERE d.başlangıç_zamanı LIKE '2026-12%',SUCCESS,"hat_no
+10
+35
+36
+121
+253
+... (+34 rows)",,human_verified,,pending,,,,
+tr_037,native_200,izmir_ulasim,,Vapur bağlantısı olan hatların geçtiği duraklardan en çok tekrarlanan durağın adı nedir?,SELECT d.durak_adı FROM hat_bağlantı hb JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id JOIN durak_hat dh ON hb.hat_no = dh.hat_no JOIN durak d ON dh.durak_id = d.durak_id WHERE b.tip_adı = 'VAPUR' GROUP BY d.durak_adı ORDER BY COUNT(*) DESC LIMIT 1,SUCCESS,"durak_adı
+Karşıyaka İskele",,human_verified,,pending,,,,
+tr_038,native_200,izmir_ulasim,,İzban bağlantılı hatlardan Bornova Metro'da bitenler hangileridir?,"SELECT h.hat_no, h.hat_adı FROM hat h JOIN hat_bağlantı hb ON h.hat_no = hb.hat_no JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id WHERE b.tip_adı = 'IZBAN' AND h.bitiş_noktası = 'BORNOVA METRO'",SUCCESS,"hat_no | hat_adı
+800 | MENEMEN AKTARMA - BORNOVA METRO",,human_verified,,pending,,,,
+tr_039,native_200,izmir_ulasim,,Duyurudan etkilenen hatların geçtiği farklı durak sayısı nedir?,SELECT COUNT(DISTINCT dh.durak_id) FROM durak_hat dh WHERE dh.hat_no IN (SELECT hat_no FROM duyuru_hat),SUCCESS,"COUNT(DISTINCT dh.durak_id)
+4413",,human_verified,,pending,,,,
+tr_040,native_200,izmir_ulasim,,"Enlemi 38,5'ten büyük olan duraklardan kaç farklı otobüs hattı geçiyor?",SELECT COUNT(DISTINCT dh.hat_no) FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id WHERE d.enlem > 38.5,SUCCESS,"COUNT(DISTINCT dh.hat_no)
+100",,human_verified,,pending,,,,
+tr_041,native_200,izmir_ulasim,,697 ve 806 numaralı hatların ikisinin de uğradığı kaç durak var?,SELECT COUNT(*) FROM (SELECT durak_id FROM durak_hat WHERE hat_no = 697 INTERSECT SELECT durak_id FROM durak_hat WHERE hat_no = 806) x,SUCCESS,"COUNT(*)
+347",,human_verified,,pending,,,,
+tr_042,native_200,izmir_ulasim,,Herhangi bir duyurudan etkilenen ring hatların numaraları ve adları nelerdir?,"SELECT hat_no, hat_adı FROM hat WHERE (açıklama LIKE '%RİNG HAT%' OR açıklama LIKE '%ring hat%') AND hat_no IN (SELECT hat_no FROM duyuru_hat)",SUCCESS,"hat_no | hat_adı
+327 | İNÖNÜ MAHALLESİ - BOSTANLI İSKELE
+532 | BAYRAKLI ŞEHİR HASTANESİ - BOSTANLI İSKELE
+533 | BAYRAKLI ŞEHİR HASTANESİ - BORNOVA METRO
+534 | BAYRAKLI ŞEHİR HASTANESİ -  HALKAPINAR METRO
+535 | BAYRAKLI ŞEHİR HASTANESİ - EGEKENT AKTARMA MERKEZİ
+... (+4 rows)",,human_verified,,pending,,,,
+tr_043,native_200,izmir_ulasim,,Her bağlantı türünde kaç otobüs hattı bulunuyor?,"SELECT b.tip_adı, COUNT(DISTINCT hb.hat_no) FROM hat_bağlantı hb JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id GROUP BY b.tip_adı",SUCCESS,"tip_adı | COUNT(DISTINCT hb.hat_no)
+HAVAALANI | 4
+IZBAN | 249
+METRO | 200
+OTOGAR | 19
+VAPUR | 105",,human_verified,,pending,,,,
+tr_044,native_200,izmir_ulasim,,En çok durağı olan 5 hattı listele.,"SELECT h.hat_no, h.hat_adı FROM hat h JOIN (SELECT hat_no, COUNT(*) AS n FROM durak_hat GROUP BY hat_no) x ON h.hat_no = x.hat_no ORDER BY x.n DESC LIMIT 5",SUCCESS,"hat_no | hat_adı
+697 | BEYDAĞ - İZMİR OTOGAR
+806 | KİRAZ - OTOGAR
+858 | BAYINDIR - İZMİR OTOGAR
+987 | ÜRKMEZ - FAHRETTİN ALTAY AKTARMA MERKEZİ
+775 | ÖZDERE - CUMAOVASI AKTARMA MERKEZİ",,human_verified,,pending,,,,
+tr_045,native_200,izmir_ulasim,,Gidiş yönünde son seferi 23.30'dan sonra veya 05.00'dan önce olan kaç hat var?,SELECT COUNT(*) FROM hat WHERE gidiş_son_sefer > '23:30' OR gidiş_son_sefer < '05:00',SUCCESS,"COUNT(*)
+88",,human_verified,,pending,,,,
+tr_046,native_200,izmir_ulasim,,Otobüs hatlarının en sık son bulduğu beş nokta neresi?,SELECT bitiş_noktası FROM hat GROUP BY bitiş_noktası ORDER BY COUNT(*) DESC LIMIT 5,SUCCESS,"bitiş_noktası
+KONAK
+FAHRETTİN ALTAY AKTARMA MERKEZİ
+BORNOVA METRO
+BOSTANLI İSKELE
+HALKAPINAR METRO",,human_verified,,pending,,,,
+tr_047,native_200,izmir_ulasim,,En çok durakta kullanılan üç durak adı hangileri?,SELECT durak_adı FROM durak GROUP BY durak_adı ORDER BY COUNT(*) DESC LIMIT 3,SUCCESS,"durak_adı
+Çiftlik
+Park
+Fahrettin Altay Aktarma Merkezi",,human_verified,,pending,,,,
+tr_048,native_200,izmir_ulasim,,Durak bilgisi bulunan hatlarda ortalama durak sayısı nedir?,"SELECT AVG(x.n) FROM (SELECT hat_no, COUNT(*) AS n FROM durak_hat GROUP BY hat_no) x",SUCCESS,"AVG(x.n)
+71.9375",,human_verified,,pending,,,,
+tr_049,native_200,izmir_ulasim,,Hat sayısı 20'den fazla olan durak sayısı kaçtır?,SELECT COUNT(*) FROM (SELECT durak_id FROM durak_hat GROUP BY durak_id HAVING COUNT(*) > 20) x,SUCCESS,"COUNT(*)
+31",,human_verified,,pending,,,,
+tr_050,native_200,izmir_ulasim,,Gidiş ve dönüş yönlerinde hiçbir sefer saati bilgisi bulunmayan kaç hat var?,SELECT COUNT(*) FROM hat WHERE gidiş_ilk_sefer IS NULL AND gidiş_son_sefer IS NULL AND dönüş_ilk_sefer IS NULL AND dönüş_son_sefer IS NULL,SUCCESS,"COUNT(*)
+78",,human_verified,,pending,,,,
+tr_051,native_200,izmir_ulasim,,En kuzeydeki ve en güneydeki durakların isimleri nelerdir?,SELECT DISTINCT durak_adı FROM durak WHERE enlem = (SELECT MAX(enlem) FROM durak) OR enlem = (SELECT MIN(enlem) FROM durak),SUCCESS,"durak_adı
+Gökçealan Tarla
+Güneşli",,human_verified,,pending,,,,
+tr_052,native_200,izmir_ulasim,,Duyurular başladıkları aya göre gruplandığında her ayda kaç duyuru var?,"SELECT substr(başlangıç_zamanı, 1, 7) AS ay, COUNT(*) FROM duyuru GROUP BY substr(başlangıç_zamanı, 1, 7)",SUCCESS,"ay | COUNT(*)
+2021-10 | 2
+2023-09 | 1
+2025-10 | 1
+2026-04 | 2
+2026-06 | 1
+... (+6 rows)",,human_verified,,pending,,,,
+tr_053,native_200,izmir_ulasim,,En az 6 otobüs hattının kalkış yaptığı başlangıç noktaları hangileridir?,SELECT başlangıç_noktası FROM hat GROUP BY başlangıç_noktası HAVING COUNT(*) >= 6,SUCCESS,"başlangıç_noktası
+EVKA 4
+OTOGAR
+TINAZTEPE
+YENİ FOÇA",,human_verified,,pending,,,,
+tr_054,native_200,izmir_ulasim,,Duraklarda toplam kaç farklı ad kullanılmış?,SELECT COUNT(DISTINCT durak_adı) FROM durak,SUCCESS,"COUNT(DISTINCT durak_adı)
+5366",,human_verified,,pending,,,,
+tr_055,native_200,izmir_ulasim,,"Her bağlantı türü için, o türe bağlanan hatların ortalama durak sayısı nedir?","SELECT b.tip_adı, AVG(x.n) FROM hat_bağlantı hb JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id JOIN (SELECT hat_no, COUNT(*) AS n FROM durak_hat GROUP BY hat_no) x ON hb.hat_no = x.hat_no GROUP BY b.tip_adı",SUCCESS,"tip_adı | AVG(x.n)
+HAVAALANI | 55.5
+IZBAN | 73.63855421686748
+METRO | 59.25
+OTOGAR | 121.57894736842105
+VAPUR | 53.27619047619048",,human_verified,,pending,,,,
+tr_056,native_200,izmir_ulasim,,Gidiş yönündeki ilk seferi sabah 06.00'dan önce olan kaç hat var?,SELECT COUNT(*) FROM hat WHERE gidiş_ilk_sefer < '06:00',SUCCESS,"COUNT(*)
+63",,human_verified,,pending,,,,
+tr_057,native_200,izmir_ulasim,,Herhangi bir bağlantı tipi bulunmayan kaç hat vardır?,SELECT COUNT(*) FROM hat h WHERE NOT EXISTS (SELECT 1 FROM hat_bağlantı hb WHERE hb.hat_no = h.hat_no),SUCCESS,"COUNT(*)
+78",,human_verified,,pending,,,,
+tr_058,native_200,izmir_ulasim,,Hem metro hem de vapur bağlantısı bulunan hatların numaraları nelerdir?,SELECT hb.hat_no FROM hat_bağlantı hb JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id WHERE b.tip_adı = 'METRO' INTERSECT SELECT hb.hat_no FROM hat_bağlantı hb JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id WHERE b.tip_adı = 'VAPUR',SUCCESS,"hat_no
+5
+10
+15
+18
+19
+... (+60 rows)",,human_verified,,pending,,,,
+tr_059,native_200,izmir_ulasim,,Durak sayısı tüm hatların ortalama durak sayısından fazla olan kaç hat vardır?,"SELECT COUNT(*) FROM (SELECT hat_no, COUNT(*) AS n FROM durak_hat GROUP BY hat_no) x WHERE x.n > (SELECT AVG(y.n) FROM (SELECT hat_no, COUNT(*) AS n FROM durak_hat GROUP BY hat_no) y)",SUCCESS,"COUNT(*)
+173",,human_verified,,pending,,,,
+tr_060,native_200,izmir_ulasim,,İZBAN bağlantısı bulunan ancak metro bağlantısı bulunmayan kaç hat vardır?,SELECT COUNT(*) FROM (SELECT hb.hat_no FROM hat_bağlantı hb JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id WHERE b.tip_adı = 'IZBAN' EXCEPT SELECT hb.hat_no FROM hat_bağlantı hb JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id WHERE b.tip_adı = 'METRO') x,SUCCESS,"COUNT(*)
+160",,human_verified,,pending,,,,
+tr_061,native_200,izmir_ulasim,,En fazla durağa sahip hattın geçtiği duraklar arasında kaç farklı durak adı bulunmaktadır?,"SELECT COUNT(DISTINCT d.durak_adı) FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id WHERE dh.hat_no = (SELECT x.hat_no FROM (SELECT hat_no, COUNT(*) AS n FROM durak_hat GROUP BY hat_no) x ORDER BY x.n DESC LIMIT 1)",SUCCESS,"COUNT(DISTINCT d.durak_adı)
+209",,human_verified,,pending,,,,
+tr_062,native_200,izmir_ulasim,,Hiçbir duyurudan etkilenmeyen ve bitiş noktası Konak olan kaç hat vardır?,SELECT COUNT(*) FROM hat WHERE bitiş_noktası = 'KONAK' AND hat_no NOT IN (SELECT hat_no FROM duyuru_hat),SUCCESS,"COUNT(*)
+39",,human_verified,,pending,,,,
+tr_063,native_200,izmir_ulasim,,Yalnızca bir hattın geçtiği kaç durak bulunmaktadır?,SELECT COUNT(*) FROM (SELECT durak_id FROM durak_hat GROUP BY durak_id HAVING COUNT(*) = 1) x,SUCCESS,"COUNT(*)
+5881",,human_verified,,pending,,,,
+tr_064,native_200,izmir_ulasim,,Bahribaba durağından geçen hatlar arasında en erken ilk gidiş seferi saat kaçtadır?,SELECT MIN(h.gidiş_ilk_sefer) FROM hat h WHERE h.hat_no IN (SELECT dh.hat_no FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id WHERE d.durak_adı = 'Bahribaba'),SUCCESS,"MIN(h.gidiş_ilk_sefer)
+00:00",,human_verified,,pending,,,,
+tr_065,native_200,izmir_ulasim,,"Etkilediği hat sayısı, duyuru başına düşen ortalama etkilenen hat sayısından fazla olan duyuruların başlıkları nelerdir?","SELECT d.başlık FROM duyuru d JOIN duyuru_hat dh ON d.duyuru_id = dh.duyuru_id GROUP BY d.duyuru_id, d.başlık HAVING COUNT(*) > (SELECT AVG(x.n) FROM (SELECT COUNT(*) AS n FROM duyuru_hat GROUP BY duyuru_id) x)",SUCCESS,"başlık
+TEİAŞ MİTHATPAŞA CAD. GECE ÇALIŞMASI
+GÜMRÜK HATLARI İZSU ÇALIŞMASI
+41-42-46 VE 475 NO.LU HATLARIMIZDA GEÇİCİ GÜZERGAH DEĞİŞİKLİKLERİ
+KARYA DURAĞIMIZA ALTERNATİF GEÇİCİ DURAK  TESİSİ
+İZSU - OZAN ABAY CADDESİ - 1. ETAP ALTYAPI ÇALIŞMASI
+... (+5 rows)",,human_verified,,pending,,,,
+tr_066,native_200,izmir_ulasim,,Hiçbir hattın geçmediği kaç durak vardır?,SELECT COUNT(*) FROM durak d WHERE NOT EXISTS (SELECT 1 FROM durak_hat dh WHERE dh.durak_id = d.durak_id),SUCCESS,"COUNT(*)
+77",,human_verified,,pending,,,,
+tr_067,native_200,izmir_ulasim,,Son seferi en geç olan hat ile aynı başlangıç noktasından kalkan diğer hatların numaraları nelerdir?,SELECT hat_no FROM hat WHERE başlangıç_noktası IN (SELECT başlangıç_noktası FROM hat WHERE gidiş_son_sefer = (SELECT MAX(gidiş_son_sefer) FROM hat)) AND hat_no NOT IN (SELECT hat_no FROM hat WHERE gidiş_son_sefer = (SELECT MAX(gidiş_son_sefer) FROM hat)),SUCCESS,"hat_no
+597
+699",,human_verified,,pending,,,,
+tr_068,native_200,izmir_ulasim,,Hem Bahribaba hem de Kız Yurdu durağından geçen hatların numaraları nelerdir?,SELECT dh.hat_no FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id WHERE d.durak_adı = 'Bahribaba' INTERSECT SELECT dh.hat_no FROM durak d JOIN durak_hat dh ON d.durak_id = dh.durak_id WHERE d.durak_adı = 'Kız Yurdu',SUCCESS,"hat_no
+15
+21
+29
+30
+32
+... (+7 rows)",,human_verified,,pending,,,,
+tr_069,native_200,izmir_ulasim,,Birden fazla bağlantı tipine sahip kaç hat bulunmaktadır?,SELECT COUNT(*) FROM (SELECT hat_no FROM hat_bağlantı GROUP BY hat_no HAVING COUNT(*) > 1) x,SUCCESS,"COUNT(*)
+162",,human_verified,,pending,,,,
+tr_070,native_200,izmir_ulasim,,En fazla hattı etkileyen duyurudan etkilenen hatların bitiş noktaları nelerdir?,SELECT DISTINCT h.bitiş_noktası FROM hat h JOIN duyuru_hat dh ON h.hat_no = dh.hat_no WHERE dh.duyuru_id = (SELECT duyuru_id FROM duyuru_hat GROUP BY duyuru_id ORDER BY COUNT(*) DESC LIMIT 1),SUCCESS,"bitiş_noktası
+TEKELİ
+ÇAYBAŞI
+TORBALI
+TORBALI AKTARMA MERKEZİ",,human_verified,,pending,,,,
+tr_071,native_200,izmir_ilce,,Çiğli ilçesinde kaç eczane bulunmaktadır?,SELECT COUNT(*) FROM eczane e JOIN ilçe i ON e.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'ÇİĞLİ',SUCCESS,"COUNT(*)
+83",,human_verified,,pending,,,,
+tr_072,native_200,izmir_ilce,,Adında Şifa geçen eczanelerin sayısı kaçtır?,SELECT COUNT(*) FROM eczane WHERE eczane_adı LIKE '%ŞİFA%' OR eczane_adı LIKE '%SIFA%' OR eczane_adı LIKE '%ŞIFA%' OR eczane_adı LIKE '%SİFA%',SUCCESS,"COUNT(*)
+15",,human_verified,,pending,,,,
+tr_073,native_200,izmir_ilce,,Adı tam olarak Şahin Eczanesi olan kaç eczane var?,"SELECT COUNT(*) FROM eczane WHERE eczane_adı IN ('ŞAHİN ECZANESİ', 'SAHIN ECZANESİ')",SUCCESS,"COUNT(*)
+3",,human_verified,,pending,,,,
+tr_074,native_200,izmir_ilce,,Adı tam olarak Sağlık Eczanesi olan eczaneler hangi ilçelerde bulunuyor?,"SELECT DISTINCT i.ilçe_adı FROM eczane e JOIN ilçe i ON e.ilçe_id = i.ilçe_id WHERE e.eczane_adı IN ('SAĞLIK ECZANESİ', 'SAGLIK ECZANESİ', 'SAĞLIK ECZANESİ')",SUCCESS,"ilçe_adı
+KİRAZ
+SELÇUK
+MENEMEN
+BAYINDIR",,human_verified,,pending,,,,
+tr_075,native_200,izmir_ilce,,Kınık ilçesinin 2023 yılındaki kadın nüfusu kaçtır?,SELECT n.kadın_nüfus FROM nüfus n JOIN ilçe i ON n.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'KINIK' AND n.yıl = 2023,SUCCESS,"kadın_nüfus
+14584",,human_verified,,pending,,,,
+tr_076,native_200,izmir_ilce,,Kiraz ilçesinde bulunan eczanelerin adları nelerdir?,SELECT e.eczane_adı FROM eczane e JOIN ilçe i ON e.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'KİRAZ',SUCCESS,"eczane_adı
+BİR EYLÜL ECZANESİ
+ÖZYILMAZ ECZANESİ
+KİRAZ ECZANESİ
+ORHANLAR ECZANESİ
+YAŞAM ECZANESİ
+... (+6 rows)",,human_verified,,pending,,,,
+tr_077,native_200,izmir_ilce,,Şirinyer nöbet bölgesinde kaç eczane bulunmaktadır?,SELECT COUNT(*) FROM eczane e JOIN nöbet_bölgesi b ON e.bölge_id = b.bölge_id WHERE b.bölge_adı = 'ŞİRİNYER',SUCCESS,"COUNT(*)
+49",,human_verified,,pending,,,,
+tr_078,native_200,izmir_ilce,,Ödemiş ilçesindeki mahallelerden toplam kaç askıda fatura başvurusu yapılmıştır?,SELECT SUM(a.başvuru_sayısı) FROM askıda_fatura_başvuru a JOIN mahalle m ON a.mahalle_id = m.mahalle_id JOIN ilçe i ON m.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'ÖDEMİŞ',SUCCESS,"SUM(a.başvuru_sayısı)
+82",,human_verified,,pending,,,,
+tr_079,native_200,izmir_ilce,,Yaşam Eczanesi adıyla kayıtlı kaç eczane vardır?,"SELECT COUNT(*) FROM eczane WHERE eczane_adı IN ('YAŞAM ECZANESİ', 'YASAM ECZANESİ')",SUCCESS,"COUNT(*)
+5",,human_verified,,pending,,,,
+tr_080,native_200,izmir_ilce,,Kırsal işyeri abone tiplerinin adları nelerdir?,SELECT tip_adı FROM abone_tipi WHERE tip_adı LIKE 'KIRSAL İŞYER%',SUCCESS,"tip_adı
+KIRSAL İŞYERİ ( KÖY)
+KIRSAL İŞYERİ ( MAHALLE)
+KIRSAL İŞYERİ (MERKEZ)
+KIRSAL İŞYERİI (BELDE)",,human_verified,,pending,,,,
+tr_081,native_200,izmir_ilce,,Karaburun'un 2023 yılındaki ibadethane abone sayısı kaçtır?,SELECT s.abone_sayısı FROM su_abone s JOIN abone_tipi t ON s.abone_tipi_id = t.abone_tipi_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'KARABURUN' AND t.tip_adı = 'İBADETHANELER' AND s.yıl = 2023,SUCCESS,"abone_sayısı
+24",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_082,native_200,izmir_ilce,,Deniz Eczanesi adlı eczaneler hangi ilçelerde bulunmaktadır?,"SELECT DISTINCT i.ilçe_adı FROM eczane e JOIN ilçe i ON e.ilçe_id = i.ilçe_id WHERE e.eczane_adı IN ('DENİZ ECZANESİ', 'DENIZ ECZANESİ', 'DENİZ')",SUCCESS,"ilçe_adı
+URLA
+BUCA
+ALİAĞA
+ÖDEMİŞ
+MENEMEN
+... (+4 rows)",,human_verified,,pending,,,,
+tr_083,native_200,izmir_ilce,,Bayındır'ın 2022 ve 2023 yıllarındaki erkek nüfusu kaçtır?,"SELECT n.yıl, n.erkek_nüfus FROM nüfus n JOIN ilçe i ON n.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'BAYINDIR' AND n.yıl IN (2022, 2023)",SUCCESS,"yıl | erkek_nüfus
+2022 | 19961
+2023 | 20280",,human_verified,,pending,,,,
+tr_084,native_200,izmir_ilce,,Adında İnönü geçen mahallelerin adları ve bulundukları ilçeler nelerdir?,"SELECT m.mahalle_adı, i.ilçe_adı FROM mahalle m JOIN ilçe i ON m.ilçe_id = i.ilçe_id WHERE m.mahalle_adı LIKE '%İNÖNÜ%'",SUCCESS,"mahalle_adı | ilçe_adı
+İNÖNÜ | KARŞIYAKA
+2. İNÖNÜ | NARLIDERE
+İNÖNÜ | BORNOVA
+İNÖNÜ | BUCA
+İNÖNÜ | ÖDEMİŞ
+... (+6 rows)",,human_verified,,pending,,,,
+tr_085,native_200,izmir_ilce,,Buca'nın 2023 yılındaki toplam nüfusu kaçtır?,SELECT n.erkek_nüfus + n.kadın_nüfus FROM nüfus n JOIN ilçe i ON n.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'BUCA' AND n.yıl = 2023,SUCCESS,"n.erkek_nüfus + n.kadın_nüfus
+523487",,human_verified,,pending,,,,
+tr_086,native_200,izmir_ilce,,En fazla eczaneye sahip 5 nöbet bölgesinin adları ve eczane sayıları nelerdir?,"SELECT b.bölge_adı, COUNT(*) FROM eczane e JOIN nöbet_bölgesi b ON e.bölge_id = b.bölge_id GROUP BY b.bölge_id, b.bölge_adı ORDER BY COUNT(*) DESC, b.bölge_adı LIMIT 5",SUCCESS,"bölge_adı | COUNT(*)
+ÇİĞLİ | 88
+KARŞIYAKA 4 | 87
+KARŞIYAKA 3 | 73
+BORNOVA 3 | 66
+ÖDEMİŞ | 64",,human_verified,,pending,,,,
+tr_087,native_200,izmir_ilce,,"En çok başvurunun yapıldığı 3 mahallenin adları, ilçe adları ve toplam başvuru sayıları nelerdir?","SELECT m.mahalle_adı, i.ilçe_adı, SUM(a.başvuru_sayısı) FROM askıda_fatura_başvuru a JOIN mahalle m ON a.mahalle_id = m.mahalle_id JOIN ilçe i ON m.ilçe_id = i.ilçe_id GROUP BY m.mahalle_id, m.mahalle_adı, i.ilçe_adı ORDER BY SUM(a.başvuru_sayısı) DESC LIMIT 3",SUCCESS,"mahalle_adı | ilçe_adı | SUM(a.başvuru_sayısı)
+KÜÇÜK ÇİĞLİ | ÇİĞLİ | 112
+İNÖNÜ | BUCA | 107
+ONUR | BAYRAKLI | 98",,human_verified,,pending,,,,
+tr_088,native_200,izmir_ilce,,2023 yılında İzmir genelinde abone sayısı en fazla olan 5 abone tipi ve toplam abone sayıları nelerdir?,"SELECT t.tip_adı, SUM(s.abone_sayısı) FROM su_abone s JOIN abone_tipi t ON s.abone_tipi_id = t.abone_tipi_id WHERE s.yıl = 2023 GROUP BY t.tip_adı ORDER BY SUM(s.abone_sayısı) DESC LIMIT 5",SUCCESS,"tip_adı | SUM(s.abone_sayısı)
+KONUT | 1465933
+İŞYERİ | 148029
+ORMAN KÖYÜ VE ESKİ KÖYLER KONUT | 88377
+E.A. | 59087
+BELDE KONUT ABONELERİ | 43592",,human_verified,,pending,,,,
+tr_089,native_200,izmir_ilce,,Menemen'de başvuru yapılan kaç farklı mahalle var?,SELECT COUNT(*) FROM mahalle m JOIN ilçe i ON m.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'MENEMEN',SUCCESS,"COUNT(*)
+37",,human_verified,,pending,,,,
+tr_090,native_200,izmir_ilce,,Eczanelerinin tamamı aynı ilçede bulunmayan nöbet bölgeleri hangileridir?,"SELECT b.bölge_adı FROM eczane e JOIN nöbet_bölgesi b ON e.bölge_id = b.bölge_id GROUP BY b.bölge_id, b.bölge_adı HAVING COUNT(DISTINCT e.ilçe_id) > 1",SUCCESS,"bölge_adı
+ALTINDAĞ
+BALÇOVA
+BASIN SİTESİ
+BAYRAKLI
+BORNOVA 3
+... (+24 rows)",,human_verified,,pending,,,,
+tr_091,native_200,izmir_ilce,,2023 yılında kadın nüfusu erkek nüfusundan fazla olan ilçeler hangileridir?,SELECT i.ilçe_adı FROM nüfus n JOIN ilçe i ON n.ilçe_id = i.ilçe_id WHERE n.yıl = 2023 AND n.kadın_nüfus > n.erkek_nüfus,SUCCESS,"ilçe_adı
+BAYINDIR
+BORNOVA
+DİKİLİ
+KARŞIYAKA
+ÖDEMİŞ
+... (+11 rows)",,human_verified,,pending,,,,
+tr_092,native_200,izmir_ilce,,Torbalı'nın 2023 yılındaki yıllık nüfus artış hızı nedir?,SELECT n.yıllık_artış_hızı FROM nüfus n JOIN ilçe i ON n.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'TORBALI' AND n.yıl = 2023,SUCCESS,"yıllık_artış_hızı
+29.48312503562279",,human_verified,,pending,,,,
+tr_093,native_200,izmir_ilce,,Ocak 2021'den itibaren yapılan toplam başvuru sayısı kaçtır?,SELECT SUM(başvuru_sayısı) FROM askıda_fatura_başvuru WHERE tarih >= '2021-01-01',SUCCESS,"SUM(başvuru_sayısı)
+11",,human_verified,,pending,,,,
+tr_094,native_200,izmir_ilce,,Eczanesi en az olan 3 ilçe ve bu ilçelerde bulunan eczane sayısını listele.,"SELECT i.ilçe_adı, x.n FROM ilçe i JOIN (SELECT ilçe_id, COUNT(*) AS n FROM eczane GROUP BY ilçe_id) x ON i.ilçe_id = x.ilçe_id ORDER BY x.n ASC LIMIT 3",SUCCESS,"ilçe_adı | n
+BEYDAĞ | 4
+KARABURUN | 8
+KINIK | 10",,human_verified,,pending,,,,
+tr_095,native_200,izmir_ilce,,İlçesi tahmini olarak belirlenen kaç eczane bulunmaktadır?,SELECT COUNT(*) FROM eczane WHERE ilçe_kaynağı = 'tahmin',SUCCESS,"COUNT(*)
+198",,human_verified,,pending,,,,
+tr_096,native_200,izmir_ilce,,Bornova'nın 2010 ve 2023 yıllarındaki konut abonesi sayıları nelerdir?,"SELECT s.yıl, s.abone_sayısı FROM su_abone s JOIN abone_tipi t ON s.abone_tipi_id = t.abone_tipi_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'BORNOVA' AND t.tip_adı = 'KONUT' AND s.yıl IN (2010, 2023)",SUCCESS,"yıl | abone_sayısı
+2010 | 99940
+2023 | 138876",,human_verified,,pending,,,,
+tr_097,native_200,izmir_ilce,,Başvuru yapılan farklı günlerin sayısı kaçtır?,SELECT COUNT(DISTINCT tarih) FROM askıda_fatura_başvuru,SUCCESS,"COUNT(DISTINCT tarih)
+161",,human_verified,,pending,,,,
+tr_098,native_200,izmir_ilce,,Başvurusu bulunan mahallelerden adı rakamla başlayanlar hangileridir?,"SELECT DISTINCT mahalle_adı FROM mahalle WHERE substr(mahalle_adı, 1, 1) IN ('0','1','2','3','4','5','6','7','8','9')",SUCCESS,"mahalle_adı
+2. İNÖNÜ
+4 EYLÜL
+9 EYLÜL
+29 EKİM
+1.KADRİYE
+... (+7 rows)",,human_verified,,pending,,,,
+tr_099,native_200,izmir_ilce,,Başvuru yapılan mahalleler arasında Atatürk Mahallesi bulunan kaç ilçe var?,SELECT COUNT(DISTINCT ilçe_id) FROM mahalle WHERE mahalle_adı = 'ATATÜRK',SUCCESS,"COUNT(DISTINCT ilçe_id)
+18",,human_verified,,pending,,,,
+tr_100,native_200,izmir_ilce,,Bornova'daki nöbet bölgelerinin adları ve her birindeki eczane sayıları nelerdir?,"SELECT b.bölge_adı, COUNT(*) FROM eczane e JOIN nöbet_bölgesi b ON e.bölge_id = b.bölge_id JOIN ilçe i ON e.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'BORNOVA' GROUP BY b.bölge_adı",SUCCESS,"bölge_adı | COUNT(*)
+ALTINDAĞ | 18
+ATATÜRK | 14
+ATATÜRK OSMANGAZİ | 3
+BORNOVA 1 | 28
+BORNOVA 2 | 46
+... (+7 rows)",,human_verified,,pending,,,,
+tr_101,native_200,izmir_ilce,,Ocak 2021'de en fazla başvuru yapılan 3 ilçe hangileridir ve bu ilçelerde kaç başvuru yapılmıştır?,"SELECT i.ilçe_adı, SUM(a.başvuru_sayısı) FROM askıda_fatura_başvuru a JOIN mahalle m ON a.mahalle_id = m.mahalle_id JOIN ilçe i ON m.ilçe_id = i.ilçe_id WHERE a.tarih LIKE '2021-01%' GROUP BY i.ilçe_adı ORDER BY SUM(a.başvuru_sayısı) DESC LIMIT 3",SUCCESS,"ilçe_adı | SUM(a.başvuru_sayısı)
+KARABAĞLAR | 4
+BUCA | 3
+BAYRAKLI | 2",,human_verified,,pending,,,,
+tr_102,native_200,izmir_ilce,,Narlıdere'nin 2023 yılındaki işyeri abone sayısı kaçtır?,SELECT s.abone_sayısı FROM su_abone s JOIN abone_tipi t ON s.abone_tipi_id = t.abone_tipi_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'NARLIDERE' AND t.tip_adı = 'İŞYERİ' AND s.yıl = 2023,SUCCESS,"abone_sayısı
+1661",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_103,native_200,izmir_ilce,,2023 yılında toplam nüfusu 300 binden fazla olan ilçelerin adları ve eczane sayıları nelerdir?,"SELECT i.ilçe_adı, x.n FROM nüfus n JOIN ilçe i ON n.ilçe_id = i.ilçe_id JOIN (SELECT ilçe_id, COUNT(*) AS n FROM eczane GROUP BY ilçe_id) x ON i.ilçe_id = x.ilçe_id WHERE n.yıl = 2023 AND n.erkek_nüfus + n.kadın_nüfus > 300000",SUCCESS,"ilçe_adı | n
+BORNOVA | 198
+KARŞIYAKA | 261
+BUCA | 195
+KONAK | 256
+BAYRAKLI | 142
+... (+1 rows)",,human_verified,,pending,,,,
+tr_104,native_200,izmir_ilce,,Alsancak nöbet bölgesinde kaç eczane bulunmaktadır?,SELECT COUNT(*) FROM eczane e JOIN nöbet_bölgesi b ON e.bölge_id = b.bölge_id WHERE b.bölge_adı = 'ALSANCAK',SUCCESS,"COUNT(*)
+55",,human_verified,,pending,,,,
+tr_105,native_200,izmir_ilce,,İlçe nüfusuna göre en kalabalık ilk 5 ilçenin 2023 yılındaki konut abonesi sayıları ve toplam nüfusları nelerdir?,"SELECT i.ilçe_adı, s.abone_sayısı, n.erkek_nüfus + n.kadın_nüfus FROM su_abone s JOIN abone_tipi t ON s.abone_tipi_id = t.abone_tipi_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id JOIN nüfus n ON n.ilçe_id = i.ilçe_id AND n.yıl = 2023 WHERE t.tip_adı = 'KONUT' AND s.yıl = 2023 ORDER BY n.erkek_nüfus + n.kadın_nüfus DESC LIMIT 5",SUCCESS,"ilçe_adı | abone_sayısı | n.erkek_nüfus + n.kadın_nüfus
+BUCA | 180264 | 523487
+KARABAĞLAR | 161965 | 476500
+BORNOVA | 138876 | 447553
+KARŞIYAKA | 122982 | 341857
+KONAK | 124054 | 327300",,human_verified,,pending,,,,
+tr_106,native_200,izmir_ilce,,Karşıyaka'da başvuru yapılan kaç mahalle bulunmaktadır?,SELECT COUNT(*) FROM mahalle m JOIN ilçe i ON m.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'KARŞIYAKA',SUCCESS,"COUNT(*)
+25",,human_verified,,pending,,,,
+tr_107,native_200,izmir_ilce,,Haziran 2020'de Konak ilçesinden toplam kaç başvuru yapılmıştır?,SELECT SUM(a.başvuru_sayısı) FROM askıda_fatura_başvuru a JOIN mahalle m ON a.mahalle_id = m.mahalle_id JOIN ilçe i ON m.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'KONAK' AND a.tarih LIKE '2020-06%',SUCCESS,"SUM(a.başvuru_sayısı)
+168",,human_verified,,pending,,,,
+tr_108,native_200,izmir_ilce,,Urla ilçesinde kaç eczane bulunmaktadır?,SELECT COUNT(*) FROM eczane e JOIN ilçe i ON e.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'URLA',SUCCESS,"COUNT(*)
+38",,human_verified,,pending,,,,
+tr_109,native_200,izmir_ilce,,İlçesi tahminle belirlenen eczanelerin her ilçede kaç tane olduğunu listele.,"SELECT i.ilçe_adı, COUNT(*) FROM eczane e JOIN ilçe i ON e.ilçe_id = i.ilçe_id WHERE e.ilçe_kaynağı = 'tahmin' GROUP BY i.ilçe_adı",SUCCESS,"ilçe_adı | COUNT(*)
+ALİAĞA | 1
+BALÇOVA | 6
+BAYRAKLI | 15
+BERGAMA | 10
+BORNOVA | 14
+... (+19 rows)",,human_verified,,pending,,,,
+tr_110,native_200,izmir_ilce,,Karşıyaka 1 nöbet bölgesindeki eczaneler hangi ilçede bulunmaktadır?,SELECT DISTINCT i.ilçe_adı FROM eczane e JOIN nöbet_bölgesi b ON e.bölge_id = b.bölge_id JOIN ilçe i ON e.ilçe_id = i.ilçe_id WHERE b.bölge_adı = 'KARŞIYAKA 1',SUCCESS,"ilçe_adı
+KARŞIYAKA",,human_verified,,pending,,,,
+tr_111,native_200,izmir_ilce,,2023 yılında Selçuk'ta abone sayısı en fazla olan 4 abone tipi ve bunların abone sayıları nelerdir?,"SELECT t.tip_adı, s.abone_sayısı FROM su_abone s JOIN abone_tipi t ON s.abone_tipi_id = t.abone_tipi_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'SELÇUK' AND s.yıl = 2023 ORDER BY s.abone_sayısı DESC LIMIT 4",SUCCESS,"tip_adı | abone_sayısı
+KONUT | 12660
+ORMAN KÖYÜ VE ESKİ KÖYLER KONUT | 1991
+İŞYERİ | 1465
+BELDE KONUT ABONELERİ | 805",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_112,native_200,izmir_ilce,,2022 yılında nüfus artış hızı negatif olan ilçeler hangileridir ve bu ilçelerin yıllık nüfus artış hızları nelerdir?,"SELECT i.ilçe_adı, n.yıllık_artış_hızı FROM nüfus n JOIN ilçe i ON n.ilçe_id = i.ilçe_id WHERE n.yıl = 2022 AND n.yıllık_artış_hızı < 0",SUCCESS,"ilçe_adı | yıllık_artış_hızı
+KARŞIYAKA | -2.189570273881512
+KİRAZ | -3.7621626315871723
+ÖDEMİŞ | -0.2184483397197395
+BEYDAĞ | -13.786489874513665
+KONAK | -12.762911312916268
+... (+2 rows)",,human_verified,,pending,,,,
+tr_113,native_200,izmir_ilce,,"Eczanesi en çok olan 6 ilçe hangisi, her birinde kaç eczane var?","SELECT i.ilçe_adı, x.n FROM ilçe i JOIN (SELECT ilçe_id, COUNT(*) AS n FROM eczane GROUP BY ilçe_id) x ON i.ilçe_id = x.ilçe_id ORDER BY x.n DESC LIMIT 6",SUCCESS,"ilçe_adı | n
+KARŞIYAKA | 261
+KONAK | 256
+KARABAĞLAR | 212
+BORNOVA | 198
+BUCA | 195
+... (+1 rows)",,human_verified,,pending,,,,
+tr_114,native_200,izmir_ilce,,İzmir'in 2023 yılındaki toplam nüfusu kaçtır?,SELECT SUM(erkek_nüfus + kadın_nüfus) FROM nüfus WHERE yıl = 2023,SUCCESS,"SUM(erkek_nüfus + kadın_nüfus)
+4479525",,human_verified,,pending,,,,
+tr_115,native_200,izmir_ilce,,Yıl ve ay bazında toplam başvuru sayıları nelerdir?,"SELECT substr(tarih, 1, 7), SUM(başvuru_sayısı) FROM askıda_fatura_başvuru GROUP BY substr(tarih, 1, 7)",SUCCESS,"substr(tarih, 1, 7) | SUM(başvuru_sayısı)
+2020-05 | 6170
+2020-06 | 2099
+2020-07 | 395
+2020-08 | 195
+2020-09 | 20
+... (+4 rows)",,human_verified,,pending,,,,
+tr_116,native_200,izmir_ilce,,Yıllara göre İzmir'deki toplam su abonesi sayıları nelerdir?,"SELECT yıl, SUM(abone_sayısı) FROM su_abone GROUP BY yıl",SUCCESS,"yıl | SUM(abone_sayısı)
+2007 | 1023261
+2008 | 1094099
+2009 | 1144613
+2010 | 1168232
+2011 | 1190247
+... (+12 rows)",,human_verified,,pending,,,,
+tr_117,native_200,izmir_ilce,,Kaç farklı abone tipi bulunmaktadır?,SELECT COUNT(*) FROM abone_tipi,SUCCESS,"COUNT(*)
+106",,human_verified,,pending,,,,
+tr_118,native_200,izmir_ilce,,2023'te en hızlı büyüyen 4 ilçeyi ve büyüme oranlarını göster.,"SELECT i.ilçe_adı, n.yıllık_artış_hızı FROM nüfus n JOIN ilçe i ON n.ilçe_id = i.ilçe_id WHERE n.yıl = 2023 ORDER BY n.yıllık_artış_hızı DESC LIMIT 4",SUCCESS,"ilçe_adı | yıllık_artış_hızı
+KARABURUN | 92.25036175227133
+SEFERİHİSAR | 63.016715696353515
+URLA | 37.5926367484499
+MENEMEN | 33.49862470787784",,human_verified,,pending,,,,
+tr_119,native_200,izmir_ilce,,Başvuru yapılan mahalle sayısı 40'tan fazla olan ilçeler hangileridir ve bu ilçelerde kaç mahalleden başvuru yapılmıştır?,"SELECT i.ilçe_adı, COUNT(*) FROM mahalle m JOIN ilçe i ON m.ilçe_id = i.ilçe_id GROUP BY i.ilçe_adı HAVING COUNT(*) > 40",SUCCESS,"ilçe_adı | COUNT(*)
+BUCA | 43
+KARABAĞLAR | 56
+KONAK | 92",,human_verified,,pending,,,,
+tr_120,native_200,izmir_ilce,,Bir nöbet bölgesinde ortalama kaç eczane var?,SELECT AVG(x.n) FROM (SELECT COUNT(*) AS n FROM eczane GROUP BY bölge_id) x,SUCCESS,"AVG(x.n)
+26.844155844155843",,human_verified,,pending,,,,
+tr_121,native_200,izmir_ilce,,"Başvuruların en yoğun olduğu üç günü, başvuru sayılarıyla birlikte listele.","SELECT tarih, SUM(başvuru_sayısı) FROM askıda_fatura_başvuru GROUP BY tarih ORDER BY SUM(başvuru_sayısı) DESC LIMIT 3",SUCCESS,"tarih | SUM(başvuru_sayısı)
+2020-05-12 | 845
+2020-05-14 | 679
+2020-05-17 | 503",,human_verified,,pending,,,,
+tr_122,native_200,izmir_ilce,,Başvuru yapılan mahallelerin toplam sayısını ve farklı mahalle adı sayısını göster.,"SELECT COUNT(*), COUNT(DISTINCT mahalle_adı) FROM mahalle",SUCCESS,"COUNT(*) | COUNT(DISTINCT mahalle_adı)
+653 | 531",,human_verified,,pending,,,,
+tr_123,native_200,izmir_ilce,,2023'te nüfusu en düşük dört ilçeyi nüfuslarıyla birlikte sırala.,"SELECT i.ilçe_adı, n.erkek_nüfus + n.kadın_nüfus FROM nüfus n JOIN ilçe i ON n.ilçe_id = i.ilçe_id WHERE n.yıl = 2023 ORDER BY n.erkek_nüfus + n.kadın_nüfus ASC LIMIT 4",SUCCESS,"ilçe_adı | n.erkek_nüfus + n.kadın_nüfus
+BEYDAĞ | 12094
+KARABURUN | 13379
+KINIK | 29205
+FOÇA | 36000",,human_verified,,pending,,,,
+tr_124,native_200,izmir_ilce,,İzmir genelinde kaç eczane var?,SELECT COUNT(*) FROM eczane,SUCCESS,"COUNT(*)
+2067",,human_verified,,pending,,,,
+tr_125,native_200,izmir_ilce,,"Abone tipi ayrımı yapmadan, 2023'te en çok su abonesi bulunan üç ilçeyi abone sayılarıyla birlikte getir.","SELECT i.ilçe_adı, SUM(s.abone_sayısı) FROM su_abone s JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE s.yıl = 2023 GROUP BY i.ilçe_adı ORDER BY SUM(s.abone_sayısı) DESC LIMIT 3",SUCCESS,"ilçe_adı | SUM(s.abone_sayısı)
+BUCA | 208564
+KARABAĞLAR | 186207
+BORNOVA | 172116",,human_verified,,pending,,,,
+tr_126,native_200,izmir_ilce,,Başvurular ne zaman başlamış ve en son ne zaman başvuru yapılmış?,"SELECT MIN(tarih), MAX(tarih) FROM askıda_fatura_başvuru",SUCCESS,"MIN(tarih) | MAX(tarih)
+2020-05-11 | 2021-01-24",,human_verified,,pending,,,,
+tr_127,native_200,izmir_ilce,,2023 verilerine göre bir eczaneye en fazla kişinin düştüğü üç ilçeyi ve ilgili kişi sayılarını göster.,"SELECT i.ilçe_adı, 1.0 * (n.erkek_nüfus + n.kadın_nüfus) / x.n FROM nüfus n JOIN ilçe i ON n.ilçe_id = i.ilçe_id JOIN (SELECT ilçe_id, COUNT(*) AS n FROM eczane GROUP BY ilçe_id) x ON i.ilçe_id = x.ilçe_id WHERE n.yıl = 2023 ORDER BY 1.0 * (n.erkek_nüfus + n.kadın_nüfus) / x.n DESC LIMIT 3",SUCCESS,"ilçe_adı | 1.0 * (n.erkek_nüfus + n.kadın_nüfus) / x.n
+KEMALPAŞA | 4718.24
+KİRAZ | 3961.090909090909
+BAYINDIR | 3692.5454545454545",,human_verified,,pending,,,,
+tr_128,native_200,izmir_ilce,,"Hangi ilçelerde, ilçe bilgisi tahmini olarak atanmış hiçbir eczane yoktur?",SELECT i.ilçe_adı FROM ilçe i WHERE NOT EXISTS (SELECT 1 FROM eczane e WHERE e.ilçe_id = i.ilçe_id AND e.ilçe_kaynağı = 'tahmin'),SUCCESS,"ilçe_adı
+BAYINDIR
+ÇEŞME
+KARABURUN
+KİRAZ
+BEYDAĞ
+... (+1 rows)",,human_verified,,pending,,,,
+tr_129,native_200,izmir_ilce,,2023'te nüfus artış hızı ilçe ortalamasının altında kalmasına rağmen eczane sayısı ortalamanın üzerinde olan ilçeleri listele.,"SELECT i.ilçe_adı FROM nüfus n JOIN ilçe i ON n.ilçe_id = i.ilçe_id JOIN (SELECT ilçe_id, COUNT(*) AS n FROM eczane GROUP BY ilçe_id) x ON i.ilçe_id = x.ilçe_id WHERE n.yıl = 2023 AND n.yıllık_artış_hızı < (SELECT AVG(yıllık_artış_hızı) FROM nüfus WHERE yıl = 2023) AND x.n > (SELECT AVG(y.n) FROM (SELECT ilçe_id, COUNT(*) AS n FROM eczane GROUP BY ilçe_id) y)",SUCCESS,"ilçe_adı
+BORNOVA
+KARŞIYAKA
+BUCA
+KONAK
+ÇİĞLİ
+... (+2 rows)",,human_verified,,pending,,,,
+tr_130,native_200,izmir_ilce,,2022 ile 2023 yılları karşılaştırıldığında hangi ilçelerin toplam nüfusu azalmıştır?,SELECT i.ilçe_adı FROM ilçe i JOIN nüfus a ON a.ilçe_id = i.ilçe_id AND a.yıl = 2022 JOIN nüfus b ON b.ilçe_id = i.ilçe_id AND b.yıl = 2023 WHERE b.erkek_nüfus + b.kadın_nüfus < a.erkek_nüfus + a.kadın_nüfus,SUCCESS,"ilçe_adı
+BORNOVA
+KARŞIYAKA
+ÖDEMİŞ
+KONAK
+BALÇOVA
+... (+2 rows)",,human_verified,,pending,,,,
+tr_131,native_200,izmir_ilce,,"2007'den 2023'e konut abone sayısında en büyük artışın yaşandığı üç ilçeyi, artış miktarlarıyla birlikte göster.","SELECT i.ilçe_adı, b.abone_sayısı - a.abone_sayısı FROM su_abone a JOIN su_abone b ON a.ilçe_id = b.ilçe_id AND a.abone_tipi_id = b.abone_tipi_id JOIN abone_tipi t ON a.abone_tipi_id = t.abone_tipi_id JOIN ilçe i ON a.ilçe_id = i.ilçe_id WHERE t.tip_adı = 'KONUT' AND a.yıl = 2007 AND b.yıl = 2023 ORDER BY b.abone_sayısı - a.abone_sayısı DESC LIMIT 3",SUCCESS,"ilçe_adı | b.abone_sayısı - a.abone_sayısı
+BUCA | 75123
+BORNOVA | 46814
+KARABAĞLAR | 41358",,human_verified,,pending,,,,
+tr_132,native_200,izmir_ilce,,Kaç nöbet bölgesinde ilçesi tahmini olarak belirlenmiş hiçbir eczane bulunmuyor?,SELECT COUNT(*) FROM nöbet_bölgesi b WHERE NOT EXISTS (SELECT 1 FROM eczane e WHERE e.bölge_id = b.bölge_id AND e.ilçe_kaynağı = 'tahmin'),SUCCESS,"COUNT(*)
+33",,human_verified,,pending,,,,
+tr_133,native_200,izmir_ilce,,En çok başvuru yapılan mahalle hangi ilçedeyse o ilçedeki toplam eczane sayısını getir.,"SELECT COUNT(*) FROM eczane WHERE ilçe_id = (SELECT m.ilçe_id FROM askıda_fatura_başvuru a JOIN mahalle m ON a.mahalle_id = m.mahalle_id GROUP BY m.mahalle_id, m.ilçe_id ORDER BY SUM(a.başvuru_sayısı) DESC LIMIT 1)",SUCCESS,"COUNT(*)
+83",,human_verified,,pending,,,,
+tr_134,native_200,izmir_ilce,,Buca ve Karabağlar ilçelerinin ortak mahalle adları nelerdir?,SELECT m.mahalle_adı FROM mahalle m JOIN ilçe i ON m.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'BUCA' INTERSECT SELECT m.mahalle_adı FROM mahalle m JOIN ilçe i ON m.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'KARABAĞLAR',SUCCESS,"mahalle_adı
+BARIŞ",,human_verified,,pending,,,,
+tr_135,native_200,izmir_ilce,,İzmir'de kaç ilçenin eczane sayısı ilçe başına düşen ortalama eczane sayısından fazladır?,"SELECT COUNT(*) FROM (SELECT ilçe_id, COUNT(*) AS n FROM eczane GROUP BY ilçe_id) x WHERE x.n > (SELECT AVG(y.n) FROM (SELECT ilçe_id, COUNT(*) AS n FROM eczane GROUP BY ilçe_id) y)",SUCCESS,"COUNT(*)
+8",,human_verified,,pending,,,,
+tr_136,native_200,izmir_ilce,,"2023'te konut abonelerinin tüm aboneler içindeki payının en düşük olduğu üç ilçeyi, ilgili oranlarla birlikte listele.","SELECT i.ilçe_adı, 1.0 * SUM(CASE WHEN t.tip_adı = 'KONUT' THEN s.abone_sayısı ELSE 0 END) / SUM(s.abone_sayısı) FROM su_abone s JOIN abone_tipi t ON s.abone_tipi_id = t.abone_tipi_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE s.yıl = 2023 GROUP BY i.ilçe_adı ORDER BY 1.0 * SUM(CASE WHEN t.tip_adı = 'KONUT' THEN s.abone_sayısı ELSE 0 END) / SUM(s.abone_sayısı) ASC LIMIT 3",SUCCESS,"ilçe_adı | 1.0 * SUM(CASE WHEN t.tip_adı = 'KONUT' THEN s.abone_sayısı ELSE 0 END) / SUM(s.abone_sayısı)
+KARABURUN | 0.21786206896551724
+KİRAZ | 0.24437110768084314
+BAYINDIR | 0.29927831508665126",,human_verified,,pending,,,,
+tr_137,native_200,izmir_ilce,,Konak'taki mahalle adlarından kaç tanesi Bornova'da bulunmuyor?,SELECT COUNT(*) FROM (SELECT m.mahalle_adı FROM mahalle m JOIN ilçe i ON m.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'KONAK' EXCEPT SELECT m.mahalle_adı FROM mahalle m JOIN ilçe i ON m.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'BORNOVA') x,SUCCESS,"COUNT(*)
+91",,human_verified,,pending,,,,
+tr_138,native_200,izmir_ilce,,2023 verilerine göre nüfusu 100 binin altında kalan ilçelerde toplam kaç eczane var?,SELECT COUNT(*) FROM eczane WHERE ilçe_id IN (SELECT ilçe_id FROM nüfus WHERE yıl = 2023 AND erkek_nüfus + kadın_nüfus < 100000),SUCCESS,"COUNT(*)
+329",,human_verified,,pending,,,,
+tr_139,native_200,izmir_ilce,,2023 yılında İzmir'deki ilçelerin yarısından fazlasında en az bir abonesi bulunan abone tiplerini göster.,"SELECT t.tip_adı FROM abone_tipi t JOIN su_abone s ON s.abone_tipi_id = t.abone_tipi_id WHERE s.yıl = 2023 AND s.abone_sayısı > 0 GROUP BY t.abone_tipi_id, t.tip_adı HAVING COUNT(DISTINCT s.ilçe_id) > (SELECT COUNT(*) FROM ilçe) / 2.0",SUCCESS,"tip_adı
+AİLEHEKİM.RES.HAS.
+BELEDİYE
+E.A.
+FIRIN HAMAM ABONELERİ
+K.Ö.P.
+... (+21 rows)",,human_verified,,pending,,,,
+tr_140,native_200,izmir_ilce,,2007 yılında hiç abonesi bulunmayan kaç abone tipi var?,SELECT COUNT(*) FROM abone_tipi t WHERE NOT EXISTS (SELECT 1 FROM su_abone s WHERE s.abone_tipi_id = t.abone_tipi_id AND s.yıl = 2007 AND s.abone_sayısı > 0),SUCCESS,"COUNT(*)
+29",,human_verified,,pending,,,,
+tr_141,native_200,istanbul_rayli,,Şişli ilçesindeki istasyonların isimlerini listele.,SELECT s.istasyon_adı FROM istasyon s JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'Şişli',SUCCESS,"istasyon_adı
+Fulya
+Mecidiyeköy",,human_verified,,pending,,,,
+tr_142,native_200,istanbul_rayli,,Veysel Karani adını taşıyan istasyonlar hangi hatlarda ve hangi ilçelerde yer alıyor? İstasyon adlarını da göster.,"SELECT s.istasyon_adı, h.hat_adı, i.ilçe_adı FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE s.istasyon_adı LIKE 'Veysel Karani%'",SUCCESS,"istasyon_adı | hat_adı | ilçe_adı
+Veysel Karani | Kabataş-Mecidiyeköy-Mahmutbey Metro Hattı | Eyüpsultan
+Veysel Karani İstasyonu | Üsküdar-Ümraniye-Çekmeköy-Sultanbeyli Metro Hattı | Sancaktepe",,human_verified,,pending,,,,
+tr_143,native_200,istanbul_rayli,,Kazım Karabekir istasyonunun bulunduğu hatların kodlarını verebilir misin?,"SELECT DISTINCT h.hat_kodu FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id WHERE s.istasyon_adı IN ('Kazımkarabekir', 'Kazım Karabekir İstasyonu')",SUCCESS,"hat_kodu
+M7
+M12",,human_verified,,pending,,,,
+tr_144,native_200,istanbul_rayli,,Göztepe istasyonu hangi ilçede bulunuyor?,SELECT i.ilçe_adı FROM istasyon s JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE s.istasyon_adı = 'Göztepe',SUCCESS,"ilçe_adı
+Bağcılar",,human_verified,,pending,,,,
+tr_145,native_200,istanbul_rayli,,İmes istasyonunda kaç asansör var?,SELECT asansör_sayısı FROM istasyon WHERE istasyon_adı = 'İMES',SUCCESS,"asansör_sayısı
+2",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_146,native_200,istanbul_rayli,,Modoko istasyonunun yürüyen merdiven sayısını göster.,SELECT yürüyen_merdiven_sayısı FROM istasyon WHERE istasyon_adı = 'MODOKO',SUCCESS,"yürüyen_merdiven_sayısı
+12",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_147,native_200,istanbul_rayli,,Kaynarca Merkez istasyonundaki asansör sayılarını metro hatlarının adlarına göre ayrı ayrı listele.,"SELECT h.hat_adı, s.asansör_sayısı FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id WHERE s.istasyon_adı = 'Kaynarca Merkez İstasyonu'",SUCCESS,"hat_adı | asansör_sayısı
+Pendik Merkez-Kaynarca Merkez-Fevzi Çakmak (SGH) Metro Hattı | 6
+Kaynarca-Tuzla Metro Hattı | 5",,human_verified,,pending,,,,
+tr_148,native_200,istanbul_rayli,,Sancaktepe Şehir Hastanesi istasyonunda kaç yürüyen merdiven bulunuyor?,SELECT yürüyen_merdiven_sayısı FROM istasyon WHERE istasyon_adı = 'Sancaktepe Şehir Hastanesi İstasyonu',SUCCESS,"yürüyen_merdiven_sayısı
+8",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_149,native_200,istanbul_rayli,,Kağıthane istasyonunun metre cinsinden derinlik değeri nedir?,SELECT derinlik_m FROM istasyon WHERE istasyon_adı = 'Kağıthane',SUCCESS,"derinlik_m
+-9.0",,human_verified,,pending,,,,
+tr_150,native_200,istanbul_rayli,,Ümraniye'nin 2025 yılındaki doğalgaz abone sayısı kaçtır?,SELECT d.abone_sayısı FROM doğalgaz_abone d JOIN ilçe i ON d.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'Ümraniye' AND d.yıl = 2025,SUCCESS,"abone_sayısı
+321614",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_151,native_200,istanbul_rayli,,Hızray'a hangi istasyonlardan aktarma yapılabiliyor?,SELECT s.istasyon_adı FROM aktarma a JOIN istasyon s ON a.istasyon_id = s.istasyon_id JOIN hat x ON a.hat_id = x.hat_id WHERE x.hat_adı = 'HIZRAY',SUCCESS,"istasyon_adı
+Mevlana
+Sancaktepe İstasyonu",,human_verified,,pending,,,,
+tr_152,native_200,istanbul_rayli,,Sarıyer'de okuma yazma bilmeyen kaç kişi var?,SELECT o.okuma_yazma_bilmeyen FROM okuryazarlık o JOIN ilçe i ON o.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'Sarıyer',SUCCESS,"okuma_yazma_bilmeyen
+3830",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_153,native_200,istanbul_rayli,,"İstasyon sayısına göre en yoğun üç ilçeyi, istasyon sayılarıyla birlikte sırala.","SELECT i.ilçe_adı, COUNT(*) FROM istasyon s JOIN ilçe i ON s.ilçe_id = i.ilçe_id GROUP BY i.ilçe_adı ORDER BY COUNT(*) DESC LIMIT 3",SUCCESS,"ilçe_adı | COUNT(*)
+Ümraniye | 11
+Pendik | 7
+Ataşehir | 7",,human_verified,,pending,,,,
+tr_154,native_200,istanbul_rayli,,İstasyonlarındaki toplam asansör sayısı en yüksek olan üç hattın adlarını ve asansör sayılarını listele.,"SELECT h.hat_adı, SUM(s.asansör_sayısı) FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id GROUP BY h.hat_id, h.hat_adı ORDER BY SUM(s.asansör_sayısı) DESC LIMIT 3",SUCCESS,"hat_adı | SUM(s.asansör_sayısı)
+Kabataş-Mecidiyeköy-Mahmutbey Metro Hattı | 139
+Ümraniye-Ataşehir-Göztepe Metro Hattı | 58
+Dudullu-Bostancı Metro Hattı | 43",,human_verified,,pending,,,,
+tr_155,native_200,istanbul_rayli,,"M8 hattı, geçtiği ilçelerin her birinde kaç kilometre uzunluğa sahip?","SELECT i.ilçe_adı, u.uzunluk_km FROM hat_ilçe_uzunluk u JOIN hat h ON u.hat_id = h.hat_id JOIN ilçe i ON u.ilçe_id = i.ilçe_id WHERE h.hat_kodu = 'M8'",SUCCESS,"ilçe_adı | uzunluk_km
+Ataşehir | 5.57
+Kadıköy | 3.6
+Maltepe | 0.45
+Ümraniye | 4.73",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_156,native_200,istanbul_rayli,,Kadıköy'de 65 yaş üstü kadın nüfusu ne kadar?,SELECT y.kadın_65_üstü FROM yaşlı_nüfus y JOIN ilçe i ON y.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'Kadıköy',SUCCESS,"kadın_65_üstü
+58434",,human_verified,,pending,,,,
+tr_157,native_200,istanbul_rayli,,Viyadük üzerinde bulunan istasyonların isimlerini ve ait oldukları hatları göster.,"SELECT s.istasyon_adı, h.hat_adı FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id WHERE s.istasyon_tipi = 'Viyadük'",SUCCESS,"istasyon_adı | hat_adı
+Kağıthane | Kabataş-Mecidiyeköy-Mahmutbey Metro Hattı
+Alibeyköy | Kabataş-Mecidiyeköy-Mahmutbey Metro Hattı",,human_verified,,pending,,,,
+tr_158,native_200,istanbul_rayli,,Mecidiyeköy istasyonundan hangi hatlara aktarma yapılabilir?,SELECT x.hat_adı FROM aktarma a JOIN istasyon s ON a.istasyon_id = s.istasyon_id JOIN hat x ON a.hat_id = x.hat_id WHERE s.istasyon_adı = 'Mecidiyeköy',SUCCESS,"hat_adı
+Yenikapı-Hacıosman Metro Hattı",,human_verified,,pending,,,,
+tr_159,native_200,istanbul_rayli,,Her hattın ilçelerden geçen bölümlerinin uzunluklarını toplayarak toplam hat uzunluklarını kilometre cinsinden göster.,"SELECT h.hat_adı, SUM(u.uzunluk_km) FROM hat_ilçe_uzunluk u JOIN hat h ON u.hat_id = h.hat_id GROUP BY h.hat_id, h.hat_adı",SUCCESS,"hat_adı | SUM(u.uzunluk_km)
+Kabataş-Mecidiyeköy-Mahmutbey Metro Hattı | 22.759
+Dudullu-Bostancı Metro Hattı | 14.350000000000001
+Ümraniye-Ataşehir-Göztepe Metro Hattı | 13.0
+Üsküdar-Ümraniye-Çekmeköy-Sultanbeyli Metro Hattı | 10.87
+Pendik Merkez-Kaynarca Merkez-Fevzi Çakmak (SGH) Metro Hattı | 6.0
+... (+1 rows)",,human_verified,,pending,,,,
+tr_160,native_200,istanbul_rayli,,Ataşehir'de toplam kaç istasyon var?,SELECT COUNT(*) FROM istasyon s JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'Ataşehir',SUCCESS,"COUNT(*)
+7",,human_verified,,pending,,,,
+tr_161,native_200,istanbul_rayli,,En az bir istasyonu bulunan ilçelerde yaşayan 65 yaş üstü kadın ve erkeklerin toplam sayısını hesapla.,SELECT SUM(erkek_65_üstü + kadın_65_üstü) FROM yaşlı_nüfus WHERE ilçe_id IN (SELECT ilçe_id FROM istasyon),SUCCESS,"SUM(erkek_65_üstü + kadın_65_üstü)
+600678",,human_verified,,pending,,,,
+tr_162,native_200,istanbul_rayli,,Yıldız istasyonunun derinliği kaç metre?,SELECT derinlik_m FROM istasyon WHERE istasyon_adı = 'Yıldız',SUCCESS,"derinlik_m
+71.0",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_163,native_200,istanbul_rayli,,Marmaray'a aktarma imkânı sunan kaç istasyon bulunuyor?,SELECT COUNT(DISTINCT a.istasyon_id) FROM aktarma a JOIN istasyon s ON a.istasyon_id = s.istasyon_id JOIN hat x ON a.hat_id = x.hat_id WHERE x.hat_adı LIKE '%Marmaray%',SUCCESS,"COUNT(DISTINCT a.istasyon_id)
+4",,human_verified,,pending,,,,
+tr_164,native_200,istanbul_rayli,,"15 yaş ve üzeri nüfus içinde okuma yazma bilmeyenlerin oranı en yüksek olan üç ilçeyi, oranlarıyla birlikte sırala.","SELECT i.ilçe_adı, 1.0 * o.okuma_yazma_bilmeyen / (o.okuma_yazma_bilen + o.okuma_yazma_bilmeyen + o.bilinmeyen) FROM okuryazarlık o JOIN ilçe i ON o.ilçe_id = i.ilçe_id ORDER BY 1.0 * o.okuma_yazma_bilmeyen / (o.okuma_yazma_bilen + o.okuma_yazma_bilmeyen + o.bilinmeyen) DESC LIMIT 3",SUCCESS,"ilçe_adı | 1.0 * o.okuma_yazma_bilmeyen / (o.okuma_yazma_bilen + o.okuma_yazma_bilmeyen + o.bilinmeyen)
+Sultanbeyli | 0.026687075480723237
+Arnavutköy | 0.025524172078534624
+Sultangazi | 0.02474293951473443",,human_verified,,pending,,,,
+tr_165,native_200,istanbul_rayli,,M4 hattına aktarma yapabileceğim istasyonları ve bu istasyonların bağlı olduğu hatların adlarını listele.,"SELECT s.istasyon_adı, h.hat_adı FROM aktarma a JOIN hat x ON a.hat_id = x.hat_id JOIN istasyon s ON a.istasyon_id = s.istasyon_id JOIN hat h ON s.hat_id = h.hat_id WHERE x.hat_kodu = 'M4'",SUCCESS,"istasyon_adı | hat_adı
+Kozyatağı | Dudullu-Bostancı Metro Hattı
+Yenisahra İstasyonu | Ümraniye-Ataşehir-Göztepe Metro Hattı
+Kaynarca Merkez İstasyonu | Pendik Merkez-Kaynarca Merkez-Fevzi Çakmak (SGH) Metro Hattı",,human_verified,,pending,,,,
+tr_166,native_200,istanbul_rayli,,M7 hattının geçtiği ilçelerin adlarını ve her ilçedeki 65 yaş üstü toplam nüfusu göster.,"SELECT DISTINCT i.ilçe_adı, y.erkek_65_üstü + y.kadın_65_üstü FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id JOIN yaşlı_nüfus y ON y.ilçe_id = s.ilçe_id WHERE h.hat_kodu = 'M7'",SUCCESS,"ilçe_adı | y.erkek_65_üstü + y.kadın_65_üstü
+Beyoğlu | 20218
+Beşiktaş | 28952
+Şişli | 31948
+Kağıthane | 29606
+Eyüpsultan | 33378
+... (+3 rows)",,human_verified,,pending,,,,
+tr_167,native_200,istanbul_rayli,,Sultanbeyli'de hangi istasyonlar var? Bu istasyonların adlarıyla birlikte ilçenin 2024 yılındaki doğalgaz abone sayısını da getir.,"SELECT s.istasyon_adı, d.abone_sayısı FROM istasyon s JOIN ilçe i ON s.ilçe_id = i.ilçe_id JOIN doğalgaz_abone d ON d.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'Sultanbeyli' AND d.yıl = 2024",SUCCESS,"istasyon_adı | abone_sayısı
+Hasanpaşa İstasyonu | 125677
+Sultanbeyli İstasyonu | 125677",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_168,native_200,istanbul_rayli,,M8 hattında hangi istasyondan hangi hatta aktarma yapılabiliyor? İstasyon ve aktarma yapılan hat adlarını listele.,"SELECT s.istasyon_adı, x.hat_adı FROM aktarma a JOIN istasyon s ON a.istasyon_id = s.istasyon_id JOIN hat x ON a.hat_id = x.hat_id JOIN hat h ON s.hat_id = h.hat_id WHERE h.hat_kodu = 'M8'",SUCCESS,"istasyon_adı | hat_adı
+Bostancı | Gebze-Halkalı Banliyö Hattı (Marmaray)
+Kozyatağı | Kadıköy-Sabiha Gökçen Havalimanı Metro Hattı
+Mevlana | HIZRAY
+Dudullu | Üsküdar-Ümraniye-Çekmeköy-Sultanbeyli Metro Hattı",,human_verified,,pending,,,,
+tr_169,native_200,istanbul_rayli,,Kadıköy'den geçen hatların her biri ilçe sınırları içerisinde kaç kilometre uzunluğunda?,"SELECT h.hat_adı, u.uzunluk_km FROM hat_ilçe_uzunluk u JOIN hat h ON u.hat_id = h.hat_id JOIN ilçe i ON u.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'Kadıköy'",SUCCESS,"hat_adı | uzunluk_km
+Dudullu-Bostancı Metro Hattı | 3.6
+Ümraniye-Ataşehir-Göztepe Metro Hattı | 4.0",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_170,native_200,istanbul_rayli,,M12 istasyonlarının bulunduğu ilçelerde toplam kaç kişi okuma yazma bilmiyor?,SELECT SUM(okuma_yazma_bilmeyen) FROM okuryazarlık WHERE ilçe_id IN (SELECT s.ilçe_id FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id WHERE h.hat_kodu = 'M12'),SUCCESS,"SUM(okuma_yazma_bilmeyen)
+16615",,human_verified,,pending,,,,
+tr_171,native_200,istanbul_rayli,,Kaynarca-Tuzla metro hattında yer alan istasyonların isimlerini listele.,SELECT s.istasyon_adı FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id WHERE h.hat_adı = 'Kaynarca-Tuzla Metro Hattı',SUCCESS,"istasyon_adı
+Kaynarca Merkez İstasyonu
+Çamçeşme İstasyonu
+Kavakpınar İstasyonu
+Esenyalı İstasyonu
+Aydıntepe İstasyonu
+... (+1 rows)",,human_verified,,pending,,,,
+tr_172,native_200,istanbul_rayli,,"Tramvay hatlarına aktarma yapılabilen istasyonları, bulundukları ilçeleri ve aktarma yapılan tramvay hatlarının kodlarını göster.","SELECT s.istasyon_adı, i.ilçe_adı, x.hat_kodu FROM aktarma a JOIN istasyon s ON a.istasyon_id = s.istasyon_id JOIN hat x ON a.hat_id = x.hat_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE x.hat_adı LIKE '%Tramvay%'",SUCCESS,"istasyon_adı | ilçe_adı | hat_kodu
+Kabataş | Beyoğlu | T1
+Alibeyköy | Eyüpsultan | T5
+Karadeniz | Gaziosmanpaşa | T4",,human_verified,,pending,,,,
+tr_173,native_200,istanbul_rayli,,"En az 10 asansörü bulunan istasyonları, hat kodları ve asansör sayılarıyla birlikte listele.","SELECT s.istasyon_adı, h.hat_kodu, s.asansör_sayısı FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id WHERE s.asansör_sayısı >= 10",SUCCESS,"istasyon_adı | hat_kodu | asansör_sayısı
+Yıldız | M7 | 10
+Mecidiyeköy | M7 | 11
+Çağlayan | M7 | 15
+Veysel Karani | M7 | 11
+Karadeniz | M7 | 14
+... (+2 rows)",,human_verified,,pending,,,,
+tr_174,native_200,istanbul_rayli,,M12 hattının geçtiği ilçelerde 2025 yılında kaçar doğalgaz abonesi bulunuyor?,"SELECT i.ilçe_adı, d.abone_sayısı FROM ilçe i JOIN doğalgaz_abone d ON d.ilçe_id = i.ilçe_id WHERE d.yıl = 2025 AND i.ilçe_id IN (SELECT s.ilçe_id FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id WHERE h.hat_kodu = 'M12')",SUCCESS,"ilçe_adı | abone_sayısı
+Ataşehir | 205543
+Kadıköy | 299595
+Ümraniye | 321614",,human_verified,,pending,,,,
+tr_175,native_200,istanbul_rayli,,Pendik'teki istasyonların isimlerini ve bağlı oldukları metro hatlarının adlarını göster.,"SELECT s.istasyon_adı, h.hat_adı FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'Pendik'",SUCCESS,"istasyon_adı | hat_adı
+Kaynarca Merkez İstasyonu | Pendik Merkez-Kaynarca Merkez-Fevzi Çakmak (SGH) Metro Hattı
+Pendik Merkez İstasyonu | Pendik Merkez-Kaynarca Merkez-Fevzi Çakmak (SGH) Metro Hattı
+Kaynarca Merkez İstasyonu | Kaynarca-Tuzla Metro Hattı
+Çamçeşme İstasyonu | Kaynarca-Tuzla Metro Hattı
+Kavakpınar İstasyonu | Kaynarca-Tuzla Metro Hattı
+... (+2 rows)",,human_verified,,pending,,,,
+tr_176,native_200,istanbul_rayli,,Bostancı istasyonu hangi ilçede yer alıyor ve buradan hangi hatlara aktarma yapılabiliyor?,"SELECT i.ilçe_adı, x.hat_adı FROM aktarma a JOIN istasyon s ON a.istasyon_id = s.istasyon_id JOIN hat x ON a.hat_id = x.hat_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE s.istasyon_adı = 'Bostancı'",SUCCESS,"ilçe_adı | hat_adı
+Maltepe | Gebze-Halkalı Banliyö Hattı (Marmaray)",,human_verified,,pending,,,,
+tr_177,native_200,istanbul_rayli,,İstasyon verisi bulunan hatların her birinde kaç istasyon var?,"SELECT h.hat_adı, COUNT(*) FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id GROUP BY h.hat_id, h.hat_adı",SUCCESS,"hat_adı | COUNT(*)
+Kabataş-Mecidiyeköy-Mahmutbey Metro Hattı | 19
+Dudullu-Bostancı Metro Hattı | 13
+Ümraniye-Ataşehir-Göztepe Metro Hattı | 11
+Üsküdar-Ümraniye-Çekmeköy-Sultanbeyli Metro Hattı | 8
+Pendik Merkez-Kaynarca Merkez-Fevzi Çakmak (SGH) Metro Hattı | 2
+... (+1 rows)",,human_verified,,pending,,,,
+tr_178,native_200,istanbul_rayli,,Her hat için istasyon başına düşen ortalama yürüyen merdiven sayısını hat adıyla birlikte göster.,"SELECT h.hat_adı, AVG(s.yürüyen_merdiven_sayısı) FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id GROUP BY h.hat_id, h.hat_adı",SUCCESS,"hat_adı | AVG(s.yürüyen_merdiven_sayısı)
+Kabataş-Mecidiyeköy-Mahmutbey Metro Hattı | 14.842105263157896
+Dudullu-Bostancı Metro Hattı | 12.0
+Ümraniye-Ataşehir-Göztepe Metro Hattı | 11.272727272727273
+Üsküdar-Ümraniye-Çekmeköy-Sultanbeyli Metro Hattı | 7.25
+Pendik Merkez-Kaynarca Merkez-Fevzi Çakmak (SGH) Metro Hattı | 17.0
+... (+1 rows)",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_179,native_200,istanbul_rayli,,Toplam uzunluğu en fazla olan iki hattın adlarını ve kilometre cinsinden uzunluklarını listele.,"SELECT h.hat_adı, SUM(u.uzunluk_km) FROM hat_ilçe_uzunluk u JOIN hat h ON u.hat_id = h.hat_id GROUP BY h.hat_id, h.hat_adı ORDER BY SUM(u.uzunluk_km) DESC LIMIT 2",SUCCESS,"hat_adı | SUM(u.uzunluk_km)
+Kabataş-Mecidiyeköy-Mahmutbey Metro Hattı | 22.759
+Dudullu-Bostancı Metro Hattı | 14.350000000000001",,human_verified,,pending,,,,
+tr_180,native_200,istanbul_rayli,,2023'ten 2025'e doğalgaz abone sayısında en büyük artış hangi üç ilçede yaşanmış? Artış miktarlarını da belirt.,"SELECT i.ilçe_adı, b.abone_sayısı - a.abone_sayısı FROM doğalgaz_abone a JOIN doğalgaz_abone b ON a.ilçe_id = b.ilçe_id JOIN ilçe i ON a.ilçe_id = i.ilçe_id WHERE a.yıl = 2023 AND b.yıl = 2025 ORDER BY b.abone_sayısı - a.abone_sayısı DESC LIMIT 3",SUCCESS,"ilçe_adı | b.abone_sayısı - a.abone_sayısı
+Başakşehir | 16981
+Tuzla | 16593
+Arnavutköy | 16408",,human_verified,,pending,,,,
+tr_181,native_200,istanbul_rayli,,Yerin en altında bulunan iki istasyon hangileri ve derinlikleri kaç metre?,"SELECT istasyon_adı, derinlik_m FROM istasyon WHERE derinlik_m IS NOT NULL ORDER BY derinlik_m DESC LIMIT 2",SUCCESS,"istasyon_adı | derinlik_m
+Yıldız | 71.0
+Çağlayan | 49.0",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_182,native_200,istanbul_rayli,,"Her istasyon tipinde kaç istasyon olduğunu göster, tipi bilinmeyenleri de ayrı bir grupta say.","SELECT istasyon_tipi, COUNT(*) FROM istasyon GROUP BY istasyon_tipi",SUCCESS,"istasyon_tipi | COUNT(*)
+NULL | 40
+Aç-Kapa | 2
+Aç-Kapa+Tünel | 12
+TopDown | 3
+Viyadük | 2",,human_verified,,pending,,,,
+tr_183,native_200,istanbul_rayli,,2025 yılında İstanbul genelinde toplam kaç doğalgaz abonesi vardı?,SELECT SUM(abone_sayısı) FROM doğalgaz_abone WHERE yıl = 2025,SUCCESS,"SUM(abone_sayısı)
+7353928",,human_verified,,pending,,,,
+tr_184,native_200,istanbul_rayli,,65 yaş üstü nüfusu en kalabalık dört ilçeyi nüfus değerleriyle birlikte sırala.,"SELECT i.ilçe_adı, y.erkek_65_üstü + y.kadın_65_üstü FROM yaşlı_nüfus y JOIN ilçe i ON y.ilçe_id = i.ilçe_id ORDER BY y.erkek_65_üstü + y.kadın_65_üstü DESC LIMIT 4",SUCCESS,"ilçe_adı | y.erkek_65_üstü + y.kadın_65_üstü
+Kadıköy | 95218
+Üsküdar | 61269
+Maltepe | 58708
+Küçükçekmece | 56152",,human_verified,,pending,,,,
+tr_185,native_200,istanbul_rayli,,İstasyon bilgisi bulunan kaç farklı hat var?,SELECT COUNT(DISTINCT hat_id) FROM istasyon,SUCCESS,"COUNT(DISTINCT hat_id)
+6",,human_verified,,pending,,,,
+tr_186,native_200,istanbul_rayli,,Hangi hatta kaç farklı istasyondan aktarma yapılabiliyor?,"SELECT x.hat_adı, COUNT(DISTINCT a.istasyon_id) FROM aktarma a JOIN hat x ON a.hat_id = x.hat_id GROUP BY x.hat_id, x.hat_adı",SUCCESS,"hat_adı | COUNT(DISTINCT a.istasyon_id)
+Üsküdar-Ümraniye-Çekmeköy-Sultanbeyli Metro Hattı | 2
+Pendik Merkez-Kaynarca Merkez-Fevzi Çakmak (SGH) Metro Hattı | 1
+Eminönü-Alibeyköy Tramvay Hattı | 1
+Gayrettepe-İstanbul Havalimanı Metro Hattı | 1
+Gebze-Halkalı Banliyö Hattı (Marmaray) | 4
+... (+9 rows)",,human_verified,,pending,,,,
+tr_187,native_200,istanbul_rayli,,M7 hattındaki viyadük istasyonları hariç tutulduğunda ortalama istasyon derinliği kaç metredir?,SELECT AVG(s.derinlik_m) FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id WHERE h.hat_kodu = 'M7' AND s.istasyon_tipi <> 'Viyadük',SUCCESS,"AVG(s.derinlik_m)
+36.11764705882353",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_188,native_200,istanbul_rayli,,"Üçten fazla istasyona sahip ilçeleri, istasyon sayılarıyla birlikte göster.","SELECT i.ilçe_adı, COUNT(*) FROM istasyon s JOIN ilçe i ON s.ilçe_id = i.ilçe_id GROUP BY i.ilçe_adı HAVING COUNT(*) > 3",SUCCESS,"ilçe_adı | COUNT(*)
+Ataşehir | 7
+Eyüpsultan | 4
+Kadıköy | 5
+Pendik | 7
+Sancaktepe | 6
+... (+1 rows)",,human_verified,,pending,,,,
+tr_189,native_200,istanbul_rayli,,Mevcut verilerde hiç metro istasyonu bulunmayan kaç ilçe var?,SELECT COUNT(*) FROM ilçe i WHERE NOT EXISTS (SELECT 1 FROM istasyon s WHERE s.ilçe_id = i.ilçe_id),SUCCESS,"COUNT(*)
+23",,human_verified,,pending,,,,
+tr_190,native_200,istanbul_rayli,,"M7 hattında, derinliği hattın ortalama istasyon derinliğini aşan istasyonlar hangileri?",SELECT s.istasyon_adı FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id WHERE h.hat_kodu = 'M7' AND s.derinlik_m > (SELECT AVG(s2.derinlik_m) FROM istasyon s2 JOIN hat h2 ON s2.hat_id = h2.hat_id WHERE h2.hat_kodu = 'M7'),SUCCESS,"istasyon_adı
+Kabataş
+Yıldız
+Fulya
+Mecidiyeköy
+Çağlayan
+... (+5 rows)",,human_verified,,pending,,,,
+tr_191,native_200,istanbul_rayli,,Hem M8 hem de M12 hattına ait istasyonların bulunduğu ilçelerin adlarını getir.,SELECT i.ilçe_adı FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE h.hat_kodu = 'M8' INTERSECT SELECT i.ilçe_adı FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE h.hat_kodu = 'M12',SUCCESS,"ilçe_adı
+Ataşehir
+Kadıköy
+Ümraniye",,human_verified,,pending,,,,
+tr_192,native_200,istanbul_rayli,,Okuma yazma bilmeyenlerin oranı İstanbul genelindeki orandan yüksek olan kaç ilçede en az bir istasyon bulunuyor?,SELECT COUNT(*) FROM okuryazarlık o WHERE o.ilçe_id IN (SELECT ilçe_id FROM istasyon) AND 1.0 * o.okuma_yazma_bilmeyen / (o.okuma_yazma_bilen + o.okuma_yazma_bilmeyen + o.bilinmeyen) > (SELECT 1.0 * SUM(okuma_yazma_bilmeyen) / SUM(okuma_yazma_bilen + okuma_yazma_bilmeyen + bilinmeyen) FROM okuryazarlık),SUCCESS,"COUNT(*)
+7",,human_verified,,pending,,,,
+tr_193,native_200,istanbul_rayli,,Veri tabanında istasyon kaydı bulunmayan hatların adlarını listele.,SELECT h.hat_adı FROM hat h WHERE NOT EXISTS (SELECT 1 FROM istasyon s WHERE s.hat_id = h.hat_id),SUCCESS,"hat_adı
+Eminönü-Alibeyköy Tramvay Hattı
+Gayrettepe-İstanbul Havalimanı Metro Hattı
+Gebze-Halkalı Banliyö Hattı (Marmaray)
+HIZRAY
+Kabataş-Bağcılar Tramvay Hattı
+... (+7 rows)",,human_verified,,pending,,,,
+tr_194,native_200,istanbul_rayli,,İstasyon sayısı bakımından ilk sırada yer alan ilçede 65 yaş üstü kaç erkek yaşıyor?,SELECT erkek_65_üstü FROM yaşlı_nüfus WHERE ilçe_id = (SELECT ilçe_id FROM istasyon GROUP BY ilçe_id ORDER BY COUNT(*) DESC LIMIT 1),SUCCESS,"erkek_65_üstü
+22956",,human_verified,,pending,,,,
+tr_195,native_200,istanbul_rayli,,Başka bir hatta aktarma yapılamayan kaç istasyon var?,SELECT COUNT(*) FROM istasyon s WHERE NOT EXISTS (SELECT 1 FROM aktarma a WHERE a.istasyon_id = s.istasyon_id),SUCCESS,"COUNT(*)
+40",,human_verified,,pending,,,,
+tr_196,native_200,istanbul_rayli,,"Asansör sayısı, bağlı olduğu hattaki istasyonların ortalama asansör sayısından fazla olan istasyonları göster.",SELECT s.istasyon_adı FROM istasyon s WHERE s.asansör_sayısı > (SELECT AVG(s2.asansör_sayısı) FROM istasyon s2 WHERE s2.hat_id = s.hat_id),SUCCESS,"istasyon_adı
+Beşiktaş
+Yıldız
+Fulya
+Mecidiyeköy
+Çağlayan
+... (+15 rows)",question_asks_count_but_sql_has_no_count_or_sum,human_verified,,pending,,,,
+tr_197,native_200,istanbul_rayli,,En az bir istasyonu bulunan ilçelerin 2025 yılındaki doğalgaz abone sayılarını topla.,SELECT SUM(abone_sayısı) FROM doğalgaz_abone WHERE yıl = 2025 AND ilçe_id IN (SELECT ilçe_id FROM istasyon),SUCCESS,"SUM(abone_sayısı)
+3370119",,human_verified,,pending,,,,
+tr_198,native_200,istanbul_rayli,,2023 ile 2024 yılları karşılaştırıldığında hangi ilçelerin doğalgaz abone sayısında düşüş yaşanmış?,SELECT i.ilçe_adı FROM doğalgaz_abone a JOIN doğalgaz_abone b ON a.ilçe_id = b.ilçe_id JOIN ilçe i ON a.ilçe_id = i.ilçe_id WHERE a.yıl = 2023 AND b.yıl = 2024 AND b.abone_sayısı < a.abone_sayısı,SUCCESS,"ilçe_adı
+Bayrampaşa
+Esenler
+Güngören
+Kadıköy",,human_verified,,pending,,,,
+tr_199,native_200,istanbul_rayli,,En fazla raylı sistem hattının geçtiği ilçeler hangileri? Bu ilçelerden kaçar hat geçtiğini de göster.,"SELECT i.ilçe_adı, COUNT(DISTINCT u.hat_id) FROM hat_ilçe_uzunluk u JOIN ilçe i ON u.ilçe_id = i.ilçe_id GROUP BY i.ilçe_id, i.ilçe_adı HAVING COUNT(DISTINCT u.hat_id) = (SELECT MAX(c) FROM (SELECT COUNT(DISTINCT hat_id) AS c FROM hat_ilçe_uzunluk GROUP BY ilçe_id) z)",SUCCESS,"ilçe_adı | COUNT(DISTINCT u.hat_id)
+Ataşehir | 2
+Kadıköy | 2
+Pendik | 2
+Ümraniye | 2",,human_verified,,pending,,,,
+tr_200,native_200,istanbul_rayli,,"En az bir istasyonu bulunan ilçeler arasında, 65 yaş üstü nüfusun 15 yaş ve üzeri okuryazar nüfusa oranının en yüksek olduğu üç ilçeyi belirle. İlçe adlarını ve hesaplanan oranları listele.","SELECT i.ilçe_adı, 1.0 * (y.erkek_65_üstü + y.kadın_65_üstü) / o.okuma_yazma_bilen FROM okuryazarlık o JOIN yaşlı_nüfus y ON o.ilçe_id = y.ilçe_id JOIN ilçe i ON i.ilçe_id = o.ilçe_id WHERE o.ilçe_id IN (SELECT ilçe_id FROM istasyon) ORDER BY 1.0 * (y.erkek_65_üstü + y.kadın_65_üstü) / o.okuma_yazma_bilen DESC LIMIT 3",SUCCESS,"ilçe_adı | 1.0 * (y.erkek_65_üstü + y.kadın_65_üstü) / o.okuma_yazma_bilen
+Kadıköy | 0.24154743784880772
+Beşiktaş | 0.209566274827726
+Şişli | 0.15672538717763812",,human_verified,,pending,,,,

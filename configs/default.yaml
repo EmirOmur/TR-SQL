@@ -1,0 +1,61 @@
+# Default configuration for the TR-SQL pipeline.
+# All relative paths are resolved against the repository root.
+
+paths:
+  spider_dir: data/spider
+  spider_db_dir: data/spider/database           # <db_id>/<db_id>.sqlite
+  spider_tables: data/spider/tables.json
+  spider_train: data/spider/train_spider.json
+  native_db_dir: databases/native               # <db_id>/<db_id>.sqlite  (NOT YET PROVIDED)
+  processed_dir: data/processed
+  few_shot_pool: data/few_shot/spider_train_fewshot.jsonl
+  exclusions_dir: data/exclusions
+  results_dir: results
+  reports_dir: reports
+  annotations_dir: annotations
+
+datasets:
+  spider_500:
+    # Human-verified source (all 500: translation_status=human_verified, reviewer=human).
+    source: data/turkish/spider_500.all_human_verified.jsonl
+    languages: [en, tr]
+  native_200:
+    source: "data/turkish/sorular_v1.1.xlsx"   # Native-200 v1.1 (tr_029 revised 2026-12-16); v1.0 = "data/turkish/sorular (4).xlsx", archived in data/turkish/versions/native_200_v1.0/
+    version: "1.1"
+    sheet: sorular
+    languages: [tr]
+
+experiment:
+  name: default
+  dataset: spider_500
+  languages: null        # null => all languages of the dataset (spider_500: en+tr, native_200: tr)
+  ids: null              # optional explicit list of question ids
+  id_file: null          # optional JSON/txt file with question ids (e.g. pilot manifest)
+  limit: null
+
+model: oracle            # name of configs/models/<name>.yaml
+
+prompt:
+  method: zero_shot      # zero_shot | few_shot | collation_aware | schema_normalized | combined
+  few_shot_k: 0          # 0 for zero-shot; 3 is the default few-shot setting
+  schema_format: ddl     # ddl | compact
+  include_sample_values: false
+  sample_values_per_column: 3
+  instruction_language: en
+
+generation:
+  do_sample: false
+  temperature: 0.0
+  max_new_tokens: 512
+  seed: 42
+  thinking_mode: false
+  batch_size: 1
+
+evaluation:
+  timeout_seconds: 10
+  max_result_rows: 100000
+  isolation: inprocess    # inprocess | process
+  float_digits: 6
+  allow_column_permutation: false   # strict column order for the primary EX metric
+  exact_match: true
+  max_infra_retries: 2

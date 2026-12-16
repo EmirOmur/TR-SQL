@@ -1,0 +1,38 @@
+{
+ "spider_500": {
+  "exactly_500_unique": true,
+  "en_and_tr_present": true,
+  "gold_sql_present": true,
+  "databases_exist": true,
+  "gold_sql_unchanged_vs_spider_dev": true,
+  "difficulty_labels_consistent_with_official_evaluator": true,
+  "difficulty_distribution_matches_expected": true,
+  "human_verification_metadata_present": true,
+  "utf8_no_mojibake": true,
+  "all_gold_sql_execute": true
+ },
+ "native_200": {
+  "exactly_200_unique": true,
+  "gold_sql_present": true,
+  "gold_sql_parses_statically": true,
+  "3_to_4_schemas": true,
+  "databases_exist": true,
+  "questions_look_turkish": true,
+  "no_encoding_issues": true,
+  "gold_sql_executed": true,
+  "second_verifier_recorded": true
+ },
+ "spider_gold": {
+  "SUCCESS": 500
+ },
+ "native_gold": {
+  "SUCCESS": 200
+ },
+ "difficulty_mismatches": 0,
+ "full_dev_hardness": {
+  "easy": 248,
+  "medium": 446,
+  "hard": 174,
+  "extra": 166
+ }
+}

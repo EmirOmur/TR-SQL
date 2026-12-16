@@ -1,0 +1,126 @@
+{
+  "source": "örnekler sheet (authoring examples; NOT test questions)",
+  "examples": [
+    {
+      "id": "ornek_A1",
+      "db_id": "izmir_ilce",
+      "kategori": "A",
+      "etiketler": "case_folding, join, bulunma_eki",
+      "zorluk": "kolay",
+      "soru": "Karşıyaka'daki eczanelerin adları ve telefon numaraları nelerdir?",
+      "sql": "SELECT e.eczane_adı, e.telefon FROM eczane e JOIN ilçe i ON e.ilçe_id = i.ilçe_id WHERE i.ilçe_adı = 'KARŞIYAKA'",
+      "aciklama": "Veride ilçe BÜYÜK harf. 'Karşıyaka' yazan model 0 satır alır; LOWER() SQLite'ta yanlış çalışır."
+    },
+    {
+      "id": "ornek_A2",
+      "db_id": "izmir_ilce",
+      "kategori": "A",
+      "etiketler": "ascii_katlama, like",
+      "zorluk": "orta",
+      "soru": "Adında Barış geçen kaç eczane var?",
+      "sql": "SELECT COUNT(*) FROM eczane WHERE eczane_adı LIKE '%BARIŞ%' OR eczane_adı LIKE '%BARIS%'",
+      "aciklama": "Doğru cevap 11. Yalnızca BARIŞ arayan model 8 bulur: dil/veri kaynaklı hata, collation çözmez."
+    },
+    {
+      "id": "ornek_A3",
+      "db_id": "izmir_ulasim",
+      "kategori": "A",
+      "etiketler": "noktasız_i, join",
+      "zorluk": "orta",
+      "soru": "İzban bağlantısı olan otobüs hatlarının numaraları ve adları nelerdir?",
+      "sql": "SELECT h.hat_no, h.hat_adı FROM hat h JOIN hat_bağlantı hb ON h.hat_no = hb.hat_no JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id WHERE b.tip_adı = 'IZBAN'",
+      "aciklama": "Veride 'IZBAN' noktasız I ile yazılmış; 'İZBAN' yazan model 0 satır alır."
+    },
+    {
+      "id": "ornek_B1",
+      "db_id": "izmir_ilce",
+      "kategori": "B",
+      "etiketler": "iyelik_eki, group_by",
+      "zorluk": "orta",
+      "soru": "Eczanelerin en çok bulunduğu üç ilçe hangileridir?",
+      "sql": "SELECT i.ilçe_adı, COUNT(*) AS eczane_sayısı FROM eczane e JOIN ilçe i ON e.ilçe_id = i.ilçe_id GROUP BY i.ilçe_adı ORDER BY eczane_sayısı DESC LIMIT 3",
+      "aciklama": "'Eczanelerin' -> eczane tablosu, 'bulunduğu ilçe' -> ilçe tablosu."
+    },
+    {
+      "id": "ornek_B2",
+      "db_id": "istanbul_rayli",
+      "kategori": "B",
+      "etiketler": "iyelik_eki, çoğul_eki, join",
+      "zorluk": "orta",
+      "soru": "Asansör sayısı 10'dan fazla olan istasyonların hatlarının adları nelerdir?",
+      "sql": "SELECT DISTINCT h.hat_adı FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id WHERE s.asansör_sayısı > 10",
+      "aciklama": "'hatlarının' -> hat tablosu (iyelik + çoğul + tamlayan ekleri üst üste)."
+    },
+    {
+      "id": "ornek_C1",
+      "db_id": "istanbul_rayli",
+      "kategori": "C",
+      "etiketler": "çok_join, aktarma",
+      "zorluk": "zor",
+      "soru": "Marmaray'a aktarma yapılabilen istasyonlar hangi ilçelerde?",
+      "sql": "SELECT s.istasyon_adı, i.ilçe_adı FROM aktarma a JOIN hat h ON a.hat_id = h.hat_id JOIN istasyon s ON a.istasyon_id = s.istasyon_id JOIN ilçe i ON s.ilçe_id = i.ilçe_id WHERE h.hat_adı LIKE '%Marmaray%'",
+      "aciklama": "4 tablo. Marmaray'ın hat kodu yok; ad üzerinden bulunmalı."
+    },
+    {
+      "id": "ornek_C2",
+      "db_id": "izmir_ulasim",
+      "kategori": "C",
+      "etiketler": "tablolar_arası_harf, m_n",
+      "zorluk": "zor",
+      "soru": "Narlıdere'den kalkan hatlar toplam kaç farklı duraktan geçiyor?",
+      "sql": "SELECT COUNT(DISTINCT dh.durak_id) FROM hat h JOIN durak_hat dh ON h.hat_no = dh.hat_no WHERE h.başlangıç_noktası = 'NARLIDERE'",
+      "aciklama": "hat tablosu BÜYÜK harf. Model durak tablosunda 'Narlıdere' ararsa yanlış yola girer."
+    },
+    {
+      "id": "ornek_D1",
+      "db_id": "izmir_ilce",
+      "kategori": "D",
+      "etiketler": "order_by, limit, yıl_filtresi",
+      "zorluk": "orta",
+      "soru": "2023 yılında en çok konut su abonesi olan beş ilçe hangileridir?",
+      "sql": "SELECT i.ilçe_adı, s.abone_sayısı FROM su_abone s JOIN ilçe i ON s.ilçe_id = i.ilçe_id JOIN abone_tipi t ON s.abone_tipi_id = t.abone_tipi_id WHERE t.tip_adı = 'KONUT' AND s.yıl = 2023 ORDER BY s.abone_sayısı DESC LIMIT 5",
+      "aciklama": "'KONUT (S)', 'KONUT (AFET)' gibi tipler de var; soru yalnızca KONUT tipini kastediyor."
+    },
+    {
+      "id": "ornek_D2",
+      "db_id": "istanbul_rayli",
+      "kategori": "D",
+      "etiketler": "group_by, sum",
+      "zorluk": "kolay",
+      "soru": "Her metro hattında toplam kaç yürüyen merdiven var?",
+      "sql": "SELECT h.hat_adı, SUM(s.yürüyen_merdiven_sayısı) AS toplam FROM istasyon s JOIN hat h ON s.hat_id = h.hat_id GROUP BY h.hat_adı ORDER BY toplam DESC",
+      "aciklama": null
+    },
+    {
+      "id": "ornek_E1",
+      "db_id": "izmir_ilce",
+      "kategori": "E",
+      "etiketler": "alt_sorgu, türetilmiş_değer",
+      "zorluk": "çok zor",
+      "soru": "2023'te toplam nüfusu İzmir ilçelerinin ortalamasından fazla olan ilçeler hangileri?",
+      "sql": "SELECT i.ilçe_adı FROM nüfus n JOIN ilçe i ON n.ilçe_id = i.ilçe_id WHERE n.yıl = 2023 AND n.erkek_nüfus + n.kadın_nüfus > (SELECT AVG(erkek_nüfus + kadın_nüfus) FROM nüfus WHERE yıl = 2023)",
+      "aciklama": "Şemada 'toplam nüfus' kolonu yok; erkek + kadın olarak türetilmeli."
+    },
+    {
+      "id": "ornek_E2",
+      "db_id": "istanbul_rayli",
+      "kategori": "E",
+      "etiketler": "alt_sorgu, oran, join",
+      "zorluk": "çok zor",
+      "soru": "Okuma yazma bilmeyenlerin oranı İstanbul ortalamasından yüksek olan ve metro istasyonu bulunan ilçeler hangileri?",
+      "sql": "SELECT DISTINCT i.ilçe_adı FROM ilçe i JOIN okuryazarlık o ON i.ilçe_id = o.ilçe_id JOIN istasyon s ON s.ilçe_id = i.ilçe_id WHERE 1.0 * o.okuma_yazma_bilmeyen / (o.okuma_yazma_bilen + o.okuma_yazma_bilmeyen) > (SELECT 1.0 * SUM(okuma_yazma_bilmeyen) / SUM(okuma_yazma_bilen + okuma_yazma_bilmeyen) FROM okuryazarlık)",
+      "aciklama": "Oranın paydasına 'bilinmeyen' dahil edilmedi; bu tanım soruda yoruma açık olabilir."
+    },
+    {
+      "id": "ornek_E3",
+      "db_id": "izmir_ulasim",
+      "kategori": "E",
+      "etiketler": "not_exists, küme",
+      "zorluk": "zor",
+      "soru": "Hiçbir duyurudan etkilenmeyen Metro bağlantılı hat sayısı kaçtır?",
+      "sql": "SELECT COUNT(*) FROM hat_bağlantı hb JOIN bağlantı_tipi b ON hb.bağlantı_tipi_id = b.bağlantı_tipi_id WHERE b.tip_adı = 'METRO' AND NOT EXISTS (SELECT 1 FROM duyuru_hat dh WHERE dh.hat_no = hb.hat_no)",
+      "aciklama": null
+    }
+  ],
+  "overlap_with_test": []
+}

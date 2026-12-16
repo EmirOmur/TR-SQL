@@ -1,0 +1,10 @@
+# Same model via Hugging Face Transformers (requires torch+transformers and ~16 GB VRAM in bf16;
+# on an 8 GB GPU use quantization: 4bit with bitsandbytes). Not runnable in the current environment.
+backend: transformers
+model_id: Qwen/Qwen3-8B
+model_revision: null
+dtype: bfloat16
+quantization: 4bit
+device: auto
+allow_download: false
+role: multilingual_general

@@ -1,0 +1,100 @@
+{
+  "created": "2026-12-15T20:28:51+00:00",
+  "split": "dev",
+  "model": "qwen2.5-coder:7b",
+  "base_url": "http://localhost:11434",
+  "decoding": {
+    "temperature": 0.0,
+    "top_k": 1,
+    "seed": 42,
+    "num_predict": 2048,
+    "num_ctx": 8192
+  },
+  "prompt_template": "OmniSQL process_dataset.py input_prompt_template (verbatim)",
+  "omnisql_commit": "a66d732010c89fac4353488d1c59e0b06f92b742",
+  "test_suite_eval_commit": "e97acc546ecbee8fa27fa8dbf025ef61493a876c",
+  "n_prompts": 1034,
+  "environment": {
+    "timestamp": "2026-12-15T20:28:51+00:00",
+    "trsql_version": "0.2.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.15",
+    "python_executable": "<PYTHON>",
+    "conda_env": null,
+    "sqlite_version": "3.51.2",
+    "cpu_count": 20,
+    "ram_gb": 15.63,
+    "disk_free_gb": 18.4,
+    "disk_total_gb": 475.7,
+    "packages": {
+      "numpy": "2.4.6",
+      "openpyxl": "3.1.5",
+      "PyYAML": "6.0.4",
+      "sqlglot": "30.40.0",
+      "sqlparse": "0.6.1",
+      "nltk": "3.10.4",
+      "matplotlib": "3.11.2",
+      "requests": "2.34.2",
+      "pytest": "9.2.0",
+      "torch": null,
+      "transformers": null,
+      "vllm": null,
+      "accelerate": null
+    },
+    "code": {
+      "is_git_repo": false,
+      "source_tree_hash": "af734d886c984f84"
+    },
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "memory_total_mib": 8188,
+        "memory_used_mib": 1261,
+        "driver": "596.49"
+      }
+    ],
+    "torch": {
+      "installed": false
+    },
+    "ollama": {
+      "reachable": true,
+      "version": "0.40.22",
+      "models": [
+        {
+          "name": "qwen2.5-coder:7b",
+          "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+          "size_gb": 4.68
+        }
+      ]
+    },
+    "hf_cache_models": []
+  },
+  "ollama_model": {
+    "name": "qwen2.5-coder:7b",
+    "model": "qwen2.5-coder:7b",
+    "modified_at": "2026-12-15T22:33:03.6089446+03:00",
+    "size": 4683087561,
+    "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "7.6B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 3584,
+      "runner": "ggml"
+    },
+    "capabilities": [
+      "completion",
+      "tools",
+      "insert"
+    ]
+  },
+  "ollama_version": {
+    "version": "0.40.22"
+  }
+}

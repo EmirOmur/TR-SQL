@@ -1,0 +1,3 @@
+# Evaluator sanity check: returns deliberately wrong/invalid/unsafe SQL. NOT a model result.
+backend: negative_control
+model_id: negative-control

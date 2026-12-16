@@ -1,0 +1,166 @@
+{
+  "run_id": "pilot__spider_500__tr__zero_shot__oracle__92ca812212",
+  "experiment": "pilot",
+  "dataset": "spider_500",
+  "language": "tr",
+  "prompt_method": "zero_shot",
+  "few_shot_k": 0,
+  "model_name": "oracle",
+  "is_control": true,
+  "identity": {
+    "dataset": "spider_500",
+    "dataset_version": "a0634e543a59",
+    "language": "tr",
+    "prompt": {
+      "method": "zero_shot",
+      "few_shot_k": 0,
+      "schema_format": "ddl",
+      "include_sample_values": false,
+      "sample_values_per_column": 3,
+      "instruction_language": "en"
+    },
+    "generation": {
+      "do_sample": false,
+      "temperature": 0.0,
+      "max_new_tokens": 512,
+      "seed": 42,
+      "thinking_mode": false,
+      "batch_size": 1
+    },
+    "evaluation": {
+      "timeout_seconds": 10,
+      "max_result_rows": 100000,
+      "float_digits": 6,
+      "allow_column_permutation": false
+    },
+    "model": {
+      "backend": "oracle",
+      "model_id": "oracle-gold",
+      "name": "oracle"
+    },
+    "question_ids_hash": "625bc23cff1769d5",
+    "n_questions": 30
+  },
+  "identity_hash": "92ca812212786540",
+  "config_snapshot": {
+    "paths": {
+      "spider_dir": "data/spider",
+      "spider_db_dir": "data/spider/database",
+      "spider_tables": "data/spider/tables.json",
+      "spider_train": "data/spider/train_spider.json",
+      "native_db_dir": "databases/native",
+      "processed_dir": "data/processed",
+      "few_shot_pool": "data/few_shot/spider_train_fewshot.jsonl",
+      "exclusions_dir": "data/exclusions",
+      "results_dir": "results",
+      "reports_dir": "reports",
+      "annotations_dir": "annotations"
+    },
+    "datasets": {
+      "spider_500": {
+        "source": "data/turkish/spider_500.jsonl",
+        "languages": [
+          "en",
+          "tr"
+        ]
+      },
+      "native_200": {
+        "source": "data/raw/native/sorular (4).xlsx",
+        "sheet": "sorular",
+        "languages": [
+          "tr"
+        ]
+      }
+    },
+    "experiment": {
+      "name": "pilot",
+      "dataset": "all",
+      "languages": null,
+      "ids": null,
+      "id_file": "data/processed/pilot_manifest.json",
+      "limit": null
+    },
+    "model": "oracle",
+    "prompt": {
+      "method": "zero_shot",
+      "few_shot_k": 0,
+      "schema_format": "ddl",
+      "include_sample_values": false,
+      "sample_values_per_column": 3,
+      "instruction_language": "en"
+    },
+    "generation": {
+      "do_sample": false,
+      "temperature": 0.0,
+      "max_new_tokens": 512,
+      "seed": 42,
+      "thinking_mode": false,
+      "batch_size": 1
+    },
+    "evaluation": {
+      "timeout_seconds": 10,
+      "max_result_rows": 100000,
+      "isolation": "inprocess",
+      "float_digits": 6,
+      "allow_column_permutation": false,
+      "exact_match": true,
+      "max_infra_retries": 2
+    }
+  },
+  "expected_n": 30,
+  "exclusions": {
+    "version": null,
+    "excluded": []
+  },
+  "started": "2026-12-14T17:31:47+00:00",
+  "finished": "2026-12-14T17:31:47+00:00",
+  "status": "complete",
+  "environment": {
+    "timestamp": "2026-12-14T17:31:47+00:00",
+    "trsql_version": "0.2.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.15",
+    "python_executable": "<PYTHON>",
+    "conda_env": null,
+    "sqlite_version": "3.51.2",
+    "cpu_count": 20,
+    "ram_gb": 15.63,
+    "disk_free_gb": 17.0,
+    "disk_total_gb": 475.7,
+    "packages": {
+      "numpy": "2.4.6",
+      "openpyxl": "3.1.5",
+      "PyYAML": "6.0.4",
+      "sqlglot": "30.40.0",
+      "sqlparse": "0.6.1",
+      "nltk": "3.10.4",
+      "matplotlib": "3.11.2",
+      "requests": "2.34.2",
+      "pytest": "9.2.0",
+      "torch": null,
+      "transformers": null,
+      "vllm": null,
+      "accelerate": null
+    },
+    "code": {
+      "is_git_repo": false,
+      "source_tree_hash": "e04fc9071a25b5d5"
+    }
+  },
+  "code": {
+    "is_git_repo": false,
+    "source_tree_hash": "e04fc9071a25b5d5"
+  },
+  "resumed_from_n": 0,
+  "model": {
+    "name": "oracle",
+    "backend": "oracle",
+    "model_id": "oracle-gold",
+    "model_revision": null,
+    "quantization": null,
+    "dtype": null,
+    "is_control": true
+  },
+  "completed_n": 30,
+  "infra_failures": 0
+}

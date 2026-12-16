@@ -1,0 +1,206 @@
+{
+  "run_id": "exp3_native_v11_tr029__native_200__tr__zero_shot__qwen25_coder_7b__4d90c1902f",
+  "experiment": "exp3_native_v11_tr029",
+  "dataset": "native_200",
+  "language": "tr",
+  "prompt_method": "zero_shot",
+  "few_shot_k": 0,
+  "model_name": "qwen25_coder_7b",
+  "is_control": false,
+  "identity": {
+    "dataset": "native_200",
+    "dataset_version": "60fa280ef4a8",
+    "language": "tr",
+    "prompt": {
+      "method": "zero_shot",
+      "few_shot_k": 0,
+      "schema_format": "ddl",
+      "include_sample_values": false,
+      "sample_values_per_column": 3,
+      "instruction_language": "en"
+    },
+    "generation": {
+      "do_sample": false,
+      "temperature": 0.0,
+      "max_new_tokens": 512,
+      "seed": 42,
+      "thinking_mode": false,
+      "batch_size": 1
+    },
+    "evaluation": {
+      "timeout_seconds": 10,
+      "max_result_rows": 100000,
+      "float_digits": 6,
+      "allow_column_permutation": false
+    },
+    "model": {
+      "backend": "ollama",
+      "model_id": "qwen2.5-coder:7b",
+      "hf_reference": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "quantization": "Q4_K_M (ollama default tag)",
+      "max_model_len": 8192,
+      "supports_thinking": false,
+      "role": "sql_specialized_multilingual",
+      "turkish_tuned": false,
+      "sql_specialized": true,
+      "keep_alive": "30m",
+      "name": "qwen25_coder_7b"
+    },
+    "question_ids_hash": "5ca4d87e95359e82",
+    "n_questions": 1
+  },
+  "identity_hash": "4d90c1902f5ab32e",
+  "config_snapshot": {
+    "paths": {
+      "spider_dir": "data/spider",
+      "spider_db_dir": "data/spider/database",
+      "spider_tables": "data/spider/tables.json",
+      "spider_train": "data/spider/train_spider.json",
+      "native_db_dir": "databases/native",
+      "processed_dir": "data/processed",
+      "few_shot_pool": "data/few_shot/spider_train_fewshot.jsonl",
+      "exclusions_dir": "data/exclusions",
+      "results_dir": "results",
+      "reports_dir": "reports",
+      "annotations_dir": "annotations"
+    },
+    "datasets": {
+      "spider_500": {
+        "source": "data/turkish/spider_500.all_human_verified.jsonl",
+        "languages": [
+          "en",
+          "tr"
+        ]
+      },
+      "native_200": {
+        "source": "data/turkish/sorular_v1.1.xlsx",
+        "version": "1.1",
+        "sheet": "sorular",
+        "languages": [
+          "tr"
+        ]
+      }
+    },
+    "experiment": {
+      "name": "exp3_native_v11_tr029",
+      "dataset": "native_200",
+      "languages": [
+        "tr"
+      ],
+      "ids": [
+        "tr_029"
+      ],
+      "id_file": null,
+      "limit": null
+    },
+    "model": "qwen25_coder_7b",
+    "prompt": {
+      "method": "zero_shot",
+      "few_shot_k": 0,
+      "schema_format": "ddl",
+      "include_sample_values": false,
+      "sample_values_per_column": 3,
+      "instruction_language": "en"
+    },
+    "generation": {
+      "do_sample": false,
+      "temperature": 0.0,
+      "max_new_tokens": 512,
+      "seed": 42,
+      "thinking_mode": false,
+      "batch_size": 1
+    },
+    "evaluation": {
+      "timeout_seconds": 10,
+      "max_result_rows": 100000,
+      "isolation": "inprocess",
+      "float_digits": 6,
+      "allow_column_permutation": false,
+      "exact_match": true,
+      "max_infra_retries": 2
+    }
+  },
+  "expected_n": 1,
+  "exclusions": {
+    "version": null,
+    "excluded": []
+  },
+  "started": "2026-12-16T00:01:17+00:00",
+  "finished": "2026-12-16T00:01:39+00:00",
+  "status": "complete",
+  "environment": {
+    "timestamp": "2026-12-16T00:01:17+00:00",
+    "trsql_version": "0.2.0",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.15",
+    "python_executable": "<PYTHON>",
+    "conda_env": null,
+    "sqlite_version": "3.51.2",
+    "cpu_count": 20,
+    "ram_gb": 15.63,
+    "disk_free_gb": 67.8,
+    "disk_total_gb": 475.7,
+    "packages": {
+      "numpy": "2.4.6",
+      "openpyxl": "3.1.5",
+      "PyYAML": "6.0.4",
+      "sqlglot": "30.40.0",
+      "sqlparse": "0.6.1",
+      "nltk": "3.10.4",
+      "matplotlib": "3.11.2",
+      "requests": "2.34.2",
+      "pytest": "9.2.0",
+      "torch": null,
+      "transformers": null,
+      "vllm": null,
+      "accelerate": null
+    },
+    "code": {
+      "is_git_repo": false,
+      "source_tree_hash": "5377f61730e535bc"
+    },
+    "gpus": [
+      {
+        "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "memory_total_mib": 8188,
+        "memory_used_mib": 1324,
+        "driver": "596.49"
+      }
+    ],
+    "torch": {
+      "installed": false
+    },
+    "ollama": {
+      "reachable": true,
+      "version": "0.40.22",
+      "models": [
+        {
+          "name": "qwen2.5-coder:7b",
+          "digest": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+          "size_gb": 4.68
+        }
+      ]
+    },
+    "hf_cache_models": []
+  },
+  "code": {
+    "is_git_repo": false,
+    "source_tree_hash": "5377f61730e535bc"
+  },
+  "resumed_from_n": 0,
+  "model": {
+    "name": "qwen25_coder_7b",
+    "backend": "ollama",
+    "model_id": "qwen2.5-coder:7b",
+    "model_revision": "dae161e27b0e90dd1856c8bb3209201fd6736d8eb66298e75ed87571486f4364",
+    "quantization": "Q4_K_M",
+    "dtype": null,
+    "is_control": false,
+    "backend_version": "0.40.22",
+    "parameter_size": "7.6B",
+    "family": "qwen2",
+    "num_ctx": 8192
+  },
+  "completed_n": 1,
+  "infra_failures": 0
+}

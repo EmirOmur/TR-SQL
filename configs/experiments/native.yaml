@@ -1,0 +1,8 @@
+# Experiment 3: Native-200 (Turkish only).
+experiment:
+  name: exp3_native
+  dataset: native_200
+  languages: [tr]
+prompt:
+  method: zero_shot
+  few_shot_k: 0

@@ -1,0 +1,454 @@
+{
+  "runs": {
+    "en": "exp1_lang__spider_500__en__zero_shot__qwen25_coder_7b__0b2e1366bb",
+    "tr": "exp1_lang__spider_500__tr__zero_shot__qwen25_coder_7b__af4c3fb332"
+  },
+  "model": "qwen25_coder_7b",
+  "n": 500,
+  "ex_en": 77.2,
+  "ex_tr": 59.8,
+  "absolute_gap_pp": 17.4,
+  "relative_drop_pct": 22.54,
+  "paired": {
+    "both_correct": 282,
+    "en_only": 104,
+    "tr_only": 17,
+    "both_wrong": 97
+  },
+  "mcnemar_exact_p": 1.978617798661459e-16,
+  "bootstrap_95ci_gap_pp": [
+    13.4,
+    21.4
+  ],
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 42,
+  "en": {
+    "ex": 77.2,
+    "ex_colperm": 79.4,
+    "spider_official_em": 54.0,
+    "valid_sql_rate": 97.2,
+    "sql_error_rate": 2.8,
+    "syntax_error_rate": 0.0,
+    "schema_error_rate": 2.8,
+    "timeout_rate": 0.0,
+    "extraction_error_rate": 0.0,
+    "inference_failure_rate": 0.0,
+    "status_counts": {
+      "SUCCESS": 486,
+      "UNKNOWN_COLUMN": 13,
+      "AMBIGUOUS_COLUMN": 1
+    },
+    "latency_ms_mean": 3011.1,
+    "latency_ms_median": 2781.7,
+    "by_difficulty": {
+      "easy": {
+        "n": 115,
+        "ex": 88.7
+      },
+      "extra": {
+        "n": 82,
+        "ex": 54.88
+      },
+      "hard": {
+        "n": 78,
+        "ex": 73.08
+      },
+      "medium": {
+        "n": 225,
+        "ex": 80.89
+      }
+    },
+    "wrong_but_executable": 100
+  },
+  "tr": {
+    "ex": 59.8,
+    "ex_colperm": 60.4,
+    "spider_official_em": 34.8,
+    "valid_sql_rate": 95.0,
+    "sql_error_rate": 5.0,
+    "syntax_error_rate": 0.0,
+    "schema_error_rate": 4.4,
+    "timeout_rate": 0.0,
+    "extraction_error_rate": 0.0,
+    "inference_failure_rate": 0.0,
+    "status_counts": {
+      "SUCCESS": 475,
+      "DATABASE_ERROR": 3,
+      "UNKNOWN_COLUMN": 22
+    },
+    "latency_ms_mean": 2921.8,
+    "latency_ms_median": 2822.2,
+    "by_difficulty": {
+      "easy": {
+        "n": 115,
+        "ex": 72.17
+      },
+      "extra": {
+        "n": 82,
+        "ex": 32.93
+      },
+      "hard": {
+        "n": 78,
+        "ex": 60.26
+      },
+      "medium": {
+        "n": 225,
+        "ex": 63.11
+      }
+    },
+    "wrong_but_executable": 176
+  },
+  "by_difficulty": {
+    "easy": {
+      "n": 115,
+      "ex_en": 88.7,
+      "ex_tr": 72.17,
+      "gap_pp": 16.52,
+      "ci95": [
+        8.7,
+        24.35
+      ],
+      "en_only": 22,
+      "tr_only": 3
+    },
+    "medium": {
+      "n": 225,
+      "ex_en": 80.89,
+      "ex_tr": 63.11,
+      "gap_pp": 17.78,
+      "ci95": [
+        12.0,
+        24.0
+      ],
+      "en_only": 47,
+      "tr_only": 7
+    },
+    "hard": {
+      "n": 78,
+      "ex_en": 73.08,
+      "ex_tr": 60.26,
+      "gap_pp": 12.82,
+      "ci95": [
+        3.85,
+        23.08
+      ],
+      "en_only": 13,
+      "tr_only": 3
+    },
+    "extra": {
+      "n": 82,
+      "ex_en": 54.88,
+      "ex_tr": 32.93,
+      "gap_pp": 21.95,
+      "ci95": [
+        10.98,
+        32.93
+      ],
+      "en_only": 22,
+      "tr_only": 4
+    }
+  },
+  "en_right_tr_wrong_status": {
+    "SUCCESS": 93,
+    "DATABASE_ERROR": 3,
+    "UNKNOWN_COLUMN": 8
+  },
+  "en_right_tr_wrong_reason": {
+    "column_count_mismatch": 37,
+    "null": 11,
+    "row_count_mismatch": 36,
+    "value_mismatch": 19,
+    "order_mismatch": 1
+  },
+  "tr_pred_sql_with_turkish_letters": 8,
+  "en_right_tr_wrong_with_turkish_letters_in_sql": 7,
+  "official_test_suite_eval": {
+    "en": {
+      "EX_official": {
+        "easy": 91.3,
+        "medium": 87.1,
+        "hard": 74.4,
+        "extra": 57.3,
+        "all": 81.2
+      },
+      "TS_official": {
+        "easy": 90.4,
+        "medium": 78.2,
+        "hard": 66.7,
+        "extra": 46.3,
+        "all": 74.0
+      }
+    },
+    "tr": {
+      "EX_official": {
+        "easy": 73.0,
+        "medium": 64.4,
+        "hard": 60.3,
+        "extra": 36.6,
+        "all": 61.2
+      },
+      "TS_official": {
+        "easy": 71.3,
+        "medium": 53.3,
+        "hard": 53.8,
+        "extra": 22.0,
+        "all": 52.4
+      }
+    }
+  },
+  "baseline_on_subset500": {
+    "EX": 80.0,
+    "TS": 71.4
+  },
+  "native": {
+    "run": "exp3_native__native_200__tr__zero_shot__qwen25_coder_7b__c839c83713",
+    "complete": true,
+    "n": 200,
+    "n_predicted": 200,
+    "ex": 31.5,
+    "ex_harness": 31.5,
+    "ex_colperm": 31.5,
+    "valid_sql_rate": 90.5,
+    "sql_error_rate": 9.5,
+    "syntax_error_rate": 0.0,
+    "schema_error_rate": 8.5,
+    "timeout_rate": 0.0,
+    "status_counts": {
+      "SUCCESS": 181,
+      "UNKNOWN_COLUMN": 12,
+      "UNKNOWN_TABLE": 5,
+      "DATABASE_ERROR": 2
+    },
+    "latency_ms_mean": 3534.9,
+    "latency_ms_median": 3380.9,
+    "by_db": {
+      "istanbul_rayli": {
+        "n": 60,
+        "ex": 50.0
+      },
+      "izmir_ilce": {
+        "n": 70,
+        "ex": 21.43
+      },
+      "izmir_ulasim": {
+        "n": 70,
+        "ex": 25.71
+      }
+    },
+    "by_difficulty": {
+      "kolay": {
+        "n": 26,
+        "ex": 38.46
+      },
+      "orta": {
+        "n": 89,
+        "ex": 32.58
+      },
+      "zor": {
+        "n": 69,
+        "ex": 30.43
+      },
+      "çok zor": {
+        "n": 16,
+        "ex": 18.75
+      }
+    },
+    "by_category": {
+      "A": {
+        "n": 40,
+        "ex": 22.5
+      },
+      "B": {
+        "n": 40,
+        "ex": 42.5
+      },
+      "C": {
+        "n": 40,
+        "ex": 20.0
+      },
+      "D": {
+        "n": 40,
+        "ex": 42.5
+      },
+      "E": {
+        "n": 40,
+        "ex": 30.0
+      }
+    },
+    "by_tag": {
+      "alt_sorgu": {
+        "n": 26,
+        "ex": 26.92
+      },
+      "ascii_katlama": {
+        "n": 7,
+        "ex": 14.29
+      },
+      "avg": {
+        "n": 9,
+        "ex": 33.33
+      },
+      "belirsizlik": {
+        "n": 7,
+        "ex": 14.29
+      },
+      "bulunma_eki": {
+        "n": 7,
+        "ex": 14.29
+      },
+      "case_folding": {
+        "n": 29,
+        "ex": 13.79
+      },
+      "count": {
+        "n": 12,
+        "ex": 58.33
+      },
+      "fiilimsi": {
+        "n": 6,
+        "ex": 50.0
+      },
+      "group_by": {
+        "n": 30,
+        "ex": 43.33
+      },
+      "having": {
+        "n": 6,
+        "ex": 33.33
+      },
+      "iyelik_eki": {
+        "n": 22,
+        "ex": 45.45
+      },
+      "join": {
+        "n": 56,
+        "ex": 25.0
+      },
+      "like": {
+        "n": 9,
+        "ex": 0.0
+      },
+      "m_n": {
+        "n": 16,
+        "ex": 25.0
+      },
+      "max": {
+        "n": 11,
+        "ex": 18.18
+      },
+      "not_exists": {
+        "n": 5,
+        "ex": 80.0
+      },
+      "oran": {
+        "n": 5,
+        "ex": 0.0
+      },
+      "order_by": {
+        "n": 11,
+        "ex": 54.55
+      },
+      "sum": {
+        "n": 7,
+        "ex": 28.57
+      },
+      "tamlama": {
+        "n": 5,
+        "ex": 40.0
+      },
+      "türetilmiş_değer": {
+        "n": 7,
+        "ex": 28.57
+      },
+      "yazım_varyantı": {
+        "n": 8,
+        "ex": 37.5
+      },
+      "yönelme_eki": {
+        "n": 5,
+        "ex": 20.0
+      },
+      "yıl_filtresi": {
+        "n": 6,
+        "ex": 33.33
+      },
+      "çok_join": {
+        "n": 18,
+        "ex": 11.11
+      },
+      "çoğul_eki": {
+        "n": 10,
+        "ex": 40.0
+      }
+    },
+    "fidelity_verified_subset": {
+      "n": 181,
+      "ex": 32.04
+    },
+    "dataset_version": "1.1",
+    "revised_items": {
+      "tr_029": {
+        "run": "exp3_native_v11_tr029__native_200__tr__zero_shot__qwen25_coder_7b__4d90c1902f",
+        "execution_correct": false,
+        "comparison_reason": "row_count_mismatch"
+      }
+    },
+    "v1_0_as_run": {
+      "ex": 32.0,
+      "valid_sql_rate": 90.5,
+      "tr_029": {
+        "execution_correct": true,
+        "comparison_reason": "both_empty"
+      }
+    },
+    "note": "Reconstructed DBs (databases/native/README.md). v1.1: tr_029 revised (KARAYA->KARYA, reviewer-approved); in v1.0 its gold result was empty and an empty prediction was scored correct."
+  },
+  "baseline_reproduction": {
+    "omnisql_qwen25coder7b_q4km_spider_dev_metrics": {
+      "created": "2026-12-15T23:15:36+00:00",
+      "split": "dev",
+      "n": 1034,
+      "full_split": true,
+      "paper": "Li et al., OmniSQL, PVLDB 18(11), 2025, Table 4",
+      "model_published": "Qwen2.5-Coder-7B-Instruct (bf16, vLLM)",
+      "model_reproduced": "Ollama qwen2.5-coder:7b (Qwen2.5-Coder-7B-Instruct, GGUF Q4_K_M)",
+      "published": {
+        "metric": "TS",
+        "value": 73.4
+      },
+      "reproduced_value": 72.2,
+      "absolute_deviation": 1.2,
+      "relative_deviation_pct": 1.63,
+      "EX_original_db": {
+        "easy": 93.1,
+        "medium": 86.1,
+        "hard": 69.5,
+        "extra": 53.0,
+        "all": 79.7
+      },
+      "TS_test_suite_db": {
+        "easy": 91.9,
+        "medium": 77.4,
+        "hard": 62.1,
+        "extra": 39.8,
+        "all": 72.2
+      },
+      "counts_by_hardness": {
+        "easy": 248,
+        "medium": 446,
+        "hard": 174,
+        "extra": 166,
+        "all": 1034
+      },
+      "no_sql_block": 0,
+      "non_executable_marked_error": 55,
+      "truncated_generations": 0,
+      "infra_errors": 0,
+      "latency_ms": {
+        "mean": 9321.8,
+        "median": 9188.2
+      },
+      "output_tokens_mean": 276.3
+    }
+  }
+}

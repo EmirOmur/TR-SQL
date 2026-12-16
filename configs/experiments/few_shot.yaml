@@ -1,0 +1,6 @@
+# Experiment 2: few-shot (k=3, fixed Spider-train examples, same example ids for EN and TR).
+experiment:
+  name: exp2_fewshot
+prompt:
+  method: few_shot
+  few_shot_k: 3

@@ -1,0 +1,8 @@
+{
+  "_note": "Turkish translations of the fixed Spider-TRAIN few-shot examples. These are DRAFTS written by the coding assistant (Claude) during pipeline construction; they are NOT benchmark items and NOT human-verified. A Turkish speaker must review them (set translation_status to 'reviewed' and add reviewer initials) before final few-shot experiments.",
+  "spider_train_0761": {"question_tr": "Kaç yarış var?", "translation_status": "draft_assistant_needs_review"},
+  "spider_train_6171": {"question_tr": "32 yaşında veya daha büyük olan sanatçıyla ilişkili ciltlerdeki şarkılar nelerdir?", "translation_status": "draft_assistant_needs_review"},
+  "spider_train_5693": {"question_tr": "Hiçbir olanağı bulunmayan tüm yurtların adları nelerdir?", "translation_status": "draft_assistant_needs_review"},
+  "spider_train_5482": {"question_tr": "Başkanlık oyu bulunan tüm kadın (cinsiyeti F olan) öğrencilerin adlarını ve soyadlarını bul.", "translation_status": "draft_assistant_needs_review"},
+  "spider_train_6843": {"question_tr": "Aktiflik durumu 'Y' olan havayolu şirketlerinin en fazla bulunduğu ülke hangisidir?", "translation_status": "draft_assistant_needs_review"}
+}

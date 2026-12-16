@@ -1,0 +1,5 @@
+                     easy                 medium               hard                 extra                all                 
+count                115                  225                  78                   82                   500                 
+=====================   EXECUTION ACCURACY     =====================
+execution            0.913                0.773                0.577                0.402                0.714               
+[ts_eval_safe] query timeout 60s; cache hits 4339, executions 23163

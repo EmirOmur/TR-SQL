@@ -1,0 +1,11 @@
+# Template for a Turkish-tuned model served through Ollama from a GGUF file or HF repo
+# (e.g. `ollama pull hf.co/<org>/<repo>-GGUF:Q4_K_M`). The exact repository identifier, license,
+# base model and training data MUST be verified on the model card before use; do not guess.
+backend: ollama
+model_id: "REPLACE_WITH_VERIFIED_TAG"
+hf_reference: null
+quantization: Q4_K_M
+max_model_len: 8192
+supports_thinking: false
+role: turkish_tuned
+turkish_tuned: true

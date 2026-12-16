@@ -1,0 +1,239 @@
+\documentclass[sigconf,nonacm]{acmart}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[utf8]{inputenc}
+\settopmatter{printacmref=false,printccs=false,printfolios=true}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\input{results_macros}
+\setlength{\emergencystretch}{3em}\sloppy
+\graphicspath{{figures/}{../figures/}}  % figures/ inside the Overleaf zip, ../figures/ in the repository
+
+\begin{document}
+\title{TR-SQL: A Turkish Text-to-SQL Benchmark and Error Analysis of LLMs}
+\subtitle{Month-1 Progress Report (CMP461 Database Management Systems, Project P7)}
+
+\author{Muhammed Emir Ömür}
+\affiliation{\institution{Hacettepe University, Department of Computer Engineering}\city{Ankara}\country{Turkey}}
+\author{Ecesu Aracı}
+\affiliation{\institution{Hacettepe University, Department of Computer Engineering}\city{Ankara}\country{Turkey}}
+
+\begin{abstract}
+Text-to-SQL systems are evaluated almost exclusively in English, yet Turkish poses two distinct problems:
+agglutinative morphology complicates schema linking, and the dotted/dotless~I breaks string predicates
+because SQLite case-folds ASCII only. We present the Month-1 state of TR-SQL: (i) a paired benchmark of
+500 Spider dev questions in English and human-verified Turkish over \emph{unchanged} schemas, databases and
+gold SQL, plus 200 natively written Turkish questions over three Turkish schemas that we rebuilt from the
+original municipal open datasets (\RNatFid/200 items reproduce their authoring-time results exactly); (ii) a safe,
+tested execution-accuracy harness; (iii) a reproduction of a published baseline (OmniSQL, PVLDB 2025:
+Qwen2.5-Coder-7B-Instruct, Spider dev, test-suite accuracy \RBlPub\%), which we reproduce at
+\RBlTS\% (relative deviation \RBlRel\%) with a 4-bit local model; and (iv) first measurements for RQ1:
+the same model drops from \RExEn\% to \RExTr\% execution accuracy when only the question language changes
+(\(-\)\RGapAbs{} pp, 95\% CI [\RGapCILo, \RGapCIHi]); on the native Turkish questions it reaches \RNatEX\%.
+\end{abstract}
+\maketitle
+
+\section{Introduction and Research Questions}
+LLMs have made natural-language interfaces to relational databases practical~\cite{rajkumar2022evaluating,gao2024dailsql,li2025omnisql},
+but benchmarks and prompts remain English-centric. For Turkish, a correct SQL query requires mapping inflected
+words (\emph{öğrencilerin} ``of the students'') to identifiers and matching Turkish string values under
+DBMS-specific case folding: in SQLite \texttt{lower('IĞDIR')} returns \texttt{iĞdir} and
+\texttt{'İSTANBUL'='istanbul' COLLATE NOCASE} is false~\cite{sqlite_lower,unicode_specialcasing}.
+\textbf{Research question (one sentence):} \emph{how much execution accuracy do open LLMs lose on Turkish
+questions relative to the identical English questions (RQ1), and which of the resulting errors are linguistic
+(schema linking, morphology) versus database-specific (collation, case folding, encoding in value matching) (RQ2)?}
+\textbf{Expected contribution:} a human-verified, paired EN/TR Text-to-SQL benchmark extended with native Turkish
+schemas and Turkish cell values, and an error taxonomy separating language problems from DBMS problems,
+released with a one-command reproducible harness.
+
+\section{Related Work}
+\textbf{Cross-domain Text-to-SQL and evaluation.} Spider~\cite{yu2018spider} defines cross-database
+generalisation and hardness levels; test-suite accuracy~\cite{zhong2020testsuite} replaces single-database
+execution, which admits false positives; BIRD~\cite{li2023bird} shows that database \emph{values} are a
+first-class difficulty; and manual re-evaluation~\cite{pourreza2023evaluating} shows that part of the
+residual error is annotation ambiguity. Surveys~\cite{katsogiannis2023survey} identify schema linking as
+the core challenge, addressed architecturally by RAT-SQL~\cite{wang2020ratsql}, PICARD~\cite{scholak2021picard}
+and RESDSQL~\cite{li2023resdsql}. \textbf{LLMs.} Codex is a strong zero-shot baseline~\cite{rajkumar2022evaluating};
+prompt design, especially schema serialisation, shifts accuracy by several points~\cite{chang2023prompt};
+DIN-SQL~\cite{pourreza2023dinsql} and DAIL-SQL~\cite{gao2024dailsql} improve prompting and example selection;
+open code models~\cite{hui2024qwen25coder} and OmniSQL~\cite{li2025omnisql} make strong local evaluation possible.
+\textbf{Multilingual and Turkish.} CSpider~\cite{min2019cspider}, Portuguese mRAT-SQL~\cite{jose2021mratsql}
+and MultiSpider~\cite{dou2023multispider} translate Spider into other languages and report consistent drops.
+Turkish resources exist: TUR2SQL~\cite{kanburoglu2023tur2sql}; TURSpider~\cite{kanburoglu2024turspider}, a
+human translation of Spider in which questions, SQL \emph{and} schema identifiers are translated while cell
+values stay English (GPT-4: 57.25 EX on dev); and BIRDTurk~\cite{aktas2026birdturk}, with translated
+identifiers and untranslated values. Turkish morphology is well described~\cite{oflazer1994turkish}.
+\textbf{Gap.} (1) Prior Turkish benchmarks change question \emph{and} schema together, so the drop confounds
+question understanding with identifier linking; none measures the \emph{question-language effect} with a fixed
+schema and gold SQL. (2) None contains Turkish cell values, so collation and case folding in value matching are
+never exercised. (3) Error analyses stop at identifier errors; none separates linguistic from DBMS-specific
+failures. TR-SQL targets exactly these three points (Table~\ref{tab:related}); we do \emph{not} claim the first Turkish
+Text-to-SQL dataset.
+
+\begin{table}[t]
+\caption{Non-English Text-to-SQL resources: language of questions, schema identifiers and cell values
+(from the cited papers; \texttt{literature/paper\_comparison.csv}).}\label{tab:related}
+\small\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}lllll@{}}\toprule
+Resource & Quest. & Schema & Values & Paired EN\\\midrule
+CSpider~\cite{min2019cspider} & zh & en & en & --\\
+mRAT-SQL~\cite{jose2021mratsql} & pt & en & en & --\\
+MultiSpider~\cite{dou2023multispider} & 7 (no tr) & en/transl. & en & --\\
+TUR2SQL~\cite{kanburoglu2023tur2sql} & tr & tr & -- & no\\
+TURSpider~\cite{kanburoglu2024turspider} & tr & tr (transl.) & en & no\\
+BIRDTurk~\cite{aktas2026birdturk} & tr & tr (transl.) & en & no\\\midrule
+TR-SQL Spider-500 & tr + en & en (orig.) & en & yes\\
+TR-SQL Native-200 & tr & tr (native) & tr & --\\\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Benchmark Construction}
+\textbf{Spider-500 (EN/TR).} 500 of the 1,034 Spider-dev questions were drawn by seeded random sampling
+(\texttt{random.Random(42)}); official hardness labels were recomputed with
+the Spider evaluator (easy 115, medium 225, hard 78, extra 82; full dev: 248/446/174/166). All 500 Turkish
+translations were human-verified by Muhammed Emir Ömür (per-item \texttt{reviewer}, \texttt{translation\_status=human\_verified});
+schemas, databases and gold SQL are byte-identical to Spider (automatically checked against \texttt{dev.json}).
+\textbf{Native-200.} 200 questions written directly in Turkish; all 200 questions and their original gold SQL queries were
+authored by Ecesu Aracı and human-verified by Muhammed Emir Ömür (5 categories $\times$ 40: value/case traps, suffix-to-schema
+linking, multi-table, ambiguity, derived quantities; kolay 26, orta 89, zor 69, çok zor 16) over three schemas
+(\texttt{izmir\_ulasim} 70, \texttt{izmir\_ilce} 70, \texttt{istanbul\_rayli} 60 questions; 23 tables with Turkish identifiers such as
+\texttt{hat\_bağlantı}); \RNativeCaseFold{} questions target case-folding traps (stored \texttt{IZBAN} vs.\ \emph{İzban}).
+The authoring databases were not preserved, so we \emph{rebuilt} them deterministically
+(\texttt{scripts/build\_native\_dbs.py}) from the original open datasets of İzmir and İstanbul metropolitan municipalities
+(ESHOT lines/stops/announcements, pharmacies, İZSU subscribers and aid applications, İBB rail-line, İGDAŞ and TÜİK
+tables; CC BY 4.0). No row is synthetic; only 198 pharmacies with a missing district code carry an imputed district,
+flagged \texttt{'tahmin'} exactly as in the original schema. The workbook stores, per item, a hint query and the result
+it returned at authoring time; re-running them reproduces \RNatFid/200 results exactly (\RNatFidRayli{} rail,
+\RNatFidIlce{} district, \RNatFidUlasim{} transit). All 19 mismatches stem from source files republished daily after
+authoring (bus announcements, stops, one new pharmacy). Muhammed Emir Ömür reviewed all 19 on the rebuilt data with explicit verification queries and approved them: 18 keep their
+gold SQL (answers reflect the snapshot), and one (tr\_029, a stop renamed \emph{Karaya}$\to$\emph{Karya} in the source, which
+left its gold result empty) was revised in a versioned release, \textbf{Native-200 v1.1}; v1.0 is archived unchanged. The source files, scripts and databases are frozen in a checksummed archive from which the databases
+are rebuilt offline byte-for-byte.
+\IfFileExists{native_db_table.tex}{\input{native_db_table}}{}
+\begin{figure*}[t]
+\includegraphics[width=0.72\linewidth]{dataset_statistics.pdf}
+\caption{Left: Spider hardness distribution of the seeded 500-question subset vs.\ full Spider dev. Right: share of gold
+queries using each SQL operation; Native-200 is join- and subquery-heavier and uses \texttt{LIKE} on Turkish values.}\label{fig:stats}
+\end{figure*}
+\textbf{Human verification} is recorded per item (\texttt{yazan}, \texttt{dogrulayan}, \texttt{reviewer}) as a human
+attestation, separate from automated checks. \textbf{Automated validation.} Automated checks
+(\texttt{scripts/validate\_month1.py}) confirm 500/700 unique ids, present EN/TR questions, valid UTF-8 without mojibake,
+consistent difficulty labels, and 500/500 Spider and \RNatGoldOk/200 native gold queries executing read-only (v1.1: no empty
+gold result). Fig.~\ref{fig:stats} confirms the subset keeps Spider's hardness mix.
+
+\section{System Setup and Methodology}
+\textbf{Hardware/software.} Windows 11 laptop, NVIDIA RTX 4060 Laptop GPU (8\,GB), 15.6\,GB RAM; Python 3.11.15;
+\textbf{DBMS: SQLite 3.51.2} (no ICU); Ollama 0.40.22. \textbf{Model:} Qwen2.5-Coder-7B-Instruct~\cite{hui2024qwen25coder}
+as GGUF Q4\_K\_M (\texttt{qwen2.5-coder:7b}, digest \texttt{dae161e27b0e}), greedy decoding, seed 42.
+\textbf{Workload generation.} The workload is the question set itself: each question is turned into one prompt
+(fixed English instruction, \texttt{CREATE TABLE} schema with keys, the question); EN and TR prompts differ
+\emph{only} in the question. \textbf{Harness.} Generated SQL is extracted deterministically (fences, prose), executed through
+a read-only URI connection with \texttt{query\_only}, an SQLite authorizer (no writes/\texttt{ATTACH}/\texttt{PRAGMA}),
+a 10\,s timeout and a result-size cap. EX compares result multisets (order only when the gold query has a top-level
+\texttt{ORDER BY}; numeric normalisation; text compared exactly, \emph{without} case folding). Every failure counts as
+incorrect over the full denominator. The official Spider matcher gives exact-match (EM). The prompt builder never reads
+gold SQL and asserts its absence. 15 unit tests cover equivalent/incorrect queries, duplicates, ordering, empty results,
+NULL/float handling, errors, timeouts, write attempts, fences and Turkish strings.
+\textbf{Reproducibility.} \texttt{scripts/run\_month1.sh} regenerates every number and figure; the official test-suite
+evaluator is run through a wrapper that removes a Windows hang (one \texttt{asyncio} event loop per query exhausted local
+ports) and enforces its 60\,s per-query limit, with scores identical to the unmodified evaluator on all 8 completed runs; each run stores config,
+environment, model digest, prompts, raw outputs and per-question results.
+
+\section{Published Baseline Reproduction}
+We reproduce Table~4 of OmniSQL~\cite{li2025omnisql}: Qwen2.5-Coder-7B-Instruct, Spider dev (all 1,034 questions),
+greedy decoding, test-suite accuracy (TS). We reuse OmniSQL's verbatim prompt, schema rendering (DDL with comments,
+2 sampled values per column plus question-matched values), SQL parsing and the official test-suite evaluator
+(\texttt{--etype exec}) with the distilled test-suite databases~\cite{zhong2020testsuite}.
+
+\begin{table}[t]
+\caption{Published vs.\ reproduced result (Spider dev, greedy).}\label{tab:baseline}
+\small\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{\begin{tabular}{@{}lllrrrr@{}}\toprule
+Paper & Model & Split & Pub. & Repr. & Abs. & Rel.\\\midrule
+OmniSQL~\cite{li2025omnisql} & Qwen2.5-Coder-7B-Inst. & dev (\RBlN), TS & \RBlPub & \RBlTS & \RBlAbs & \RBlRel\%\\
+\multicolumn{3}{@{}l}{\quad same run, single-DB EX (not published)} & -- & \RBlEX & -- & --\\\bottomrule
+\end{tabular}}
+\end{table}
+
+Table~\ref{tab:baseline} shows the outcome (per-hardness TS: \RBlTSEasy/\RBlTSMedium/\RBlTSHard/\RBlTSExtra).
+\RBaselineDiscussion
+
+\section{Preliminary Results (RQ1)}
+\begin{table}[t]
+\caption{Spider-500, Qwen2.5-Coder-7B (Q4), zero-shot; only the question language differs.}\label{tab:main}
+\small\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Lang. & EX & EM & Valid SQL & Schema err. & Syntax err. & Lat. (med.)\\\midrule
+EN & \RExEn & \REmEn & \RValidEn & \RSchemaEn & \RSyntaxEn & \RLatMedEn\,s\\
+TR & \RExTr & \REmTr & \RValidTr & \RSchemaTr & \RSyntaxTr & \RLatMedTr\,s\\
+\midrule
+\multicolumn{7}{@{}l}{\emph{Native-200 (own Turkish schemas; not a controlled comparison):}}\\
+TR & \RNatEX & n/a & \RNatValid & \RNatSchema & \RNatSyntax & \RNatLatMed\,s\\\bottomrule
+\end{tabular}
+\end{table}
+
+\input{hardness_table}
+\input{native_results_table}
+\input{failure_table}
+
+\begin{figure}[t]
+\includegraphics[width=\linewidth]{en_tr_gap.pdf}
+\caption{Execution accuracy by Spider hardness, English vs.\ Turkish questions (same 500 items, schema and gold SQL).}\label{fig:gap}
+\end{figure}
+
+On identical schemas and gold SQL, EX falls from \RExEn\% (EN) to \RExTr\% (TR): an absolute gap of \RGapAbs{} pp and
+a relative drop of \RGapRel\% (Table~\ref{tab:main}). Paired outcomes: both correct \RPairBoth, EN-only \RPairEnOnly,
+TR-only \RPairTrOnly, both wrong \RPairNeither; exact McNemar $p\RMcNemarP$; paired bootstrap 95\% CI of the gap
+[\RGapCILo, \RGapCIHi] pp (10,000 resamples). By hardness (Fig.~\ref{fig:gap}) the gap is \RGapEasy/\RGapMedium/\RGapHard/\RGapExtra{}
+pp for easy/medium/hard/extra (Table~\ref{tab:hardness}); the widest gap is on extra-hard queries. Of the \RFlipTotal{} EN-right/TR-wrong items, \RFlipExecOk{} still execute
+(semantically wrong query) and \RFlipSchemaErr{} fail with unknown tables or columns; \RFlipTurkishLetters{} of them
+contain Turkish letters in the generated SQL. \RResultsDiscussion
+
+\textbf{Native-200.} Under the same zero-shot protocol the model reaches \RNatEX\% EX on the 200 native questions
+(\RNatEXUlasim/\RNatEXIlce/\RNatEXRayli\% on transit/district/rail; \RNatEXKolay/\RNatEXOrta/\RNatEXZor/\RNatEXCokZor\% for
+kolay/orta/zor/çok zor) and \RNatEXCaseFold\% on the \RNatNCaseFold{} case-folding items; on the \RNatNVer{} items whose
+database content is verified identical to authoring time, EX is \RNatEXVer\%. All native numbers use v1.1; under v1.0 EX was
+\RNatEXvTen\%, one item higher only because tr\_029's empty gold result matched an empty prediction. Re-inferred on v1.1, the
+model writes \texttt{LIKE '\%Karya durağı\%'}, which misses the stored \texttt{KARYA DURAĞIMIZA} because SQLite's \texttt{LIKE}
+does not fold \texttt{ğ}/\texttt{Ğ}: exactly the DBMS-side failure targeted by RQ2. \RNativeDiscussion{}
+Table~\ref{tab:native} shows that the value-matching items are the hardest: \texttt{case\_folding} and \texttt{LIKE} items
+score far below the overall mean, as do multi-join (\texttt{çok\_join}) questions.
+
+\textbf{Observed failure patterns (automatic, preliminary).} Table~\ref{tab:failures} lists real outputs. Recurring
+patterns in the EN-right/TR-wrong pairs: (i) \emph{answer-shape} errors, where a Turkish counting question becomes a
+\texttt{GROUP BY} listing instead of \texttt{COUNT(DISTINCT~\ldots)}; (ii) \emph{inflected Turkish words copied as values}, e.g.\
+\texttt{PetType = 'hem kedisi'} or \texttt{Name LIKE '\%Asya\%'} against English cell values. On Native-200 the same model additionally fails on
+Turkish value matching (tr\_029) and over-joins unrelated tables (tr\_013). These are automatic observations on a sample;
+the Weeks 5--8 taxonomy will quantify them with two annotators.
+
+\section{Discussion and Limitations}
+These are Month-1, single-model, single-run results. Greedy decoding is deterministic per configuration, but
+variance across prompts and models is not yet measured. The model is 4-bit quantised. Single-database EX on
+Spider-500 can over-credit coincidental matches~\cite{zhong2020testsuite}; we therefore also report official TS on the
+same predictions, which confirms (and widens) the gap. Spider-500 does not exercise Turkish cell values
+(Spider data are English), so it isolates the linguistic side of RQ2; the database-specific side needs Native-200,
+which is not comparable to Spider-500 as a controlled language-only experiment (different schemas, domains and
+distributions). The native databases are reconstructions: 19 items depend on daily-republished sources whose
+authoring-time snapshot is lost, so their answers may differ from what the author saw (gold and predictions are
+still executed on the same database, so scoring is consistent). Time-dependent attributes are not modelled: in
+tr\_042 a \emph{ring line} is a route described as a ring service, so a line that runs as a ring only 06:00--09:00 is not counted.
+
+\section{Plan for Weeks 5--8, Risks and Fallback}\label{sec:plan}
+\textbf{W5:} decide how to treat time-dependent attributes (e.g.\ ring service hours); evaluate 4--6 open
+LLMs (Qwen2.5-Coder-7B, Qwen3-8B, Llama-3.1-8B, Gemma-3-4B/12B, one Turkish-tuned model with verified licence) in
+zero-shot and 3-shot (fixed Spider-train exemplars, identical ids for EN/TR); report EX, TS on Spider-500, EM.
+\textbf{W6:} two annotators label 250 sampled failures with a two-level taxonomy (linguistic: schema linking,
+morphology/suffix, lexical; DBMS: case folding, collation, encoding/normalisation, plus other/gold-issue).
+\textbf{W7:} controlled $2\times2$ ablation on Native-200 (collation-aware prompting $\times$ ASCII-normalised schema
+aliases), plus an engine-side control with a Turkish-aware collation UDF; Cohen's $\kappa$ after real double labelling;
+advisor check-in. \textbf{W8:} repeated runs (3 seeds with sampling) for variance, final paper, release, live demo.
+\textbf{Deliverables:} EX/TS per model, labelled errors with $\kappa$, ablation table, release.
+\textbf{Risks.} (R1) Further drift of the daily-updated native sources; (R2) larger models do not fit 8\,GB VRAM or are too slow
+($\approx$3\,s/question zero-shot, $\approx$10\,s with reasoning prompts); (R3) low annotator agreement.
+\textbf{Named fallback --- ``Plan B: small-model, sampled protocol''.} If R2 materialises, we switch to $\le$4B models
+(Qwen2.5-Coder-3B, Gemma-3-4B) on the full sets plus 7--8B models on a stratified 200-question subset;
+for R1 the snapshot stays frozen; if $\kappa<0.6$, we merge sub-categories into the two
+top-level classes and adjudicate.
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+\end{document}

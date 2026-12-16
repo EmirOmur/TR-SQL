@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use TR-SQL, please cite it as below."
+title: "TR-SQL: A Turkish Text-to-SQL Benchmark and Error Analysis of LLMs"
+type: software
+authors:
+  - family-names: "Ömür"
+    given-names: "Muhammed Emir"
+    affiliation: "Hacettepe University, Department of Computer Engineering"
+  - family-names: "Aracı"
+    given-names: "Ecesu"
+    affiliation: "Hacettepe University, Department of Computer Engineering"
+version: "1.1"
+date-released: "2026-12-16"
+license: MIT
+abstract: >-
+  TR-SQL pairs 500 Spider dev questions in English with human-verified Turkish translations
+  (unchanged schemas, databases and gold SQL) and adds 200 natively written Turkish questions on
+  three Turkish open-data databases. Month-1 progress report of the CMP461 project P7
+  (Hacettepe University). Code: MIT. Spider-500 data: CC BY-SA 4.0. Native-200 questions: CC BY 4.0.
+keywords:
+  - text-to-sql
+  - turkish
+  - benchmark
+  - large language models
+  - spider
+references:
+  - type: article
+    title: "Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic Parsing and Text-to-SQL Task"
+    authors:
+      - family-names: "Yu"
+        given-names: "Tao"
+      - name: "et al."
+    year: 2018
+    conference:
+      name: "EMNLP 2018"

@@ -1,0 +1,150 @@
+10/1034 elapsed 71s eta 7319s
+20/1034 elapsed 150s eta 7594s
+30/1034 elapsed 245s eta 8185s
+40/1034 elapsed 344s eta 8554s
+50/1034 elapsed 437s eta 8597s
+60/1034 elapsed 532s eta 8640s
+70/1034 elapsed 632s eta 8698s
+80/1034 elapsed 718s eta 8560s
+90/1034 elapsed 820s eta 8596s
+100/1034 elapsed 908s eta 8480s
+110/1034 elapsed 1008s eta 8471s
+120/1034 elapsed 1104s eta 8411s
+130/1034 elapsed 1195s eta 8310s
+140/1034 elapsed 1289s eta 8230s
+150/1034 elapsed 1371s eta 8082s
+160/1034 elapsed 1473s eta 8048s
+170/1034 elapsed 1575s eta 8006s
+180/1034 elapsed 1696s eta 8048s
+190/1034 elapsed 1763s eta 7831s
+200/1034 elapsed 1828s eta 7622s
+210/1034 elapsed 1907s eta 7482s
+220/1034 elapsed 2023s eta 7485s
+230/1034 elapsed 2128s eta 7438s
+240/1034 elapsed 2230s eta 7379s
+250/1034 elapsed 2324s eta 7288s
+260/1034 elapsed 2418s eta 7198s
+270/1034 elapsed 2489s eta 7043s
+280/1034 elapsed 2574s eta 6933s
+290/1034 elapsed 2677s eta 6868s
+300/1034 elapsed 2748s eta 6724s
+310/1034 elapsed 2835s eta 6620s
+320/1034 elapsed 2935s eta 6548s
+330/1034 elapsed 3003s eta 6406s
+340/1034 elapsed 3103s eta 6333s
+350/1034 elapsed 3193s eta 6241s
+360/1034 elapsed 3277s eta 6136s
+370/1034 elapsed 3382s eta 6070s
+380/1034 elapsed 3489s eta 6005s
+390/1034 elapsed 3553s eta 5867s
+400/1034 elapsed 3627s eta 5749s
+410/1034 elapsed 3744s eta 5698s
+420/1034 elapsed 3824s eta 5590s
+430/1034 elapsed 3923s eta 5510s
+440/1034 elapsed 3999s eta 5399s
+450/1034 elapsed 4083s eta 5299s
+460/1034 elapsed 4182s eta 5219s
+470/1034 elapsed 4290s eta 5148s
+480/1034 elapsed 4384s eta 5060s
+490/1034 elapsed 4486s eta 4981s
+500/1034 elapsed 4571s eta 4882s
+510/1034 elapsed 4666s eta 4794s
+520/1034 elapsed 4750s eta 4695s
+530/1034 elapsed 4838s eta 4600s
+540/1034 elapsed 4957s eta 4534s
+550/1034 elapsed 5089s eta 4479s
+560/1034 elapsed 5195s eta 4397s
+570/1034 elapsed 5286s eta 4303s
+580/1034 elapsed 5399s eta 4226s
+590/1034 elapsed 5480s eta 4124s
+600/1034 elapsed 5561s eta 4023s
+610/1034 elapsed 5637s eta 3918s
+620/1034 elapsed 5718s eta 3818s
+630/1034 elapsed 5797s eta 3718s
+640/1034 elapsed 5898s eta 3631s
+650/1034 elapsed 5988s eta 3538s
+660/1034 elapsed 6055s eta 3431s
+670/1034 elapsed 6160s eta 3347s
+680/1034 elapsed 6245s eta 3251s
+690/1034 elapsed 6321s eta 3151s
+700/1034 elapsed 6409s eta 3058s
+710/1034 elapsed 6492s eta 2963s
+720/1034 elapsed 6578s eta 2869s
+730/1034 elapsed 6665s eta 2776s
+740/1034 elapsed 6745s eta 2680s
+750/1034 elapsed 6865s eta 2600s
+760/1034 elapsed 6984s eta 2518s
+770/1034 elapsed 7103s eta 2435s
+780/1034 elapsed 7203s eta 2346s
+790/1034 elapsed 7321s eta 2261s
+800/1034 elapsed 7430s eta 2173s
+810/1034 elapsed 7508s eta 2076s
+820/1034 elapsed 7616s eta 1988s
+830/1034 elapsed 7685s eta 1889s
+840/1034 elapsed 7753s eta 1791s
+850/1034 elapsed 7865s eta 1703s
+860/1034 elapsed 7963s eta 1611s
+870/1034 elapsed 8037s eta 1515s
+880/1034 elapsed 8110s eta 1419s
+890/1034 elapsed 8219s eta 1330s
+900/1034 elapsed 8315s eta 1238s
+910/1034 elapsed 8429s eta 1149s
+920/1034 elapsed 8534s eta 1057s
+930/1034 elapsed 8645s eta 967s
+940/1034 elapsed 8767s eta 877s
+950/1034 elapsed 8884s eta 786s
+960/1034 elapsed 8995s eta 693s
+970/1034 elapsed 9085s eta 599s
+980/1034 elapsed 9172s eta 505s
+990/1034 elapsed 9262s eta 412s
+1000/1034 elapsed 9347s eta 318s
+1010/1034 elapsed 9420s eta 224s
+1020/1034 elapsed 9505s eta 130s
+1030/1034 elapsed 9606s eta 37s
+1034/1034 elapsed 9645s eta 0s
+{
+  "created": "2026-12-15T23:15:36+00:00",
+  "split": "dev",
+  "n": 1034,
+  "full_split": true,
+  "paper": "Li et al., OmniSQL, PVLDB 18(11), 2025, Table 4",
+  "model_published": "Qwen2.5-Coder-7B-Instruct (bf16, vLLM)",
+  "model_reproduced": "Ollama qwen2.5-coder:7b (Qwen2.5-Coder-7B-Instruct, GGUF Q4_K_M)",
+  "published": {
+    "metric": "TS",
+    "value": 73.4
+  },
+  "reproduced_value": 72.2,
+  "absolute_deviation": 1.2,
+  "relative_deviation_pct": 1.63,
+  "EX_original_db": {
+    "easy": 93.1,
+    "medium": 86.1,
+    "hard": 69.5,
+    "extra": 53.0,
+    "all": 79.7
+  },
+  "TS_test_suite_db": {
+    "easy": 91.9,
+    "medium": 77.4,
+    "hard": 62.1,
+    "extra": 39.8,
+    "all": 72.2
+  },
+  "counts_by_hardness": {
+    "easy": 248,
+    "medium": 446,
+    "hard": 174,
+    "extra": 166,
+    "all": 1034
+  },
+  "no_sql_block": 0,
+  "non_executable_marked_error": 55,
+  "truncated_generations": 0,
+  "infra_errors": 0,
+  "latency_ms": {
+    "mean": 9321.8,
+    "median": 9188.2
+  },
+  "output_tokens_mean": 276.3
+}

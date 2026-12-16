@@ -1,0 +1,10 @@
+# Experiment 1: paired EN vs TR on Spider-500 (only the question language changes).
+experiment:
+  name: exp1_lang
+  dataset: spider_500
+  languages: [en, tr]
+prompt:
+  method: zero_shot
+  few_shot_k: 0
+  schema_format: ddl
+  include_sample_values: false

@@ -1,0 +1,46 @@
+{
+  "created": "2026-12-15T23:15:36+00:00",
+  "split": "dev",
+  "n": 1034,
+  "full_split": true,
+  "paper": "Li et al., OmniSQL, PVLDB 18(11), 2025, Table 4",
+  "model_published": "Qwen2.5-Coder-7B-Instruct (bf16, vLLM)",
+  "model_reproduced": "Ollama qwen2.5-coder:7b (Qwen2.5-Coder-7B-Instruct, GGUF Q4_K_M)",
+  "published": {
+    "metric": "TS",
+    "value": 73.4
+  },
+  "reproduced_value": 72.2,
+  "absolute_deviation": 1.2,
+  "relative_deviation_pct": 1.63,
+  "EX_original_db": {
+    "easy": 93.1,
+    "medium": 86.1,
+    "hard": 69.5,
+    "extra": 53.0,
+    "all": 79.7
+  },
+  "TS_test_suite_db": {
+    "easy": 91.9,
+    "medium": 77.4,
+    "hard": 62.1,
+    "extra": 39.8,
+    "all": 72.2
+  },
+  "counts_by_hardness": {
+    "easy": 248,
+    "medium": 446,
+    "hard": 174,
+    "extra": 166,
+    "all": 1034
+  },
+  "no_sql_block": 0,
+  "non_executable_marked_error": 55,
+  "truncated_generations": 0,
+  "infra_errors": 0,
+  "latency_ms": {
+    "mean": 9321.8,
+    "median": 9188.2
+  },
+  "output_tokens_mean": 276.3
+}

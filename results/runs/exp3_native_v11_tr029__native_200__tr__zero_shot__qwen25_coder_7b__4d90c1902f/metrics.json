@@ -1,0 +1,93 @@
+{
+  "run_id": "exp3_native_v11_tr029__native_200__tr__zero_shot__qwen25_coder_7b__4d90c1902f",
+  "dataset": "native_200",
+  "language": "tr",
+  "prompt_method": "zero_shot",
+  "few_shot_k": 0,
+  "model_name": "qwen25_coder_7b",
+  "is_control": false,
+  "expected_n": 1,
+  "completed_n": 1,
+  "coverage": 1.0,
+  "complete": true,
+  "excluded_n": 0,
+  "exclusion_manifest_version": null,
+  "eligible_denominator": 1,
+  "warning": null,
+  "overall": {
+    "n": 1,
+    "ex": 0.0,
+    "ex_correct": 0,
+    "ex_colperm": 0.0,
+    "spider_official_em": {
+      "rate": null,
+      "n": 0,
+      "n_unavailable": 1
+    },
+    "native_structural_em": {
+      "rate": 0.0,
+      "n": 1,
+      "n_unavailable": 0
+    },
+    "native_structural_em_novalue": {
+      "rate": 0.0,
+      "n": 1,
+      "n_unavailable": 0
+    },
+    "raw_string_match": 0.0,
+    "valid_sql_rate": 1.0,
+    "syntax_error_rate": 0.0,
+    "schema_error_rate": 0.0,
+    "unsupported_function_rate": 0.0,
+    "timeout_rate": 0.0,
+    "unsafe_rate": 0.0,
+    "result_limit_rate": 0.0,
+    "extraction_error_rate": 0.0,
+    "inference_failure_rate": 0.0,
+    "database_missing_rate": 0.0,
+    "gold_failed": 0,
+    "execution_status_counts": {
+      "SUCCESS": 1
+    },
+    "latency_ms": {
+      "mean": 11711.7,
+      "median": 11711.7,
+      "p95": 11711.7,
+      "n": 1
+    },
+    "output_tokens_mean": 68
+  },
+  "ex_full_denominator": 0.0,
+  "by_difficulty": {
+    "orta": {
+      "n": 1,
+      "ex": 0.0
+    }
+  },
+  "by_category": {
+    "C": {
+      "n": 1,
+      "ex": 0.0
+    }
+  },
+  "by_db": {
+    "izmir_ulasim": {
+      "n": 1,
+      "ex": 0.0
+    }
+  },
+  "by_tag": {
+    "case_folding": {
+      "n": 1,
+      "ex": 0.0
+    },
+    "join": {
+      "n": 1,
+      "ex": 0.0
+    },
+    "like": {
+      "n": 1,
+      "ex": 0.0
+    }
+  }
+}

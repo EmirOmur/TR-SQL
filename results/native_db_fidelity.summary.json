@@ -1,0 +1,23 @@
+{
+ "izmir_ulasim": {
+  "items": 70,
+  "gold_ok": 70,
+  "hint_rowcount_ok": 66,
+  "hint_shown_rows_ok": 55,
+  "hint_full_match": 55
+ },
+ "izmir_ilce": {
+  "items": 70,
+  "gold_ok": 70,
+  "hint_rowcount_ok": 70,
+  "hint_shown_rows_ok": 66,
+  "hint_full_match": 66
+ },
+ "istanbul_rayli": {
+  "items": 60,
+  "gold_ok": 60,
+  "hint_rowcount_ok": 60,
+  "hint_shown_rows_ok": 60,
+  "hint_full_match": 60
+ }
+}

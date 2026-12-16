@@ -1,0 +1,14 @@
+# Month-1 model: Qwen2.5-Coder-7B-Instruct served locally by Ollama.
+# Ollama tag qwen2.5-coder:7b = Qwen/Qwen2.5-Coder-7B-Instruct, GGUF Q4_K_M (4-bit) quantisation.
+# Same checkpoint as the published-baseline reproduction (OmniSQL Table 4), so the reproduction
+# calibrates the exact model used for the EN/TR experiments. License: Apache-2.0.
+backend: ollama
+model_id: "qwen2.5-coder:7b"
+hf_reference: Qwen/Qwen2.5-Coder-7B-Instruct
+quantization: Q4_K_M (ollama default tag)
+max_model_len: 8192
+supports_thinking: false
+role: sql_specialized_multilingual
+turkish_tuned: false
+sql_specialized: true
+keep_alive: 30m

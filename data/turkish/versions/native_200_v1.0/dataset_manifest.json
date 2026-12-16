@@ -1,0 +1,170 @@
+{
+  "dataset_version": "49b4aaa70818",
+  "created": "2026-12-15T19:14:36+00:00",
+  "trsql_version": "0.2.0",
+  "verified": false,
+  "datasets": {
+    "spider_500": {
+      "source_file": "data/turkish/spider_500.all_human_verified.jsonl",
+      "source_sha256": "b1137688746408edefd2c8442be8865e3a219e3866c5b89f41a5731d1f8e2bb2",
+      "processed_file": "data/processed/spider_500.jsonl",
+      "processed_sha256": "ff5fc68a2af46cfa123c1822269c41d76dd5b8bcf882464dd71f65e1d80dc8eb",
+      "n_questions": 500,
+      "expected_n": 500,
+      "distributions": {
+        "db_id": {
+          "battle_death": 6,
+          "car_1": 49,
+          "concert_singer": 20,
+          "course_teach": 11,
+          "cre_Doc_Template_Mgt": 35,
+          "dog_kennels": 39,
+          "employee_hire_evaluation": 16,
+          "flight_2": 44,
+          "museum_visit": 6,
+          "network_1": 33,
+          "orchestra": 23,
+          "pets_1": 26,
+          "poker_player": 21,
+          "real_estate_properties": 3,
+          "singer": 18,
+          "student_transcripts_tracking": 38,
+          "tvshow": 25,
+          "voter_1": 6,
+          "world_1": 54,
+          "wta_1": 27
+        },
+        "difficulty": {
+          "easy": 115,
+          "extra": 82,
+          "hard": 78,
+          "medium": 225
+        },
+        "source_category": {
+          "None": 500
+        },
+        "verification_status": {
+          "human_verified": 500
+        },
+        "translation_status": {
+          "human_verified": 500
+        },
+        "tags": {},
+        "with_turkish_chars_tr": 498
+      },
+      "n_databases": 20
+    },
+    "native_200": {
+      "source_file": "data/raw/native/sorular (4).xlsx",
+      "source_sha256": "4b6355023e351e28191842f6be70f89459247d61a0c6c13a075309875e604e12",
+      "processed_file": "data/processed/native_200.jsonl",
+      "processed_sha256": "5f6261d2d01decd89b9af294cfd9a90621139f107d16db297d8abaf536674ec8",
+      "n_questions": 200,
+      "expected_n": 200,
+      "distributions": {
+        "db_id": {
+          "istanbul_rayli": 60,
+          "izmir_ilce": 70,
+          "izmir_ulasim": 70
+        },
+        "difficulty": {
+          "kolay": 26,
+          "orta": 89,
+          "zor": 69,
+          "çok zor": 16
+        },
+        "source_category": {
+          "A": 40,
+          "B": 40,
+          "C": 40,
+          "D": 40,
+          "E": 40
+        },
+        "verification_status": {
+          "unverified": 200
+        },
+        "translation_status": {
+          "None": 200
+        },
+        "tags": {
+          "join": 56,
+          "group_by": 30,
+          "case_folding": 29,
+          "alt_sorgu": 26,
+          "iyelik_eki": 22,
+          "çok_join": 18,
+          "m_n": 16,
+          "count": 12,
+          "order_by": 11,
+          "max": 11,
+          "çoğul_eki": 10,
+          "like": 9,
+          "avg": 9,
+          "yazım_varyantı": 8,
+          "ascii_katlama": 7,
+          "bulunma_eki": 7,
+          "türetilmiş_değer": 7,
+          "belirsizlik": 7,
+          "sum": 7,
+          "having": 6,
+          "fiilimsi": 6,
+          "yıl_filtresi": 6,
+          "yönelme_eki": 5,
+          "tamlama": 5,
+          "not_exists": 5,
+          "oran": 5,
+          "noktasız_i": 4,
+          "ayrılma_eki": 4,
+          "ünsüz_yumuşaması": 4,
+          "zaman": 4,
+          "zaman_aralığı": 4,
+          "intersect": 4,
+          "yıl_karşılaştırma": 4,
+          "yıl": 4,
+          "count_distinct": 3,
+          "limit": 3,
+          "except": 3,
+          "not_in": 3,
+          "in": 3,
+          "korelasyonlu": 3,
+          "koordinat": 2,
+          "self_join": 2,
+          "karşılaştırma": 2,
+          "min": 2,
+          "mahalle": 2,
+          "isim_çakışması": 2,
+          "kısaltma": 2,
+          "tablolar_arası_harf": 1,
+          "null": 1,
+          "tahmin": 1,
+          "çok_koşul": 1,
+          "kaynak_çelişkisi": 1,
+          "ek_tutarsızlığı": 1,
+          "ilçe_istasyon": 1,
+          "kod_null": 1
+        },
+        "with_turkish_chars_tr": 199
+      },
+      "n_databases": 3,
+      "workbook_sheets": [
+        "sorular",
+        "imla_değişiklikleri",
+        "nasıl",
+        "örnekler"
+      ],
+      "non_imported_sheets": [
+        "imla_değişiklikleri",
+        "nasıl",
+        "örnekler"
+      ],
+      "examples_sheet_rows": 12,
+      "spelling_change_rows": 62,
+      "hidden_authoring_fields": [
+        "plan_hedef",
+        "plan_veri",
+        "plan_tablolar",
+        "plan_ipucu_sql"
+      ]
+    }
+  }
+}

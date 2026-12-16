@@ -1,0 +1,14 @@
+# Experiment 6: 2x2 ablation on Native-200. Everything except the method is held constant.
+# Model selection rule (predefined): one model per family/tuning strategy, chosen BEFORE seeing
+# test results: the multilingual general baseline and the Turkish-tuned candidate.
+experiment:
+  name: exp6_ablation
+  dataset: native_200
+  languages: [tr]
+ablation:
+  methods: [zero_shot, collation_aware, schema_normalized, combined]
+  models: [qwen3_8b]
+prompt:
+  few_shot_k: 0
+  schema_format: ddl
+  include_sample_values: false

@@ -1,0 +1,1 @@
+﻿id,dataset,db_id,difficulty,source_category,execution_status,error_message,execution_time_ms,row_count,empty_result,flags,static_parse_ok,static_tables,static_parse_error,gold_sql

@@ -1,0 +1,7 @@
+<PYTHON> -u <REPO>\third_party\test-suite-sql-eval\evaluation.py --gold <REPO>\results\baseline_reproduction\omnisql_qwen25coder7b_q4km_spider_dev_gold.sql --pred <REPO>\results\baseline_reproduction\omnisql_qwen25coder7b_q4km_spider_dev_pred.sql --db <REPO>\data\spider\database --table <REPO>\data\spider\tables.json --etype exec
+
+                     easy                 medium               hard                 extra                all                 
+count                248                  446                  174                  166                  1034                
+=====================   EXECUTION ACCURACY     =====================
+execution            0.931                0.861                0.695                0.530                0.797               
+

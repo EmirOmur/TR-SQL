@@ -1,0 +1,14 @@
+# Candidate: multilingual general-purpose baseline.
+# HF reference: Qwen/Qwen3-8B (Apache-2.0). Ollama tag below is a Q4_K_M GGUF (~5.2 GB) -> quantization confound.
+# Weights are NOT pulled automatically: `ollama pull qwen3:8b` requires explicit user authorization.
+backend: ollama
+model_id: "qwen3:8b"
+hf_reference: Qwen/Qwen3-8B
+model_revision: null          # filled at run time from the Ollama digest
+quantization: Q4_K_M (ollama default tag)
+max_model_len: 8192
+supports_thinking: true       # thinking disabled in the controlled baseline (generation.thinking_mode=false)
+role: multilingual_general
+turkish_tuned: false
+sql_specialized: false
+verification_status: identifiers to be verified before final runs

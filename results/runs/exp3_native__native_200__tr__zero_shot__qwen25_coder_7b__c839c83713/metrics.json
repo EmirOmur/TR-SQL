@@ -1,0 +1,340 @@
+{
+  "run_id": "exp3_native__native_200__tr__zero_shot__qwen25_coder_7b__c839c83713",
+  "dataset": "native_200",
+  "language": "tr",
+  "prompt_method": "zero_shot",
+  "few_shot_k": 0,
+  "model_name": "qwen25_coder_7b",
+  "is_control": false,
+  "expected_n": 200,
+  "completed_n": 200,
+  "coverage": 1.0,
+  "complete": true,
+  "excluded_n": 0,
+  "exclusion_manifest_version": null,
+  "eligible_denominator": 200,
+  "warning": null,
+  "overall": {
+    "n": 200,
+    "ex": 0.32,
+    "ex_correct": 64,
+    "ex_colperm": 0.32,
+    "spider_official_em": {
+      "rate": null,
+      "n": 0,
+      "n_unavailable": 200
+    },
+    "native_structural_em": {
+      "rate": 0.055,
+      "n": 200,
+      "n_unavailable": 0
+    },
+    "native_structural_em_novalue": {
+      "rate": 0.095,
+      "n": 200,
+      "n_unavailable": 0
+    },
+    "raw_string_match": 0.045,
+    "valid_sql_rate": 0.905,
+    "syntax_error_rate": 0.0,
+    "schema_error_rate": 0.085,
+    "unsupported_function_rate": 0.0,
+    "timeout_rate": 0.0,
+    "unsafe_rate": 0.0,
+    "result_limit_rate": 0.0,
+    "extraction_error_rate": 0.0,
+    "inference_failure_rate": 0.0,
+    "database_missing_rate": 0.0,
+    "gold_failed": 0,
+    "execution_status_counts": {
+      "SUCCESS": 181,
+      "UNKNOWN_COLUMN": 12,
+      "UNKNOWN_TABLE": 5,
+      "DATABASE_ERROR": 2
+    },
+    "latency_ms": {
+      "mean": 3494.6,
+      "median": 3380.95,
+      "p95": 4708.34,
+      "n": 200
+    },
+    "output_tokens_mean": 63.4
+  },
+  "ex_full_denominator": 0.32,
+  "by_difficulty": {
+    "kolay": {
+      "n": 26,
+      "ex": 0.3846
+    },
+    "orta": {
+      "n": 89,
+      "ex": 0.3371
+    },
+    "zor": {
+      "n": 69,
+      "ex": 0.3043
+    },
+    "çok zor": {
+      "n": 16,
+      "ex": 0.1875
+    }
+  },
+  "by_category": {
+    "A": {
+      "n": 40,
+      "ex": 0.225
+    },
+    "B": {
+      "n": 40,
+      "ex": 0.425
+    },
+    "C": {
+      "n": 40,
+      "ex": 0.225
+    },
+    "D": {
+      "n": 40,
+      "ex": 0.425
+    },
+    "E": {
+      "n": 40,
+      "ex": 0.3
+    }
+  },
+  "by_db": {
+    "istanbul_rayli": {
+      "n": 60,
+      "ex": 0.5
+    },
+    "izmir_ilce": {
+      "n": 70,
+      "ex": 0.2143
+    },
+    "izmir_ulasim": {
+      "n": 70,
+      "ex": 0.2714
+    }
+  },
+  "by_tag": {
+    "alt_sorgu": {
+      "n": 26,
+      "ex": 0.2692
+    },
+    "ascii_katlama": {
+      "n": 7,
+      "ex": 0.1429
+    },
+    "avg": {
+      "n": 9,
+      "ex": 0.3333
+    },
+    "ayrılma_eki": {
+      "n": 4,
+      "ex": 0.5
+    },
+    "belirsizlik": {
+      "n": 7,
+      "ex": 0.1429
+    },
+    "bulunma_eki": {
+      "n": 7,
+      "ex": 0.1429
+    },
+    "case_folding": {
+      "n": 29,
+      "ex": 0.1724
+    },
+    "count": {
+      "n": 12,
+      "ex": 0.5833
+    },
+    "count_distinct": {
+      "n": 3,
+      "ex": 0.3333
+    },
+    "ek_tutarsızlığı": {
+      "n": 1,
+      "ex": 0.0
+    },
+    "except": {
+      "n": 3,
+      "ex": 0.3333
+    },
+    "fiilimsi": {
+      "n": 6,
+      "ex": 0.5
+    },
+    "group_by": {
+      "n": 30,
+      "ex": 0.4333
+    },
+    "having": {
+      "n": 6,
+      "ex": 0.3333
+    },
+    "ilçe_istasyon": {
+      "n": 1,
+      "ex": 1.0
+    },
+    "in": {
+      "n": 3,
+      "ex": 0.3333
+    },
+    "intersect": {
+      "n": 4,
+      "ex": 0.0
+    },
+    "isim_çakışması": {
+      "n": 2,
+      "ex": 1.0
+    },
+    "iyelik_eki": {
+      "n": 22,
+      "ex": 0.4545
+    },
+    "join": {
+      "n": 56,
+      "ex": 0.2679
+    },
+    "karşılaştırma": {
+      "n": 2,
+      "ex": 0.5
+    },
+    "kaynak_çelişkisi": {
+      "n": 1,
+      "ex": 0.0
+    },
+    "kod_null": {
+      "n": 1,
+      "ex": 0.0
+    },
+    "koordinat": {
+      "n": 2,
+      "ex": 0.5
+    },
+    "korelasyonlu": {
+      "n": 3,
+      "ex": 0.3333
+    },
+    "kısaltma": {
+      "n": 2,
+      "ex": 0.0
+    },
+    "like": {
+      "n": 9,
+      "ex": 0.1111
+    },
+    "limit": {
+      "n": 3,
+      "ex": 0.6667
+    },
+    "m_n": {
+      "n": 16,
+      "ex": 0.25
+    },
+    "mahalle": {
+      "n": 2,
+      "ex": 0.0
+    },
+    "max": {
+      "n": 11,
+      "ex": 0.1818
+    },
+    "min": {
+      "n": 2,
+      "ex": 0.5
+    },
+    "noktasız_i": {
+      "n": 4,
+      "ex": 0.25
+    },
+    "not_exists": {
+      "n": 5,
+      "ex": 0.8
+    },
+    "not_in": {
+      "n": 3,
+      "ex": 0.0
+    },
+    "null": {
+      "n": 1,
+      "ex": 1.0
+    },
+    "oran": {
+      "n": 5,
+      "ex": 0.0
+    },
+    "order_by": {
+      "n": 11,
+      "ex": 0.5455
+    },
+    "self_join": {
+      "n": 2,
+      "ex": 0.0
+    },
+    "sum": {
+      "n": 7,
+      "ex": 0.2857
+    },
+    "tablolar_arası_harf": {
+      "n": 1,
+      "ex": 0.0
+    },
+    "tahmin": {
+      "n": 1,
+      "ex": 0.0
+    },
+    "tamlama": {
+      "n": 5,
+      "ex": 0.4
+    },
+    "türetilmiş_değer": {
+      "n": 7,
+      "ex": 0.2857
+    },
+    "yazım_varyantı": {
+      "n": 8,
+      "ex": 0.375
+    },
+    "yönelme_eki": {
+      "n": 5,
+      "ex": 0.2
+    },
+    "yıl": {
+      "n": 4,
+      "ex": 0.5
+    },
+    "yıl_filtresi": {
+      "n": 6,
+      "ex": 0.3333
+    },
+    "yıl_karşılaştırma": {
+      "n": 4,
+      "ex": 0.75
+    },
+    "zaman": {
+      "n": 4,
+      "ex": 0.25
+    },
+    "zaman_aralığı": {
+      "n": 4,
+      "ex": 0.5
+    },
+    "çok_join": {
+      "n": 18,
+      "ex": 0.1111
+    },
+    "çok_koşul": {
+      "n": 1,
+      "ex": 0.0
+    },
+    "çoğul_eki": {
+      "n": 10,
+      "ex": 0.4
+    },
+    "ünsüz_yumuşaması": {
+      "n": 4,
+      "ex": 0.5
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "run_id": "oracle_full__spider_500__tr__zero_shot__oracle__ead6be8b8d",
+  "dataset": "spider_500",
+  "language": "tr",
+  "prompt_method": "zero_shot",
+  "few_shot_k": 0,
+  "model_name": "oracle",
+  "is_control": true,
+  "expected_n": 500,
+  "completed_n": 500,
+  "coverage": 1.0,
+  "complete": true,
+  "excluded_n": 0,
+  "exclusion_manifest_version": null,
+  "eligible_denominator": 500,
+  "warning": null,
+  "overall": {
+    "n": 500,
+    "ex": 1.0,
+    "ex_correct": 500,
+    "ex_colperm": 1.0,
+    "spider_official_em": {
+      "rate": 1.0,
+      "n": 500,
+      "n_unavailable": 0
+    },
+    "native_structural_em": {
+      "rate": null,
+      "n": 0,
+      "n_unavailable": 500
+    },
+    "native_structural_em_novalue": {
+      "rate": null,
+      "n": 0,
+      "n_unavailable": 500
+    },
+    "raw_string_match": 1.0,
+    "valid_sql_rate": 1.0,
+    "syntax_error_rate": 0.0,
+    "schema_error_rate": 0.0,
+    "unsupported_function_rate": 0.0,
+    "timeout_rate": 0.0,
+    "unsafe_rate": 0.0,
+    "result_limit_rate": 0.0,
+    "extraction_error_rate": 0.0,
+    "inference_failure_rate": 0.0,
+    "database_missing_rate": 0.0,
+    "gold_failed": 0,
+    "execution_status_counts": {
+      "SUCCESS": 500
+    },
+    "latency_ms": {
+      "mean": 0.0,
+      "median": 0.0,
+      "p95": 0.0,
+      "n": 500
+    },
+    "output_tokens_mean": null
+  },
+  "ex_full_denominator": 1.0,
+  "by_difficulty": {
+    "easy": {
+      "n": 115,
+      "ex": 1.0
+    },
+    "extra": {
+      "n": 82,
+      "ex": 1.0
+    },
+    "hard": {
+      "n": 78,
+      "ex": 1.0
+    },
+    "medium": {
+      "n": 225,
+      "ex": 1.0
+    }
+  },
+  "by_category": {
+    "None": {
+      "n": 500,
+      "ex": 1.0
+    }
+  },
+  "by_db": {
+    "battle_death": {
+      "n": 6,
+      "ex": 1.0
+    },
+    "car_1": {
+      "n": 49,
+      "ex": 1.0
+    },
+    "concert_singer": {
+      "n": 20,
+      "ex": 1.0
+    },
+    "course_teach": {
+      "n": 11,
+      "ex": 1.0
+    },
+    "cre_Doc_Template_Mgt": {
+      "n": 35,
+      "ex": 1.0
+    },
+    "dog_kennels": {
+      "n": 39,
+      "ex": 1.0
+    },
+    "employee_hire_evaluation": {
+      "n": 16,
+      "ex": 1.0
+    },
+    "flight_2": {
+      "n": 44,
+      "ex": 1.0
+    },
+    "museum_visit": {
+      "n": 6,
+      "ex": 1.0
+    },
+    "network_1": {
+      "n": 33,
+      "ex": 1.0
+    },
+    "orchestra": {
+      "n": 23,
+      "ex": 1.0
+    },
+    "pets_1": {
+      "n": 26,
+      "ex": 1.0
+    },
+    "poker_player": {
+      "n": 21,
+      "ex": 1.0
+    },
+    "real_estate_properties": {
+      "n": 3,
+      "ex": 1.0
+    },
+    "singer": {
+      "n": 18,
+      "ex": 1.0
+    },
+    "student_transcripts_tracking": {
+      "n": 38,
+      "ex": 1.0
+    },
+    "tvshow": {
+      "n": 25,
+      "ex": 1.0
+    },
+    "voter_1": {
+      "n": 6,
+      "ex": 1.0
+    },
+    "world_1": {
+      "n": 54,
+      "ex": 1.0
+    },
+    "wta_1": {
+      "n": 27,
+      "ex": 1.0
+    }
+  },
+  "by_tag": {
+    "<none>": {
+      "n": 500,
+      "ex": 1.0
+    }
+  }
+}

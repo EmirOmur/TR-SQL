@@ -1,0 +1,20 @@
+{
+  "dataset_version": "704b79112a20",
+  "counts": {
+    "spider_500": 500,
+    "native_200": 200
+  },
+  "issue_counts": {
+    "spider_500": {
+      "whitespace_question_en": 2,
+      "translation_review_csv_differs": 480
+    },
+    "native_200": {}
+  },
+  "outputs": [
+    "data/processed/spider_500.jsonl",
+    "data/processed/native_200.jsonl",
+    "data/processed/dataset_manifest.json",
+    "reports/dataset_audit.md"
+  ]
+}
