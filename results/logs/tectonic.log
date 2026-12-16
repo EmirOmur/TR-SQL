@@ -84,111 +84,112 @@ warning: progress_report.tex:11: Requested font "ntxexa" at 7.3pt
 warning: progress_report.tex:11:  -> ntxexa
 warning: progress_report.tex:11: Requested font "ntxexa" at 5.5pt
 warning: progress_report.tex:11:  -> ntxexa
-warning: progress_report.tex:33: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:33: Requested font "MinLibReg-ot1" at 9.0pt
-warning: progress_report.tex:33:  -> MinLibReg-ot1
-warning: progress_report.tex:33: Requested font "nxlmi" at 9.0pt
-warning: progress_report.tex:33:  -> nxlmi
-warning: progress_report.tex:33: Requested font "ntxsy" at 9.0pt
-warning: progress_report.tex:33:  -> ntxsy
-warning: progress_report.tex:33: Requested font "ntxexx" at 9.0pt
-warning: progress_report.tex:33:  -> ntxexx
-warning: progress_report.tex:33: Requested font "msam10" at 9.0pt
-warning: progress_report.tex:33:  -> msam10
-warning: progress_report.tex:33: 
+warning: progress_report.tex:34: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:34: Requested font "MinLibReg-ot1" at 9.0pt
+warning: progress_report.tex:34:  -> MinLibReg-ot1
+warning: progress_report.tex:34: Requested font "nxlmi" at 9.0pt
+warning: progress_report.tex:34:  -> nxlmi
+warning: progress_report.tex:34: Requested font "ntxsy" at 9.0pt
+warning: progress_report.tex:34:  -> ntxsy
+warning: progress_report.tex:34: Requested font "ntxexx" at 9.0pt
+warning: progress_report.tex:34:  -> ntxexx
+warning: progress_report.tex:34: Requested font "msam10" at 9.0pt
+warning: progress_report.tex:34:  -> msam10
+warning: progress_report.tex:34: 
 Requested font "msbm10" at 9.0pt
-warning: progress_report.tex:33:  -> msbm10
-warning: progress_report.tex:33: 
+warning: progress_report.tex:34:  -> msbm10
+warning: progress_report.tex:34: 
 Requested font "nxlmia" at 9.0pt
-warning: progress_report.tex:33:  -> nxlmia
-warning: progress_report.tex:33: Requested font "ntxsym" at 9.0pt
-warning: progress_report.tex:33:  -> ntxsym
-warning: progress_report.tex:33: Requested font "ntxsyc" at 9.0pt
-warning: progress_report.tex:33:  -> ntxsyc
-warning: progress_report.tex:33: Requested font "ntxexa" at 9.0pt
-warning: progress_report.tex:33:  -> ntxexa
-warning: progress_report.tex:33: Underfull \hbox (badness 2111) in paragraph at lines 33--33
-warning: progress_report.tex:39: Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 9.0pt
-warning: progress_report.tex:47: Underfull \hbox (badness 7869) in paragraph at lines 36--47
-warning: progress_report.tex:47: Underfull \hbox (badness 2799) in paragraph at lines 36--47
-warning: progress_report.tex:74: Requested font "[Inconsolatazi4-Bold.otf]/OT:script=latn;language=dflt;+ss03;" at 9.0pt
-warning: progress_report.tex:75: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
-warning: progress_report.tex:76: Requested font "MinLibReg-ot1" at 8.0pt
-warning: progress_report.tex:76:  -> MinLibReg-ot1
-warning: progress_report.tex:76: Requested font "MinLibReg-ot1" at 6.2pt
-warning: progress_report.tex:76:  -> MinLibReg-ot1
-warning: progress_report.tex:76: Requested font "nxlmi7" at 8.0pt
-warning: progress_report.tex:76:  -> nxlmi7
-warning: progress_report.tex:76: Requested font "nxlmi5" at 6.2pt
-warning: progress_report.tex:76:  -> nxlmi5
-warning: progress_report.tex:76: Requested font "ntxsy7" at 8.0pt
-warning: progress_report.tex:76:  -> ntxsy7
-warning: progress_report.tex:76: Requested font "ntxsy5" at 6.2pt
-warning: progress_report.tex:76:  -> ntxsy5
-warning: progress_report.tex:76: Requested font "ntxexx" at 8.0pt
-warning: progress_report.tex:76:  -> ntxexx
-warning: progress_report.tex:76: Requested font "ntxexx" at 6.2pt
-warning: progress_report.tex:76:  -> ntxexx
-warning: progress_report.tex:76: Requested font "msam10" at 8.0pt
-warning: progress_report.tex:76:  -> msam10
-warning: progress_report.tex:76: Requested font "msam7" at 6.2pt
-warning: progress_report.tex:76:  -> msam7
-warning: progress_report.tex:76: Requested font "msbm10" at 8.0pt
-warning: progress_report.tex:76:  -> msbm10
-warning: progress_report.tex:76: Requested font "msbm7" at 6.2pt
-warning: progress_report.tex:76:  -> msbm7
-warning: progress_report.tex:76: Requested font "nxlmia" at 8.0pt
-warning: progress_report.tex:76:  -> nxlmia
-warning: progress_report.tex:76: Requested font "nxlmia" at 6.2pt
-warning: progress_report.tex:76:  -> nxlmia
-warning: progress_report.tex:76: Requested font "ntxsym" at 8.0pt
-warning: progress_report.tex:76:  -> ntxsym
-warning: progress_report.tex:76: Requested font "ntxsym" at 6.2pt
-warning: progress_report.tex:76:  -> ntxsym
-warning: progress_report.tex:76: Requested font "ntxsyc" at 8.0pt
-warning: progress_report.tex:76:  -> ntxsyc
-warning: progress_report.tex:76: Requested font "ntxsyc" at 6.2pt
-warning: progress_report.tex:76:  -> ntxsyc
-warning: progress_report.tex:76: Requested font "ntxexa" at 8.0pt
-warning: progress_report.tex:76:  -> ntxexa
-warning: progress_report.tex:76: Requested font "ntxexa" at 6.2pt
-warning: progress_report.tex:76:  -> ntxexa
-warning: progress_report.tex:78: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:34:  -> nxlmia
+warning: progress_report.tex:34: Requested font "ntxsym" at 9.0pt
+warning: progress_report.tex:34:  -> ntxsym
+warning: progress_report.tex:34: Requested font "ntxsyc" at 9.0pt
+warning: progress_report.tex:34:  -> ntxsyc
+warning: progress_report.tex:34: Requested font "ntxexa" at 9.0pt
+warning: progress_report.tex:34:  -> ntxexa
+warning: progress_report.tex:34: Underfull \hbox (badness 2111) in paragraph at lines 34--34
+warning: progress_report.tex:40: Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 9.0pt
+warning: progress_report.tex:48: Underfull \hbox (badness 7869) in paragraph at lines 37--48
+warning: progress_report.tex:48: Underfull \hbox (badness 2799) in paragraph at lines 37--48
+warning: progress_report.tex:75: Requested font "[Inconsolatazi4-Bold.otf]/OT:script=latn;language=dflt;+ss03;" at 9.0pt
+warning: progress_report.tex:76: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:77: Requested font "MinLibReg-ot1" at 8.0pt
+warning: progress_report.tex:77:  -> MinLibReg-ot1
+warning: progress_report.tex:77: Requested font "MinLibReg-ot1" at 6.2pt
+warning: progress_report.tex:77:  -> MinLibReg-ot1
+warning: progress_report.tex:77: Requested font "nxlmi7" at 8.0pt
+warning: progress_report.tex:77:  -> nxlmi7
+warning: progress_report.tex:77: Requested font "nxlmi5" at 6.2pt
+warning: progress_report.tex:77:  -> nxlmi5
+warning: progress_report.tex:77: Requested font "ntxsy7" at 8.0pt
+warning: progress_report.tex:77:  -> ntxsy7
+warning: progress_report.tex:77: Requested font "ntxsy5" at 6.2pt
+warning: progress_report.tex:77:  -> ntxsy5
+warning: progress_report.tex:77: Requested font "ntxexx" at 8.0pt
+warning: progress_report.tex:77:  -> ntxexx
+warning: progress_report.tex:77: Requested font "ntxexx" at 6.2pt
+warning: progress_report.tex:77:  -> ntxexx
+warning: progress_report.tex:77: Requested font "msam10" at 8.0pt
+warning: progress_report.tex:77:  -> msam10
+warning: progress_report.tex:77: Requested font "msam7" at 6.2pt
+warning: progress_report.tex:77:  -> msam7
+warning: progress_report.tex:77: Requested font "msbm10" at 8.0pt
+warning: progress_report.tex:77:  -> msbm10
+warning: progress_report.tex:77: Requested font "msbm7" at 6.2pt
+warning: progress_report.tex:77:  -> msbm7
+warning: progress_report.tex:77: Requested font "nxlmia" at 8.0pt
+warning: progress_report.tex:77:  -> nxlmia
+warning: progress_report.tex:77: Requested font "nxlmia" at 6.2pt
+warning: progress_report.tex:77:  -> nxlmia
+warning: progress_report.tex:77: Requested font "ntxsym" at 8.0pt
+warning: progress_report.tex:77:  -> ntxsym
+warning: progress_report.tex:77: Requested font "ntxsym" at 6.2pt
+warning: progress_report.tex:77:  -> ntxsym
+warning: progress_report.tex:77: Requested font "ntxsyc" at 8.0pt
+warning: progress_report.tex:77:  -> ntxsyc
+warning: progress_report.tex:77: Requested font "ntxsyc" at 6.2pt
+warning: progress_report.tex:77:  -> ntxsyc
+warning: progress_report.tex:77: Requested font "ntxexa" at 8.0pt
+warning: progress_report.tex:77:  -> ntxexa
+warning: progress_report.tex:77: Requested font "ntxexa" at 6.2pt
+warning: progress_report.tex:77:  -> ntxexa
+warning: progress_report.tex:79: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
 warning: native_db_table:10: 
 Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 8.0pt
-warning: progress_report.tex:122: Underfull \hbox (badness 2293) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 7649) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 4108) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 10000) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 10000) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 3930) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 2080) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 1394) in paragraph at lines 90--122
-warning: progress_report.tex:140: Underfull \hbox (badness 2828) in paragraph at lines 124--140
-warning: progress_report.tex:140: Underfull \hbox (badness 3199) in paragraph at lines 124--140
-warning: progress_report.tex:146: Underfull \hbox (badness 1648) in paragraph at lines 142--146
-warning: progress_report.tex:146: Underfull \hbox (badness 2753) in paragraph at lines 142--146
-warning: progress_report.tex:159: Underfull \hbox (badness 10000) in paragraph at lines 157--159
-warning: progress_report.tex:159: Underfull \hbox (badness 2726) in paragraph at lines 157--159
-warning: progress_report.tex:169: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:123: Underfull \hbox (badness 2293) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 7649) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 4108) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 10000) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 10000) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 3930) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 2080) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 1394) in paragraph at lines 91--123
+warning: progress_report.tex:143: Underfull \hbox (badness 2828) in paragraph at lines 125--143
+warning: progress_report.tex:143: Underfull \hbox (badness 3199) in paragraph at lines 125--143
+warning: progress_report.tex:149: Underfull \hbox (badness 1648) in paragraph at lines 145--149
+warning: progress_report.tex:149: Underfull \hbox (badness 2753) in paragraph at lines 145--149
+warning: progress_report.tex:162: Underfull \hbox (badness 10000) in paragraph at lines 160--162
+warning: progress_report.tex:162: Underfull \hbox (badness 2726) in paragraph at lines 160--162
+warning: progress_report.tex:172: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
 warning: failure_table:6: 
 Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 7.0pt
-warning: progress_report.tex:190: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:190: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
-warning: progress_report.tex:207: Underfull \hbox (badness 10000) in paragraph at lines 201--207
-warning: progress_report.tex:207: Underfull \hbox (badness 4859) in paragraph at lines 201--207
-warning: progress_report.tex:207: Underfull \hbox (badness 7168) in paragraph at lines 201--207
-warning: progress_report.tex:236: Underfull \hbox (badness 1077) in paragraph at lines 221--236
+warning: progress_report.tex:193: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:193: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
+warning: progress_report.tex:210: Underfull \hbox (badness 10000) in paragraph at lines 204--210
+warning: progress_report.tex:210: Underfull \hbox (badness 4859) in paragraph at lines 204--210
+warning: progress_report.tex:210: Underfull \hbox (badness 7168) in paragraph at lines 204--210
+warning: progress_report.tex:210: Underfull \vbox (badness 1226) has occurred while \output is active
+warning: progress_report.tex:239: Underfull \hbox (badness 1077) in paragraph at lines 224--239
 note: Running BibTeX on progress_report.aux ...
 note: warnings were issued by BibTeX; use --print and/or --keep-logs for details.
 note: Rerunning TeX because bibtex was run ...
@@ -277,113 +278,113 @@ warning: progress_report.tex:11: Requested font "ntxexa" at 7.3pt
 warning: progress_report.tex:11:  -> ntxexa
 warning: progress_report.tex:11: Requested font "ntxexa" at 5.5pt
 warning: progress_report.tex:11:  -> ntxexa
-warning: progress_report.tex:33: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:33: Requested font "MinLibReg-ot1" at 9.0pt
-warning: progress_report.tex:33:  -> MinLibReg-ot1
-warning: progress_report.tex:33: Requested font "nxlmi" at 9.0pt
-warning: progress_report.tex:33:  -> nxlmi
-warning: progress_report.tex:33: Requested font "ntxsy" at 9.0pt
-warning: progress_report.tex:33:  -> ntxsy
-warning: progress_report.tex:33: Requested font "ntxexx" at 9.0pt
-warning: progress_report.tex:33:  -> ntxexx
-warning: progress_report.tex:33: Requested font "msam10" at 9.0pt
-warning: progress_report.tex:33:  -> msam10
-warning: progress_report.tex:33: 
+warning: progress_report.tex:34: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:34: Requested font "MinLibReg-ot1" at 9.0pt
+warning: progress_report.tex:34:  -> MinLibReg-ot1
+warning: progress_report.tex:34: Requested font "nxlmi" at 9.0pt
+warning: progress_report.tex:34:  -> nxlmi
+warning: progress_report.tex:34: Requested font "ntxsy" at 9.0pt
+warning: progress_report.tex:34:  -> ntxsy
+warning: progress_report.tex:34: Requested font "ntxexx" at 9.0pt
+warning: progress_report.tex:34:  -> ntxexx
+warning: progress_report.tex:34: Requested font "msam10" at 9.0pt
+warning: progress_report.tex:34:  -> msam10
+warning: progress_report.tex:34: 
 Requested font "msbm10" at 9.0pt
-warning: progress_report.tex:33:  -> msbm10
-warning: progress_report.tex:33: 
+warning: progress_report.tex:34:  -> msbm10
+warning: progress_report.tex:34: 
 Requested font "nxlmia" at 9.0pt
-warning: progress_report.tex:33:  -> nxlmia
-warning: progress_report.tex:33: Requested font "ntxsym" at 9.0pt
-warning: progress_report.tex:33:  -> ntxsym
-warning: progress_report.tex:33: Requested font "ntxsyc" at 9.0pt
-warning: progress_report.tex:33:  -> ntxsyc
-warning: progress_report.tex:33: Requested font "ntxexa" at 9.0pt
-warning: progress_report.tex:33:  -> ntxexa
-warning: progress_report.tex:33: Underfull \hbox (badness 2111) in paragraph at lines 33--33
-warning: progress_report.tex:39: Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 9.0pt
-warning: progress_report.tex:47: Underfull \hbox (badness 7869) in paragraph at lines 36--47
-warning: progress_report.tex:47: Underfull \hbox (badness 2799) in paragraph at lines 36--47
-warning: progress_report.tex:74: Requested font "[Inconsolatazi4-Bold.otf]/OT:script=latn;language=dflt;+ss03;" at 9.0pt
-warning: progress_report.tex:75: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
-warning: progress_report.tex:76: Requested font "MinLibReg-ot1" at 8.0pt
-warning: progress_report.tex:76:  -> MinLibReg-ot1
-warning: progress_report.tex:76: Requested font "MinLibReg-ot1" at 6.2pt
-warning: progress_report.tex:76:  -> MinLibReg-ot1
-warning: progress_report.tex:76: Requested font "nxlmi7" at 8.0pt
-warning: progress_report.tex:76:  -> nxlmi7
-warning: progress_report.tex:76: Requested font "nxlmi5" at 6.2pt
-warning: progress_report.tex:76:  -> nxlmi5
-warning: progress_report.tex:76: Requested font "ntxsy7" at 8.0pt
-warning: progress_report.tex:76:  -> ntxsy7
-warning: progress_report.tex:76: Requested font "ntxsy5" at 6.2pt
-warning: progress_report.tex:76:  -> ntxsy5
-warning: progress_report.tex:76: Requested font "ntxexx" at 8.0pt
-warning: progress_report.tex:76:  -> ntxexx
-warning: progress_report.tex:76: Requested font "ntxexx" at 6.2pt
-warning: progress_report.tex:76:  -> ntxexx
-warning: progress_report.tex:76: Requested font "msam10" at 8.0pt
-warning: progress_report.tex:76:  -> msam10
-warning: progress_report.tex:76: Requested font "msam7" at 6.2pt
-warning: progress_report.tex:76:  -> msam7
-warning: progress_report.tex:76: Requested font "msbm10" at 8.0pt
-warning: progress_report.tex:76:  -> msbm10
-warning: progress_report.tex:76: Requested font "msbm7" at 6.2pt
-warning: progress_report.tex:76:  -> msbm7
-warning: progress_report.tex:76: Requested font "nxlmia" at 8.0pt
-warning: progress_report.tex:76:  -> nxlmia
-warning: progress_report.tex:76: Requested font "nxlmia" at 6.2pt
-warning: progress_report.tex:76:  -> nxlmia
-warning: progress_report.tex:76: Requested font "ntxsym" at 8.0pt
-warning: progress_report.tex:76:  -> ntxsym
-warning: progress_report.tex:76: Requested font "ntxsym" at 6.2pt
-warning: progress_report.tex:76:  -> ntxsym
-warning: progress_report.tex:76: Requested font "ntxsyc" at 8.0pt
-warning: progress_report.tex:76:  -> ntxsyc
-warning: progress_report.tex:76: Requested font "ntxsyc" at 6.2pt
-warning: progress_report.tex:76:  -> ntxsyc
-warning: progress_report.tex:76: Requested font "ntxexa" at 8.0pt
-warning: progress_report.tex:76:  -> ntxexa
-warning: progress_report.tex:76: Requested font "ntxexa" at 6.2pt
-warning: progress_report.tex:76:  -> ntxexa
-warning: progress_report.tex:78: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:34:  -> nxlmia
+warning: progress_report.tex:34: Requested font "ntxsym" at 9.0pt
+warning: progress_report.tex:34:  -> ntxsym
+warning: progress_report.tex:34: Requested font "ntxsyc" at 9.0pt
+warning: progress_report.tex:34:  -> ntxsyc
+warning: progress_report.tex:34: Requested font "ntxexa" at 9.0pt
+warning: progress_report.tex:34:  -> ntxexa
+warning: progress_report.tex:34: Underfull \hbox (badness 2111) in paragraph at lines 34--34
+warning: progress_report.tex:40: Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 9.0pt
+warning: progress_report.tex:48: Underfull \hbox (badness 7869) in paragraph at lines 37--48
+warning: progress_report.tex:48: Underfull \hbox (badness 2799) in paragraph at lines 37--48
+warning: progress_report.tex:75: Requested font "[Inconsolatazi4-Bold.otf]/OT:script=latn;language=dflt;+ss03;" at 9.0pt
+warning: progress_report.tex:76: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:77: Requested font "MinLibReg-ot1" at 8.0pt
+warning: progress_report.tex:77:  -> MinLibReg-ot1
+warning: progress_report.tex:77: Requested font "MinLibReg-ot1" at 6.2pt
+warning: progress_report.tex:77:  -> MinLibReg-ot1
+warning: progress_report.tex:77: Requested font "nxlmi7" at 8.0pt
+warning: progress_report.tex:77:  -> nxlmi7
+warning: progress_report.tex:77: Requested font "nxlmi5" at 6.2pt
+warning: progress_report.tex:77:  -> nxlmi5
+warning: progress_report.tex:77: Requested font "ntxsy7" at 8.0pt
+warning: progress_report.tex:77:  -> ntxsy7
+warning: progress_report.tex:77: Requested font "ntxsy5" at 6.2pt
+warning: progress_report.tex:77:  -> ntxsy5
+warning: progress_report.tex:77: Requested font "ntxexx" at 8.0pt
+warning: progress_report.tex:77:  -> ntxexx
+warning: progress_report.tex:77: Requested font "ntxexx" at 6.2pt
+warning: progress_report.tex:77:  -> ntxexx
+warning: progress_report.tex:77: Requested font "msam10" at 8.0pt
+warning: progress_report.tex:77:  -> msam10
+warning: progress_report.tex:77: Requested font "msam7" at 6.2pt
+warning: progress_report.tex:77:  -> msam7
+warning: progress_report.tex:77: Requested font "msbm10" at 8.0pt
+warning: progress_report.tex:77:  -> msbm10
+warning: progress_report.tex:77: Requested font "msbm7" at 6.2pt
+warning: progress_report.tex:77:  -> msbm7
+warning: progress_report.tex:77: Requested font "nxlmia" at 8.0pt
+warning: progress_report.tex:77:  -> nxlmia
+warning: progress_report.tex:77: Requested font "nxlmia" at 6.2pt
+warning: progress_report.tex:77:  -> nxlmia
+warning: progress_report.tex:77: Requested font "ntxsym" at 8.0pt
+warning: progress_report.tex:77:  -> ntxsym
+warning: progress_report.tex:77: Requested font "ntxsym" at 6.2pt
+warning: progress_report.tex:77:  -> ntxsym
+warning: progress_report.tex:77: Requested font "ntxsyc" at 8.0pt
+warning: progress_report.tex:77:  -> ntxsyc
+warning: progress_report.tex:77: Requested font "ntxsyc" at 6.2pt
+warning: progress_report.tex:77:  -> ntxsyc
+warning: progress_report.tex:77: Requested font "ntxexa" at 8.0pt
+warning: progress_report.tex:77:  -> ntxexa
+warning: progress_report.tex:77: Requested font "ntxexa" at 6.2pt
+warning: progress_report.tex:77:  -> ntxexa
+warning: progress_report.tex:79: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
 warning: native_db_table:10: 
 Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 8.0pt
-warning: progress_report.tex:122: Underfull \hbox (badness 2293) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 7649) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 4108) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 10000) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 10000) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 3930) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 2080) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 1394) in paragraph at lines 90--122
-warning: progress_report.tex:140: Underfull \hbox (badness 2828) in paragraph at lines 124--140
-warning: progress_report.tex:140: Underfull \hbox (badness 3199) in paragraph at lines 124--140
-warning: progress_report.tex:146: Underfull \hbox (badness 1648) in paragraph at lines 142--146
-warning: progress_report.tex:146: Underfull \hbox (badness 2753) in paragraph at lines 142--146
-warning: progress_report.tex:159: Underfull \hbox (badness 10000) in paragraph at lines 157--159
-warning: progress_report.tex:159: Underfull \hbox (badness 2726) in paragraph at lines 157--159
-warning: progress_report.tex:169: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:123: Underfull \hbox (badness 2293) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 7649) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 4108) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 10000) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 10000) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 3930) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 2080) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 1394) in paragraph at lines 91--123
+warning: progress_report.tex:143: Underfull \hbox (badness 2828) in paragraph at lines 125--143
+warning: progress_report.tex:143: Underfull \hbox (badness 3199) in paragraph at lines 125--143
+warning: progress_report.tex:149: Underfull \hbox (badness 1648) in paragraph at lines 145--149
+warning: progress_report.tex:149: Underfull \hbox (badness 2753) in paragraph at lines 145--149
+warning: progress_report.tex:162: Underfull \hbox (badness 10000) in paragraph at lines 160--162
+warning: progress_report.tex:162: Underfull \hbox (badness 2726) in paragraph at lines 160--162
+warning: progress_report.tex:172: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
 warning: failure_table:6: 
 Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 7.0pt
-warning: progress_report.tex:190: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:190: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
-warning: progress_report.tex:207: Underfull \hbox (badness 10000) in paragraph at lines 201--207
-warning: progress_report.tex:207: Underfull \hbox (badness 6268) in paragraph at lines 201--207
-warning: progress_report.tex:207: Underfull \hbox (badness 1609) in paragraph at lines 201--207
-warning: progress_report.tex:207: Underfull \hbox (badness 1043) in paragraph at lines 201--207
-warning: progress_report.tex:207: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: progress_report.tex:236: Underfull \hbox (badness 1077) in paragraph at lines 221--236
+warning: progress_report.tex:193: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:193: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
+warning: progress_report.tex:210: Underfull \hbox (badness 10000) in paragraph at lines 204--210
+warning: progress_report.tex:210: Underfull \hbox (badness 6268) in paragraph at lines 204--210
+warning: progress_report.tex:210: Underfull \hbox (badness 1609) in paragraph at lines 204--210
+warning: progress_report.tex:210: Underfull \hbox (badness 1043) in paragraph at lines 204--210
+warning: progress_report.tex:210: Underfull \vbox (badness 1226) has occurred while \output is active
+warning: progress_report.tex:239: Underfull \hbox (badness 1077) in paragraph at lines 224--239
 warning: progress_report.bbl:51: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
 warning: progress_report.bbl:56: Underfull \vbox (badness 10000) has occurred while \output is active
 warning: progress_report.bbl:335: Underfull \vbox (badness 10000) has occurred while \output is active
@@ -473,118 +474,118 @@ warning: progress_report.tex:11: Requested font "ntxexa" at 7.3pt
 warning: progress_report.tex:11:  -> ntxexa
 warning: progress_report.tex:11: Requested font "ntxexa" at 5.5pt
 warning: progress_report.tex:11:  -> ntxexa
-warning: progress_report.tex:33: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
-warning: progress_report.tex:33: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
-warning: progress_report.tex:33: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:33: Requested font "MinLibReg-ot1" at 9.0pt
-warning: progress_report.tex:33:  -> MinLibReg-ot1
-warning: progress_report.tex:33: Requested font "nxlmi" at 9.0pt
-warning: progress_report.tex:33:  -> nxlmi
-warning: progress_report.tex:33: Requested font "ntxsy" at 9.0pt
-warning: progress_report.tex:33:  -> ntxsy
-warning: progress_report.tex:33: Requested font "ntxexx" at 9.0pt
-warning: progress_report.tex:33:  -> ntxexx
-warning: progress_report.tex:33: Requested font "msam10" at 9.0pt
-warning: progress_report.tex:33:  -> msam10
-warning: progress_report.tex:33: 
+warning: progress_report.tex:34: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 17.28pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: progress_report.tex:34: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 12.0pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.0pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 10.95pt
+warning: progress_report.tex:34: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:34: Requested font "MinLibReg-ot1" at 9.0pt
+warning: progress_report.tex:34:  -> MinLibReg-ot1
+warning: progress_report.tex:34: Requested font "nxlmi" at 9.0pt
+warning: progress_report.tex:34:  -> nxlmi
+warning: progress_report.tex:34: Requested font "ntxsy" at 9.0pt
+warning: progress_report.tex:34:  -> ntxsy
+warning: progress_report.tex:34: Requested font "ntxexx" at 9.0pt
+warning: progress_report.tex:34:  -> ntxexx
+warning: progress_report.tex:34: Requested font "msam10" at 9.0pt
+warning: progress_report.tex:34:  -> msam10
+warning: progress_report.tex:34: 
 Requested font "msbm10" at 9.0pt
-warning: progress_report.tex:33:  -> msbm10
-warning: progress_report.tex:33: 
+warning: progress_report.tex:34:  -> msbm10
+warning: progress_report.tex:34: 
 Requested font "nxlmia" at 9.0pt
-warning: progress_report.tex:33:  -> nxlmia
-warning: progress_report.tex:33: Requested font "ntxsym" at 9.0pt
-warning: progress_report.tex:33:  -> ntxsym
-warning: progress_report.tex:33: Requested font "ntxsyc" at 9.0pt
-warning: progress_report.tex:33:  -> ntxsyc
-warning: progress_report.tex:33: Requested font "ntxexa" at 9.0pt
-warning: progress_report.tex:33:  -> ntxexa
-warning: progress_report.tex:33: Underfull \hbox (badness 2111) in paragraph at lines 33--33
-warning: progress_report.tex:39: Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 9.0pt
-warning: progress_report.tex:47: Underfull \hbox (badness 7869) in paragraph at lines 36--47
-warning: progress_report.tex:47: Underfull \hbox (badness 1460) in paragraph at lines 36--47
-warning: progress_report.tex:47: Underfull \hbox (badness 1281) in paragraph at lines 36--47
-warning: progress_report.tex:74: Requested font "[Inconsolatazi4-Bold.otf]/OT:script=latn;language=dflt;+ss03;" at 9.0pt
-warning: progress_report.tex:75: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
-warning: progress_report.tex:76: Requested font "MinLibReg-ot1" at 8.0pt
-warning: progress_report.tex:76:  -> MinLibReg-ot1
-warning: progress_report.tex:76: Requested font "MinLibReg-ot1" at 6.2pt
-warning: progress_report.tex:76:  -> MinLibReg-ot1
-warning: progress_report.tex:76: Requested font "nxlmi7" at 8.0pt
-warning: progress_report.tex:76:  -> nxlmi7
-warning: progress_report.tex:76: Requested font "nxlmi5" at 6.2pt
-warning: progress_report.tex:76:  -> nxlmi5
-warning: progress_report.tex:76: Requested font "ntxsy7" at 8.0pt
-warning: progress_report.tex:76:  -> ntxsy7
-warning: progress_report.tex:76: Requested font "ntxsy5" at 6.2pt
-warning: progress_report.tex:76:  -> ntxsy5
-warning: progress_report.tex:76: Requested font "ntxexx" at 8.0pt
-warning: progress_report.tex:76:  -> ntxexx
-warning: progress_report.tex:76: Requested font "ntxexx" at 6.2pt
-warning: progress_report.tex:76:  -> ntxexx
-warning: progress_report.tex:76: Requested font "msam10" at 8.0pt
-warning: progress_report.tex:76:  -> msam10
-warning: progress_report.tex:76: Requested font "msam7" at 6.2pt
-warning: progress_report.tex:76:  -> msam7
-warning: progress_report.tex:76: Requested font "msbm10" at 8.0pt
-warning: progress_report.tex:76:  -> msbm10
-warning: progress_report.tex:76: Requested font "msbm7" at 6.2pt
-warning: progress_report.tex:76:  -> msbm7
-warning: progress_report.tex:76: Requested font "nxlmia" at 8.0pt
-warning: progress_report.tex:76:  -> nxlmia
-warning: progress_report.tex:76: Requested font "nxlmia" at 6.2pt
-warning: progress_report.tex:76:  -> nxlmia
-warning: progress_report.tex:76: Requested font "ntxsym" at 8.0pt
-warning: progress_report.tex:76:  -> ntxsym
-warning: progress_report.tex:76: Requested font "ntxsym" at 6.2pt
-warning: progress_report.tex:76:  -> ntxsym
-warning: progress_report.tex:76: Requested font "ntxsyc" at 8.0pt
-warning: progress_report.tex:76:  -> ntxsyc
-warning: progress_report.tex:76: Requested font "ntxsyc" at 6.2pt
-warning: progress_report.tex:76:  -> ntxsyc
-warning: progress_report.tex:76: Requested font "ntxexa" at 8.0pt
-warning: progress_report.tex:76:  -> ntxexa
-warning: progress_report.tex:76: Requested font "ntxexa" at 6.2pt
-warning: progress_report.tex:76:  -> ntxexa
+warning: progress_report.tex:34:  -> nxlmia
+warning: progress_report.tex:34: Requested font "ntxsym" at 9.0pt
+warning: progress_report.tex:34:  -> ntxsym
+warning: progress_report.tex:34: Requested font "ntxsyc" at 9.0pt
+warning: progress_report.tex:34:  -> ntxsyc
+warning: progress_report.tex:34: Requested font "ntxexa" at 9.0pt
+warning: progress_report.tex:34:  -> ntxexa
+warning: progress_report.tex:34: Underfull \hbox (badness 2111) in paragraph at lines 34--34
+warning: progress_report.tex:40: Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 9.0pt
+warning: progress_report.tex:48: Underfull \hbox (badness 7869) in paragraph at lines 37--48
+warning: progress_report.tex:48: Underfull \hbox (badness 1460) in paragraph at lines 37--48
+warning: progress_report.tex:48: Underfull \hbox (badness 1281) in paragraph at lines 37--48
+warning: progress_report.tex:75: Requested font "[Inconsolatazi4-Bold.otf]/OT:script=latn;language=dflt;+ss03;" at 9.0pt
+warning: progress_report.tex:76: Requested font "[LinLibertine_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:77: Requested font "MinLibReg-ot1" at 8.0pt
+warning: progress_report.tex:77:  -> MinLibReg-ot1
+warning: progress_report.tex:77: Requested font "MinLibReg-ot1" at 6.2pt
+warning: progress_report.tex:77:  -> MinLibReg-ot1
+warning: progress_report.tex:77: Requested font "nxlmi7" at 8.0pt
+warning: progress_report.tex:77:  -> nxlmi7
+warning: progress_report.tex:77: Requested font "nxlmi5" at 6.2pt
+warning: progress_report.tex:77:  -> nxlmi5
+warning: progress_report.tex:77: Requested font "ntxsy7" at 8.0pt
+warning: progress_report.tex:77:  -> ntxsy7
+warning: progress_report.tex:77: Requested font "ntxsy5" at 6.2pt
+warning: progress_report.tex:77:  -> ntxsy5
+warning: progress_report.tex:77: Requested font "ntxexx" at 8.0pt
+warning: progress_report.tex:77:  -> ntxexx
+warning: progress_report.tex:77: Requested font "ntxexx" at 6.2pt
+warning: progress_report.tex:77:  -> ntxexx
+warning: progress_report.tex:77: Requested font "msam10" at 8.0pt
+warning: progress_report.tex:77:  -> msam10
+warning: progress_report.tex:77: Requested font "msam7" at 6.2pt
+warning: progress_report.tex:77:  -> msam7
+warning: progress_report.tex:77: Requested font "msbm10" at 8.0pt
+warning: progress_report.tex:77:  -> msbm10
+warning: progress_report.tex:77: Requested font "msbm7" at 6.2pt
+warning: progress_report.tex:77:  -> msbm7
+warning: progress_report.tex:77: Requested font "nxlmia" at 8.0pt
+warning: progress_report.tex:77:  -> nxlmia
+warning: progress_report.tex:77: Requested font "nxlmia" at 6.2pt
+warning: progress_report.tex:77:  -> nxlmia
+warning: progress_report.tex:77: Requested font "ntxsym" at 8.0pt
+warning: progress_report.tex:77:  -> ntxsym
+warning: progress_report.tex:77: Requested font "ntxsym" at 6.2pt
+warning: progress_report.tex:77:  -> ntxsym
+warning: progress_report.tex:77: Requested font "ntxsyc" at 8.0pt
+warning: progress_report.tex:77:  -> ntxsyc
+warning: progress_report.tex:77: Requested font "ntxsyc" at 6.2pt
+warning: progress_report.tex:77:  -> ntxsyc
+warning: progress_report.tex:77: Requested font "ntxexa" at 8.0pt
+warning: progress_report.tex:77:  -> ntxexa
+warning: progress_report.tex:77: Requested font "ntxexa" at 6.2pt
+warning: progress_report.tex:77:  -> ntxexa
 warning: native_db_table:10: 
 Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 8.0pt
-warning: progress_report.tex:122: Underfull \hbox (badness 2293) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 7649) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 4108) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 10000) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 10000) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 3930) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 2080) in paragraph at lines 90--122
-warning: progress_report.tex:122: Underfull \hbox (badness 1394) in paragraph at lines 90--122
-warning: progress_report.tex:140: Underfull \hbox (badness 1152) in paragraph at lines 124--140
-warning: progress_report.tex:140: Underfull \hbox (badness 5147) in paragraph at lines 124--140
-warning: progress_report.tex:140: Underfull \hbox (badness 1028) in paragraph at lines 124--140
-warning: progress_report.tex:146: Underfull \hbox (badness 1810) in paragraph at lines 142--146
-warning: progress_report.tex:146: Underfull \hbox (badness 2753) in paragraph at lines 142--146
-warning: progress_report.tex:159: Underfull \hbox (badness 10000) in paragraph at lines 157--159
-warning: progress_report.tex:159: Underfull \hbox (badness 2726) in paragraph at lines 157--159
-warning: progress_report.tex:169: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:123: Underfull \hbox (badness 2293) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 7649) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 4108) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 10000) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 10000) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 3930) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 2080) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 1394) in paragraph at lines 91--123
+warning: progress_report.tex:143: Underfull \hbox (badness 1152) in paragraph at lines 125--143
+warning: progress_report.tex:143: Underfull \hbox (badness 5147) in paragraph at lines 125--143
+warning: progress_report.tex:143: Underfull \hbox (badness 1028) in paragraph at lines 125--143
+warning: progress_report.tex:149: Underfull \hbox (badness 1810) in paragraph at lines 145--149
+warning: progress_report.tex:149: Underfull \hbox (badness 2753) in paragraph at lines 145--149
+warning: progress_report.tex:162: Underfull \hbox (badness 10000) in paragraph at lines 160--162
+warning: progress_report.tex:162: Underfull \hbox (badness 2726) in paragraph at lines 160--162
+warning: progress_report.tex:172: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
 warning: failure_table:6: 
 Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 7.0pt
-warning: progress_report.tex:190: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:190: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
-warning: progress_report.tex:207: Underfull \hbox (badness 10000) in paragraph at lines 201--207
-warning: progress_report.tex:207: Underfull \hbox (badness 6268) in paragraph at lines 201--207
-warning: progress_report.tex:207: Underfull \hbox (badness 1609) in paragraph at lines 201--207
-warning: progress_report.tex:207: Underfull \hbox (badness 1043) in paragraph at lines 201--207
-warning: progress_report.tex:207: Underfull \vbox (badness 10000) has occurred while \output is active
-warning: progress_report.tex:236: Underfull \hbox (badness 1077) in paragraph at lines 221--236
+warning: progress_report.tex:193: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:193: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
+warning: progress_report.tex:210: Underfull \hbox (badness 10000) in paragraph at lines 204--210
+warning: progress_report.tex:210: Underfull \hbox (badness 6268) in paragraph at lines 204--210
+warning: progress_report.tex:210: Underfull \hbox (badness 1609) in paragraph at lines 204--210
+warning: progress_report.tex:210: Underfull \hbox (badness 1043) in paragraph at lines 204--210
+warning: progress_report.tex:210: Underfull \vbox (badness 1226) has occurred while \output is active
+warning: progress_report.tex:239: Underfull \hbox (badness 1077) in paragraph at lines 224--239
 warning: progress_report.bbl:51: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
 warning: progress_report.bbl:56: Underfull \vbox (badness 5302) has occurred while \output is active
 warning: progress_report.bbl:335: Underfull \vbox (badness 10000) has occurred while \output is active
 warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
 note: Running xdvipdfmx ...
-note: Writing `progress_report.pdf` (154.5009765625 KiB)
+note: Writing `progress_report.pdf` (155.005859375 KiB)
 note: Skipped writing 4 intermediate files (use --keep-intermediates to keep them)

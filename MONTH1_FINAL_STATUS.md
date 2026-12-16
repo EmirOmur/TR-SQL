@@ -13,7 +13,7 @@ COMPLETE / PARTIALLY COMPLETE / BLOCKED / NOT COMPLETE. Human attestations are l
 | 2b | Spider-500 TR human verification | COMPLETE (human attestation) | All 500 Turkish translations human-verified by **Muhammed Emir Ömür**: `reviewer` field in `data/turkish/spider_500.all_human_verified.jsonl` and `data/processed/spider_500.jsonl` (only this field changed; questions and SQL verified identical) | — |
 | 2c | Native-200: 200 items, own Turkish schemas, gold SQL validated | COMPLETE (v1.1) | `data/turkish/sorular_v1.1.xlsx` (70/70/60); `results/dataset_validation.json` (200/200 gold execute, 0 empty, 0 parse failures); `results/native_db_fidelity.csv` (181/200 hint results reproduce authoring time) | 19 items depend on republished source data (documented limitation, #2e) |
 | 2d | Native-200 authorship and human review | COMPLETE (human attestation) | All 200 questions and original gold SQL **authored by Ecesu Aracı** (`yazan`) and **human-verified by Muhammed Emir Ömür** (`dogrulayan`); drift review: all 19 approved, final approval for tr_017/tr_042/tr_045 on 2026-12-16 with the v1.1 gold SQL retained (`data/turkish/native_drift_review_decisions.json`, `reports/native_drift_review_19_v2.xlsx`, history sheet `surum_gecmisi`) | tr_042 interpretation kept: time-dependent ring service (route 566, 06:00–09:00) not counted — documented limitation |
-| 2e | Native databases reconstructed from original open data | COMPLETE | `databases/native/README.md`, `scripts/build_native_dbs.py`, `databases/native/build_manifest.json`; frozen snapshot `archive/native_snapshot_2026-12-15.zip` (sha256 in `.zip.sha256`; 56 sources with URL/licence/date/SHA-256 in `SOURCES.csv`; offline rebuild verified byte-identical) | Original authoring-time `.sqlite` files unavailable; 19 drift items documented |
+| 2e | Native databases reconstructed from original open data | COMPLETE | `databases/native/README.md`, `scripts/build_native_dbs.py`, `databases/native/build_manifest.json`; frozen snapshot `archive/native_snapshot_2026-12-15.zip` (release asset; sha256 in `.zip.sha256`; 56 sources with URL/licence/date/SHA-256 in `SOURCES.csv`; offline rebuild verified byte-identical) | Original authoring-time `.sqlite` files unavailable; 19 drift items documented |
 | 2f | Native-200 v1.1 (versioned revision) | COMPLETE | `scripts/make_native_v1_1.py`; v1.0 archived in `data/turkish/versions/native_200_v1.0/`; tr_029 'KARAYA'→'KARYA' (same stop, `reports/native_review_checks.md`); metadata-only completion of `yazan` to the full name recorded in `surum_gecmisi` | — |
 | 3 | Evaluation harness (EX, EM, per difficulty/DB, valid/invalid, timeouts, latency; tests; no gold leakage) | COMPLETE | `trsql/`; `python -m pytest tests` → 15 passed; leakage guard + test; oracle run on Native-200 EX = 1.0 | — |
 | 3b | Official Spider evaluator usable on Windows | COMPLETE | `reports/ts_eval_hang_root_cause.md`; `scripts/ts_eval_safe.py`; identical scores to the unmodified evaluator in 8/8 evaluations (`results/ts_eval_equivalence.json`); 0 unresolved timeouts | — |
@@ -23,7 +23,7 @@ COMPLETE / PARTIALLY COMPLETE / BLOCKED / NOT COMPLETE. Human attestations are l
 | 6b | Native-200 run on own schemas, reported separately | COMPLETE | `results/runs/exp3_native__…c839c83713` + `exp3_native_v11_tr029__…`; `results/month1_summary.json` → `native` | — |
 | 6c | Gap, paired counts, figure, failure examples, bootstrap, McNemar | COMPLETE | `results/month1_summary.json`, `results/month1_by_difficulty.csv`, `figures/en_tr_gap.pdf`, `results/month1_failure_examples.md` | Failure categories are automatic signals; manual taxonomy is Weeks 5–8 |
 | 7 | Reproducibility: README, single entry point, .gitignore, no secrets/weights, licences | COMPLETE | `README.md`, `scripts/run_month1.sh`, `.gitignore`; `LICENSE` (MIT), `DATA_LICENSES.md`, `THIRD_PARTY_NOTICES.md`, `CITATION.cff`, `evaluation/official/{LICENSE,NOTICE.md}` (Apache 2.0); pre-publication scan clean; clean export `scripts/export_public_repo.py` | — |
-| 7b | Public GitHub release | PARTIALLY COMPLETE (prepared, not published) | Export `release/tr-sql-public/` (local paths redacted, manifest); release asset `release/RELEASE_ASSETS/native_snapshot_2026-12-15.zip` + `.sha256`; release notes `RELEASE_NOTES_v1.1-month1.md`; both authors approved the licences and publication (2026-12-16) | Needs GitHub account access (repository creation, push, release upload) — not available in this environment |
+| 7b | Public GitHub release | COMPLETE | Repository https://github.com/EmirOmur/TR-SQL (public, default branch `main`; built from the clean export `scripts/export_public_repo.py`, local paths redacted); release https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1-month1 with `native_snapshot_2026-12-15.zip` (SHA-256 `5c97668e1a541599c8fb1179508bd093c9c15d7377acaba5911e338e027ff542`) + `.sha256`; commits authored with the GitHub noreply address; both authors approved licences and publication (2026-12-16). Public access verified without authentication on 2026-12-16: repository, release page and raw files HTTP 200; asset downloaded anonymously and checked with `sha256sum -c`: OK | — |
 | 8 | Weeks 5–8 plan, risks, named fallback | COMPLETE | Report §8 ("Plan B: small-model, sampled protocol") | — |
 | 9 | Report: ACM sigconf, 4 pages main text + references, English, real names | COMPLETE | `report/progress_report.pdf` (pages 1–4 main text, page 5 references; authors Muhammed Emir Ömür, Ecesu Aracı), `report/progress_report.tex`, `report/references.bib`; `report/progress_report_overleaf.zip` (clean build verified, text-identical) | — |
 | 10 | This checklist | COMPLETE | this file | — |
@@ -72,9 +72,14 @@ byte-identical to the saved ones, 1,034/1,034), and the saved prompt files are e
 * The only content revision is the documented, reviewer-approved v1.1 change of tr_029; v1.0 and v1.1 numbers are both reported.
 * No LLM inference was repeated for the evaluator fix or the release preparation.
 
+## Publication (2026-12-16)
+
+* Repository: https://github.com/EmirOmur/TR-SQL — release: https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1-month1
+* URLs added to the report (abstract, Reproducibility), `README.md`, `CITATION.cff` (`repository-code`) and the release notes.
+* The first published asset had a checksum file with Windows line endings (`sha256sum -c` failed on Linux; the ZIP itself
+  matched its hash). The archive was regenerated with LF checksum files (databases and sources byte-identical, offline
+  rebuild identical) and the asset was replaced; the SHA-256 above is the current one.
+
 ## Manual actions for the team
 
-1. Create the public GitHub repository and give this environment access (or push yourselves), then publish
-   release `v1.1-month1` with the asset `native_snapshot_2026-12-15.zip` and its `.sha256` (see `RELEASE_NOTES_v1.1-month1.md`).
-2. After publishing, add the repository URL to `CITATION.cff` (`repository-code`) and the report if desired.
-3. Upload `report/progress_report_overleaf.zip` to Overleaf (compiler: XeLaTeX) if the course requires Overleaf.
+1. Upload `report/progress_report_overleaf.zip` to Overleaf (compiler: XeLaTeX) if the course requires Overleaf.

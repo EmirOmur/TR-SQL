@@ -13,7 +13,7 @@ Authors: Muhammed Emir Ömür, Ecesu Aracı (Hacettepe University, Department of
 ## Release asset
 `native_snapshot_2026-12-15.zip` — frozen native database snapshot: 56 raw source files downloaded on 2026-12-15
 (URL, licence, download date and SHA-256 per file in `SOURCES.csv`), the three SQLite databases used in the
-experiments, construction scripts, question workbooks and `SHA256SUMS`. Verify and rebuild offline:
+experiments, construction scripts, question workbooks and `SHA256SUMS`. SHA-256 of the ZIP: `5c97668e1a541599c8fb1179508bd093c9c15d7377acaba5911e338e027ff542`. Verify and rebuild offline:
 
     sha256sum -c native_snapshot_2026-12-15.zip.sha256
     unzip native_snapshot_2026-12-15.zip && python native_snapshot_2026-12-15/scripts/verify_snapshot.py

@@ -4,6 +4,10 @@
 CMP461 Database Management Systems research project (P7). Month-1 deliverables: `report/progress_report.pdf`
 (4-page progress report) and `MONTH1_FINAL_STATUS.md` (requirement checklist).
 
+Repository: https://github.com/EmirOmur/TR-SQL · Release with the frozen native database snapshot: [`v1.1-month1`](https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1-month1)
+(asset `native_snapshot_2026-12-15.zip`, SHA-256 `5c97668e1a541599c8fb1179508bd093c9c15d7377acaba5911e338e027ff542`).
+
+The MIT licence covers the original source code (`trsql/`, `scripts/`, `tests/`, `configs/`) only.
 Code: MIT (`LICENSE`) · Spider-500 data: CC BY-SA 4.0 · Native-200 questions: CC BY 4.0 · native databases:
 source licences (CC BY 4.0-based) — see `DATA_LICENSES.md` and `THIRD_PARTY_NOTICES.md`. Cite: `CITATION.cff`.
 
@@ -112,7 +116,7 @@ ollama pull qwen2.5-coder:7b
   `git clone https://github.com/RUCKBReasoning/OmniSQL third_party/OmniSQL && git -C third_party/OmniSQL checkout a66d732`
   (needed only for the baseline reproduction; the OmniSQL prompt is read from this checkout and hash-checked).
 * **Native Turkish databases (frozen snapshot)**: download `native_snapshot_2026-12-15.zip` from the GitHub
-  Release `v1.1-month1`, check it against `native_snapshot_2026-12-15.zip.sha256`, unzip into `archive/`, then
+  Release [`v1.1-month1`](https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1-month1), check it against `native_snapshot_2026-12-15.zip.sha256`, unzip into `archive/`, then
   `python archive/native_snapshot_2026-12-15/scripts/verify_snapshot.py` (checksums + byte-identical offline
   rebuild) and copy `databases/<db>/` into `databases/native/`. Alternatively `STEP=nativedb bash scripts/run_month1.sh` downloads the open-data
   sources (`scripts/fetch_native_sources.py`), rebuilds the three SQLite files and checks them against the

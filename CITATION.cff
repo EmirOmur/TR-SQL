@@ -12,6 +12,8 @@ authors:
 version: "1.1"
 date-released: "2026-12-16"
 license: MIT
+repository-code: "https://github.com/EmirOmur/TR-SQL"
+url: "https://github.com/EmirOmur/TR-SQL"
 abstract: >-
   TR-SQL pairs 500 Spider dev questions in English with human-verified Turkish translations
   (unchanged schemas, databases and gold SQL) and adds 200 natively written Turkish questions on

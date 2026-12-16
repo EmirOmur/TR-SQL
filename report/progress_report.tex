@@ -29,6 +29,7 @@ Qwen2.5-Coder-7B-Instruct, Spider dev, test-suite accuracy \RBlPub\%), which we 
 \RBlTS\% (relative deviation \RBlRel\%) with a 4-bit local model; and (iv) first measurements for RQ1:
 the same model drops from \RExEn\% to \RExTr\% execution accuracy when only the question language changes
 (\(-\)\RGapAbs{} pp, 95\% CI [\RGapCILo, \RGapCIHi]); on the native Turkish questions it reaches \RNatEX\%.
+Code and data: \url{https://github.com/EmirOmur/TR-SQL}.
 \end{abstract}
 \maketitle
 
@@ -136,7 +137,9 @@ NULL/float handling, errors, timeouts, write attempts, fences and Turkish string
 \textbf{Reproducibility.} \texttt{scripts/run\_month1.sh} regenerates every number and figure; the official test-suite
 evaluator is run through a wrapper that removes a Windows hang (one \texttt{asyncio} event loop per query exhausted local
 ports) and enforces its 60\,s per-query limit, with scores identical to the unmodified evaluator on all 8 completed runs; each run stores config,
-environment, model digest, prompts, raw outputs and per-question results.
+environment, model digest, prompts, raw outputs and per-question results. Code (MIT), data (Spider-500 CC BY-SA 4.0,
+Native-200 CC BY 4.0) and results are public at \url{https://github.com/EmirOmur/TR-SQL}; the frozen native snapshot
+(sources, URLs, licences, SHA-256) is the asset of release \href{https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1-month1}{\texttt{v1.1-month1}}.
 
 \section{Published Baseline Reproduction}
 We reproduce Table~4 of OmniSQL~\cite{li2025omnisql}: Qwen2.5-Coder-7B-Instruct, Spider dev (all 1,034 questions),

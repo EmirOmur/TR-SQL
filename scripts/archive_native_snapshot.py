@@ -210,13 +210,13 @@ results are reported on all 200 items and separately on the 181 verified items.
 """, encoding="utf-8")
 
     files = sorted(p for p in dest.rglob("*") if p.is_file())
-    (dest / "SHA256SUMS").write_text("".join(f"{sha256(p)}  {p.relative_to(dest).as_posix()}\n" for p in files),
+    (dest / "SHA256SUMS").write_text(newline="\n", data="".join(f"{sha256(p)}  {p.relative_to(dest).as_posix()}\n" for p in files),
                                      encoding="utf-8")
     zpath = dest.with_suffix(".zip")
     with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
         for p in sorted(p for p in dest.rglob("*") if p.is_file()):
             z.write(p, Path(dest.name) / p.relative_to(dest))
-    (zpath.parent / (zpath.name + ".sha256")).write_text(f"{sha256(zpath)}  {zpath.name}\n", encoding="utf-8")
+    (zpath.parent / (zpath.name + ".sha256")).write_text(newline="\n", data=f"{sha256(zpath)}  {zpath.name}\n", encoding="utf-8")
     print(f"archived {len(rows)} source files, {len(DBS)} databases -> {dest}")
     print(f"zip: {zpath} ({zpath.stat().st_size / 1e6:.1f} MB) sha256 {sha256(zpath)}")
 
