@@ -1,6 +1,7 @@
 # TR-SQL v1.1-month1 — Month-1 release
 
-Authors: Muhammed Emir Ömür, Ecesu Aracı (Hacettepe University, Department of Computer Engineering).
+Authors: Muhammed Emir Ömür, Ecesu Aracı (Hacettepe University, Department of Computer Engineering/ Artificial Intelligence and Data
+Engineering).
 
 ## Contents
 * **Spider-500 EN/TR** (CC BY-SA 4.0): 500 Spider dev questions with human-verified Turkish translations
