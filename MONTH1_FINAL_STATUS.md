@@ -23,7 +23,7 @@ COMPLETE / PARTIALLY COMPLETE / BLOCKED / NOT COMPLETE. Human attestations are l
 | 6b | Native-200 run on own schemas, reported separately | COMPLETE | `results/runs/exp3_native__…c839c83713` + `exp3_native_v11_tr029__…`; `results/month1_summary.json` → `native` | — |
 | 6c | Gap, paired counts, figure, failure examples, bootstrap, McNemar | COMPLETE | `results/month1_summary.json`, `results/month1_by_difficulty.csv`, `figures/en_tr_gap.pdf`, `results/month1_failure_examples.md` | Failure categories are automatic signals; manual taxonomy is Weeks 5–8 |
 | 7 | Reproducibility: README, single entry point, .gitignore, no secrets/weights, licences | COMPLETE | `README.md`, `scripts/run_month1.sh`, `.gitignore`; `LICENSE` (MIT), `DATA_LICENSES.md`, `THIRD_PARTY_NOTICES.md`, `CITATION.cff`, `evaluation/official/{LICENSE,NOTICE.md}` (Apache 2.0); pre-publication scan clean; clean export `scripts/export_public_repo.py` | — |
-| 7b | Public GitHub release | COMPLETE | Repository https://github.com/EmirOmur/TR-SQL (public, default branch `main`; built from the clean export `scripts/export_public_repo.py`, local paths redacted); release https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1-month1 with `native_snapshot_2026-12-15.zip` (SHA-256 `5c97668e1a541599c8fb1179508bd093c9c15d7377acaba5911e338e027ff542`) + `.sha256`; commits authored with the GitHub noreply address; both authors approved licences and publication (2026-12-16). Public access verified without authentication on 2026-12-16: repository, release page and raw files HTTP 200; asset downloaded anonymously and checked with `sha256sum -c`: OK | — |
+| 7b | Public GitHub release | COMPLETE | Repository https://github.com/EmirOmur/TR-SQL (public, default branch `main`; built from the clean export `scripts/export_public_repo.py`, local paths redacted); current release https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1.1-month1 (cut from the latest commit) with `native_snapshot_2026-12-15.zip` (SHA-256 `5c97668e1a541599c8fb1179508bd093c9c15d7377acaba5911e338e027ff542`) + `.sha256`; earlier release https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1-month1 kept unchanged (no force-push); commits authored with the GitHub noreply address; both authors approved licences and publication (2026-12-16). Public access verified without authentication (see Publication) | — |
 | 8 | Weeks 5–8 plan, risks, named fallback | COMPLETE | Report §8 ("Plan B: small-model, sampled protocol") | — |
 | 9 | Report: ACM sigconf, 4 pages main text + references, English, real names | COMPLETE | `report/progress_report.pdf` (pages 1–4 main text, page 5 references; authors Muhammed Emir Ömür, Ecesu Aracı), `report/progress_report.tex`, `report/references.bib`; `report/progress_report_overleaf.zip` (clean build verified, text-identical) | — |
 | 10 | This checklist | COMPLETE | this file | — |
@@ -74,11 +74,15 @@ byte-identical to the saved ones, 1,034/1,034), and the saved prompt files are e
 
 ## Publication (2026-12-16)
 
-* Repository: https://github.com/EmirOmur/TR-SQL — release: https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1-month1
-* URLs added to the report (abstract, Reproducibility), `README.md`, `CITATION.cff` (`repository-code`) and the release notes.
-* The first published asset had a checksum file with Windows line endings (`sha256sum -c` failed on Linux; the ZIP itself
-  matched its hash). The archive was regenerated with LF checksum files (databases and sources byte-identical, offline
-  rebuild identical) and the asset was replaced; the SHA-256 above is the current one.
+* Repository: https://github.com/EmirOmur/TR-SQL
+* Current release: https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1.1-month1 — cut from the latest commit; assets `native_snapshot_2026-12-15.zip`
+  (SHA-256 `5c97668e1a541599c8fb1179508bd093c9c15d7377acaba5911e338e027ff542`) and its `.sha256`. Linked from the report (Reproducibility), `README.md` and the release notes;
+  `CITATION.cff` version 1.1.1 with `repository-code`.
+* Earlier release: https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1-month1 — tag kept unchanged (points to the first commit). Its asset was replaced once on publication
+  day because the first checksum file had Windows line endings (`sha256sum -c` failed on Linux; the ZIP matched its hash);
+  it now carries the same asset as v1.1.1-month1.
+* Verification method: anonymous HTTP requests (repository, release pages, raw files) and anonymous download of the
+  release assets followed by `sha256sum -c`, `SHA256SUMS` check and offline database rebuild (byte-identical).
 
 ## Manual actions for the team
 
