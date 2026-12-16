@@ -1,6 +1,7 @@
 # TR-SQL: A Turkish Text-to-SQL Benchmark and Error Analysis of LLMs
 
-**Muhammed Emir Ömür, Ecesu Aracı** — Hacettepe University, Department of Computer Engineering.
+**Muhammed Emir Ömür** (Department of Computer Engineering) and **Ecesu Aracı** (Department of Artificial Intelligence
+and Data Engineering), Hacettepe University, Ankara, Türkiye.
 CMP461 Database Management Systems research project (P7). Month-1 deliverables: `report/progress_report.pdf`
 (4-page progress report) and `MONTH1_FINAL_STATUS.md` (requirement checklist).
 

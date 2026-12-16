@@ -6,6 +6,7 @@ Inputs: results/month1_summary.json, results/dataset_validation.json,
 from __future__ import annotations
 
 import json
+from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -15,6 +16,12 @@ def fmt(x, d=1):
     if x is None:
         return "n/a"
     return f"{x:.{d}f}"
+
+
+def pct(count, n) -> str:
+    """100 * count / n from exact integers, rounded once (half-up) to one decimal."""
+    q = (Decimal(100) * Decimal(count) / Decimal(n)).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP)
+    return str(q)
 
 
 def breakable(sql: str) -> str:
@@ -60,11 +67,14 @@ def write_extra_tables(s):
         b = s["by_difficulty"][d]
         te = off.get("en", {}).get("TS_official", {}).get(d)
         tt = off.get("tr", {}).get("TS_official", {}).get(d)
-        T.append(f"{d} & {b['n']} & {fmt(b['ex_en'])} & {fmt(b['ex_tr'])} & {fmt(b['gap_pp'])} & "
-                 f"[{fmt(b['ci95'][0])}, {fmt(b['ci95'][1])}] & {fmt(te)} & {fmt(tt)}\\\\")
-    ci = s["bootstrap_95ci_gap_pp"]
-    T.append(f"\\midrule all & 500 & {fmt(s['ex_en'])} & {fmt(s['ex_tr'])} & {fmt(s['absolute_gap_pp'])} & "
-             f"[{fmt(ci[0])}, {fmt(ci[1])}] & {fmt(off.get('en', {}).get('TS_official', {}).get('all'))} & "
+        n, ce, ct, (lo, hi) = b["n"], b["en_correct"], b["tr_correct"], b["ci95_diff_counts"]
+        T.append(f"{d} & {n} & {pct(ce, n)} & {pct(ct, n)} & {pct(ce - ct, n)} & "
+                 f"[{pct(lo, n)}, {pct(hi, n)}] & {fmt(te)} & {fmt(tt)}\\\\")
+    N, lo, hi = s["n_items"], *s["bootstrap_95ci_diff_counts"]
+    ci = (pct(lo, N), pct(hi, N))
+    T.append(f"\\midrule all & 500 & {pct(s['en_correct'], N)} & {pct(s['tr_correct'], N)} & "
+             f"{pct(s['en_correct'] - s['tr_correct'], N)} & "
+             f"[{ci[0]}, {ci[1]}] & {fmt(off.get('en', {}).get('TS_official', {}).get('all'))} & "
              f"{fmt(off.get('tr', {}).get('TS_official', {}).get('all'))}\\\\")
     T += ["\\bottomrule\\end{tabular}}", "\\end{table}"]
     (rep / "hardness_table.tex").write_text("\n".join(T) + "\n", encoding="utf-8")
@@ -90,7 +100,7 @@ def write_extra_tables(s):
         for label, v in rows:
             T.append(f"{label} & & \\\\" if v is None else f"\\quad {label} & {v['n']} & {fmt(v['ex'])}\\\\")
         T.append(f"\\midrule All (v1.1) & {n['n']} & {fmt(n['ex'])}\\\\")
-        T.append(f"Fidelity-verified subset & {n['fidelity_verified_subset']['n']} & {fmt(n['fidelity_verified_subset']['ex'])}\\\\")
+        T.append(f"Hint results reproduced & {n['fidelity_verified_subset']['n']} & {fmt(n['fidelity_verified_subset']['ex'])}\\\\")
         T += ["\\bottomrule\\end{tabular}", "\\end{table}"]
         (rep / "native_results_table.tex").write_text("\n".join(T) + "\n", encoding="utf-8")
 
@@ -127,11 +137,12 @@ def main():
     s = json.loads((ROOT / "results" / "month1_summary.json").read_text(encoding="utf-8"))
     v = json.loads((ROOT / "results" / "dataset_validation.json").read_text(encoding="utf-8"))
     M = {}
-    M["ExEn"] = fmt(s["ex_en"])
-    M["ExTr"] = fmt(s["ex_tr"])
-    M["GapAbs"] = fmt(s["absolute_gap_pp"])
+    N = s["n_items"]
+    M["ExEn"] = pct(s["en_correct"], N)
+    M["ExTr"] = pct(s["tr_correct"], N)
+    M["GapAbs"] = pct(s["en_correct"] - s["tr_correct"], N)
     M["GapRel"] = fmt(s["relative_drop_pct"])
-    M["GapCILo"], M["GapCIHi"] = fmt(s["bootstrap_95ci_gap_pp"][0]), fmt(s["bootstrap_95ci_gap_pp"][1])
+    M["GapCILo"], M["GapCIHi"] = (pct(c, N) for c in s["bootstrap_95ci_diff_counts"])
     p = s["mcnemar_exact_p"]
     M["McNemarP"] = ("<10^{-4}" if p < 1e-4 else f"={p:.4f}" if p < 0.01 else f"={p:.3f}")
     for k, name in (("both_correct", "Both"), ("en_only", "EnOnly"), ("tr_only", "TrOnly"), ("both_wrong", "Neither")):
@@ -150,7 +161,8 @@ def main():
         M[f"ColPerm{L}"] = fmt(x["ex_colperm"])
     for d, D in (("easy", "Easy"), ("medium", "Medium"), ("hard", "Hard"), ("extra", "Extra")):
         b = s["by_difficulty"][d]
-        M[f"En{D}"], M[f"Tr{D}"], M[f"Gap{D}"] = fmt(b["ex_en"]), fmt(b["ex_tr"]), fmt(b["gap_pp"])
+        M[f"En{D}"], M[f"Tr{D}"] = pct(b["en_correct"], b["n"]), pct(b["tr_correct"], b["n"])
+        M[f"Gap{D}"] = pct(b["en_correct"] - b["tr_correct"], b["n"])
         M[f"N{D}"] = str(b["n"])
     M["FlipTurkishLetters"] = str(s["en_right_tr_wrong_with_turkish_letters_in_sql"])
     M["TrSqlTurkishLetters"] = str(s["tr_pred_sql_with_turkish_letters"])

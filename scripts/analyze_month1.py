@@ -17,6 +17,8 @@ import csv
 import json
 import math
 import random
+from decimal import ROUND_HALF_UP, Decimal
+from fractions import Fraction
 import statistics
 import sys
 from collections import Counter, defaultdict
@@ -57,6 +59,19 @@ def mcnemar_exact(b: int, c: int) -> float:
     return min(1.0, 2 * p)
 
 
+def paired_bootstrap_counts(en: list[int], tr: list[int], n_boot=10000, seed=42):
+    """Same resampling as paired_bootstrap, but returns the CI endpoints as exact count differences
+    (gap_pp = 100 * count / n), so the report can round once from exact values."""
+    rng = random.Random(seed)
+    n = len(en)
+    diffs = []
+    for _ in range(n_boot):
+        idx = [rng.randrange(n) for _ in range(n)]
+        diffs.append(sum(en[i] for i in idx) - sum(tr[i] for i in idx))
+    diffs.sort()
+    return diffs[int(0.025 * n_boot)], diffs[int(0.975 * n_boot) - 1]
+
+
 def paired_bootstrap(en: list[int], tr: list[int], n_boot=10000, seed=42):
     rng = random.Random(seed)
     n = len(en)
@@ -66,6 +81,11 @@ def paired_bootstrap(en: list[int], tr: list[int], n_boot=10000, seed=42):
         diffs.append(100 * (sum(en[i] for i in idx) - sum(tr[i] for i in idx)) / n)
     diffs.sort()
     return round(diffs[int(0.025 * n_boot)], 2), round(diffs[int(0.975 * n_boot) - 1], 2)
+
+
+def round1(x) -> str:
+    """Round an exact value (Fraction) half-up to one decimal, once."""
+    return str((Decimal(x.numerator) / Decimal(x.denominator)).quantize(Decimal("0.1"), rounding=ROUND_HALF_UP))
 
 
 def main():
@@ -91,6 +111,7 @@ def main():
     tr_only = sum(1 for e, t in zip(en, tr) if t and not e)
     neither = 500 - both - en_only - tr_only
     ci = paired_bootstrap(en, tr)
+    n_en_tr_diff = sum(en) - sum(tr)
     gap = ex_en - ex_tr
     summary = {
         "runs": {"en": den.name, "tr": dtr.name},
@@ -100,7 +121,8 @@ def main():
         "relative_drop_pct": None if ex_en == 0 else round(100 * gap / ex_en, 2),
         "paired": {"both_correct": both, "en_only": en_only, "tr_only": tr_only, "both_wrong": neither},
         "mcnemar_exact_p": mcnemar_exact(en_only, tr_only),
-        "bootstrap_95ci_gap_pp": ci, "bootstrap_resamples": 10000, "bootstrap_seed": 42,
+        "bootstrap_95ci_gap_pp": ci, "en_correct": sum(en), "tr_correct": sum(tr), "n_items": 500,
+        "bootstrap_95ci_diff_counts": list(paired_bootstrap_counts(en, tr)), "bootstrap_resamples": 10000, "bootstrap_seed": 42,
         "en": {}, "tr": {},
     }
     for lang, m, preds in (("en", men, pen), ("tr", mtr, ptr)):
@@ -129,7 +151,10 @@ def main():
         byd[d] = {"n": len(qs), "ex_en": round(100 * sum(e) / len(qs), 2), "ex_tr": round(100 * sum(t) / len(qs), 2),
                   "gap_pp": round(100 * (sum(e) - sum(t)) / len(qs), 2), "ci95": paired_bootstrap(e, t, 5000),
                   "en_only": sum(1 for x, y in zip(e, t) if x and not y),
-                  "tr_only": sum(1 for x, y in zip(e, t) if y and not x)}
+                  "tr_only": sum(1 for x, y in zip(e, t) if y and not x),
+                  # exact values for single rounding in the report (gap_pp = 100 * count / n)
+                  "en_correct": sum(e), "tr_correct": sum(t),
+                  "ci95_diff_counts": list(paired_bootstrap_counts(e, t, 5000))}
     summary["by_difficulty"] = byd
     # TR-specific failure signals among TR-wrong / EN-right pairs
     flips = [q for q in ids if pen[q]["execution_correct"] is True and ptr[q]["execution_correct"] is not True]
@@ -307,8 +332,11 @@ def main():
     trv = [byd[d]["ex_tr"] for d in ORDER] + [summary["ex_tr"]]
     ax.bar([i - 0.2 for i in x], env, 0.4, label="English", color="#2f6db5")
     ax.bar([i + 0.2 for i in x], trv, 0.4, label="Turkish", color="#d9822b")
-    for i, (e, t) in enumerate(zip(env, trv)):
-        ax.text(i, max(e, t) + 1.5, f"−{e - t:.1f}" if e >= t else f"+{t - e:.1f}", ha="center", fontsize=6.5)
+    # gap labels from exact counts (one rounding), identical to the report table
+    exact = [(byd[d]["en_correct"] - byd[d]["tr_correct"], byd[d]["n"]) for d in ORDER] + [(n_en_tr_diff, len(ids))]
+    for i, ((e, t), (c, n)) in enumerate(zip(zip(env, trv), exact)):
+        g = Fraction(100 * c, n)
+        ax.text(i, max(e, t) + 1.5, ("−" if g >= 0 else "+") + round1(abs(g)), ha="center", fontsize=6.5)
     ax.set_xticks(list(x), labels, fontsize=7)
     ax.set_ylabel("Execution accuracy (%)", fontsize=7)
     ax.set_ylim(0, 105)

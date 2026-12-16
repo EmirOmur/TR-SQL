@@ -1,6 +1,6 @@
 # MONTH1_FINAL_STATUS — TR-SQL (CMP461, P7), Month 1 (Weeks 1–4)
 
-Authors: **Muhammed Emir Ömür, Ecesu Aracı** — Hacettepe University, Department of Computer Engineering.
+Authors: **Muhammed Emir Ömür** (Department of Computer Engineering) and **Ecesu Aracı** (Department of Artificial Intelligence and Data Engineering), Hacettepe University, Ankara, Türkiye.
 Status as of 2026-12-16. Every number below comes from a saved result file (path given). Status values:
 COMPLETE / PARTIALLY COMPLETE / BLOCKED / NOT COMPLETE. Human attestations are listed separately from automated checks.
 
@@ -26,6 +26,7 @@ COMPLETE / PARTIALLY COMPLETE / BLOCKED / NOT COMPLETE. Human attestations are l
 | 7b | Public GitHub release | COMPLETE | Repository https://github.com/EmirOmur/TR-SQL (public, default branch `main`; built from the clean export `scripts/export_public_repo.py`, local paths redacted); current release https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1.1-month1 (cut from the latest commit) with `native_snapshot_2026-12-15.zip` (SHA-256 `5c97668e1a541599c8fb1179508bd093c9c15d7377acaba5911e338e027ff542`) + `.sha256`; earlier release https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1-month1 kept unchanged (no force-push); commits authored with the GitHub noreply address; both authors approved licences and publication (2026-12-16). Public access verified without authentication (see Publication) | — |
 | 8 | Weeks 5–8 plan, risks, named fallback | COMPLETE | Report §8 ("Plan B: small-model, sampled protocol") | — |
 | 9 | Report: ACM sigconf, 4 pages main text + references, English, real names | COMPLETE | `report/progress_report.pdf` (pages 1–4 main text, page 5 references; authors Muhammed Emir Ömür, Ecesu Aracı), `report/progress_report.tex`, `report/references.bib`; `report/progress_report_overleaf.zip` (clean build verified, text-identical) | — |
+| 9b | Final report consistency audit (2026-12-16) | COMPLETE | `reports/report_number_audit.md` (`scripts/verify_report_numbers.py`: 73 report values recomputed from raw predictions, official evaluator logs, baseline logs and the fidelity CSV — 0 mismatches); figure labels, Table 5 and text agree; 23/23 citations resolve | — |
 | 10 | This checklist | COMPLETE | this file | — |
 
 ## Results (actual)
@@ -40,9 +41,9 @@ Model: Qwen2.5-Coder-7B-Instruct, Ollama `qwen2.5-coder:7b` (GGUF Q4_K_M, digest
 
 * EN–TR gap: absolute **17.4 pp**; relative **22.5 %**; paired bootstrap 95 % CI [13.4, 21.4] (10,000 resamples,
   seed 42); exact McNemar p = 2.0e-16. Paired counts: both correct 282, EN only 104, TR only 17, both wrong 97.
-* EX gap by hardness (pp): easy 16.5, medium 17.8, hard 12.8, extra 21.9. Official TS gap: 21.6 pp.
+* EX gap by hardness (pp, from exact counts): easy 16.5, medium 17.8, hard 12.8, extra 22.0 (18/82 = 21.95…). Official TS gap: 21.6 pp.
 * Native-200: v1.0 as run 32.0 % (tr_029 credited only through two empty results); by DB istanbul_rayli 50.0,
-  izmir_ulasim 25.7, izmir_ilce 21.4; fidelity-verified subset (181) 32.0 %; case-folding items (29) 13.8 %.
+  izmir_ulasim 25.7, izmir_ilce 21.4; subset whose recorded authoring-time hint-query results are reproduced exactly (181) 32.0 %; case-folding items (29) 13.8 %.
 * The reviewer-metadata and approval updates of 2026-12-16 changed no prediction or score
   (`results/month1_summary.json` recomputed and compared: identical).
 
@@ -64,6 +65,20 @@ Model: Qwen2.5-Coder-7B-Instruct, Ollama `qwen2.5-coder:7b` (GGUF Q4_K_M, digest
 Redistribution check: OmniSQL's code repository states **no licence**, so no OmniSQL text is redistributed — the
 baseline script now reads the prompt template from the user's own checkout (hash-checked; regenerated prompts are
 byte-identical to the saved ones, 1,034/1,034), and the saved prompt files are excluded from the public repository.
+
+## Final audit corrections (2026-12-16; no data, gold SQL, prediction or review decision changed)
+
+* Double rounding fixed: per-hardness values were rounded to 2 decimals in the summary and then to 1 in the report.
+  Now every report value is rounded once from exact counts (new count fields in `results/month1_summary.json`; all
+  existing fields unchanged). Effects: extra-hard EX gap 21.9 → **22.0** (now equal to Figure 2); bootstrap CI bounds
+  easy [8.7, 24.4] → [8.7, 24.3] and hard [3.9, 23.1] → [3.8, 23.1]. No other number changed.
+* 181-item statement made precise: their *recorded authoring-time hint-query results are reproduced exactly* (not
+  "database content identical").
+* "500/700 unique ids" → unique ids for all 700 items (500 Spider, 200 native).
+* Case-folding plan: SQLite `LIKE` ignores collations and folds ASCII only, so the engine-side control combines a Turkish
+  collation (`=`, `ORDER BY`) with a Turkish-folding `like()` override.
+* Subtitle: "Interim Report, Month 1: Turkish Text-to-SQL Benchmark"; Ecesu Aracı's affiliation: Department of Artificial
+  Intelligence and Data Engineering, Hacettepe University, Ankara, Türkiye.
 
 ## Integrity notes
 

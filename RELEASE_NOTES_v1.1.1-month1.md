@@ -1,6 +1,6 @@
 # TR-SQL v1.1.1-month1 — Month-1 release
 
-Authors: Muhammed Emir Ömür, Ecesu Aracı (Hacettepe University, Department of Computer Engineering).
+Authors: Muhammed Emir Ömür (Department of Computer Engineering) and Ecesu Aracı (Department of Artificial Intelligence and Data Engineering), Hacettepe University, Ankara, Türkiye.
 
 Supersedes `v1.1-month1`, which is kept unchanged. Same datasets (Native-200 v1.1), results and native snapshot;
 this release is cut from the latest commit, which adds the repository/release URLs to the report, README and

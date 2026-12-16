@@ -166,30 +166,29 @@ warning: progress_report.tex:77:  -> ntxexa
 warning: progress_report.tex:79: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
 warning: native_db_table:10: 
 Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 8.0pt
-warning: progress_report.tex:123: Underfull \hbox (badness 2293) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 7649) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 4108) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 10000) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 10000) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 3930) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 2080) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 1394) in paragraph at lines 91--123
-warning: progress_report.tex:143: Underfull \hbox (badness 2828) in paragraph at lines 125--143
-warning: progress_report.tex:143: Underfull \hbox (badness 3199) in paragraph at lines 125--143
-warning: progress_report.tex:149: Underfull \hbox (badness 1648) in paragraph at lines 145--149
-warning: progress_report.tex:149: Underfull \hbox (badness 2753) in paragraph at lines 145--149
-warning: progress_report.tex:162: Underfull \hbox (badness 10000) in paragraph at lines 160--162
-warning: progress_report.tex:162: Underfull \hbox (badness 2726) in paragraph at lines 160--162
-warning: progress_report.tex:172: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:123: Underfull \hbox (badness 1117) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 1365) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 3965) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 3364) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 1342) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 1990) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: progress_report.tex:142: Underfull \hbox (badness 2828) in paragraph at lines 125--142
+warning: progress_report.tex:142: Underfull \hbox (badness 3199) in paragraph at lines 125--142
+warning: progress_report.tex:142: Underfull \vbox (badness 2443) has occurred while \output is active
+warning: progress_report.tex:148: Underfull \hbox (badness 1648) in paragraph at lines 144--148
+warning: progress_report.tex:148: Underfull \hbox (badness 2753) in paragraph at lines 144--148
+warning: progress_report.tex:161: Underfull \hbox (badness 10000) in paragraph at lines 159--161
+warning: progress_report.tex:161: Underfull \hbox (badness 2726) in paragraph at lines 159--161
+warning: progress_report.tex:171: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:174: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:174: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
 warning: failure_table:6: 
 Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 7.0pt
-warning: progress_report.tex:193: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:193: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
-warning: progress_report.tex:210: Underfull \hbox (badness 10000) in paragraph at lines 204--210
-warning: progress_report.tex:210: Underfull \hbox (badness 4859) in paragraph at lines 204--210
-warning: progress_report.tex:210: Underfull \hbox (badness 7168) in paragraph at lines 204--210
-warning: progress_report.tex:210: Underfull \vbox (badness 1226) has occurred while \output is active
-warning: progress_report.tex:239: Underfull \hbox (badness 1077) in paragraph at lines 224--239
+warning: progress_report.tex:209: Underfull \hbox (badness 10000) in paragraph at lines 203--209
+warning: progress_report.tex:209: Underfull \hbox (badness 4859) in paragraph at lines 203--209
+warning: progress_report.tex:209: Underfull \hbox (badness 7168) in paragraph at lines 203--209
+warning: progress_report.tex:235: Underfull \hbox (badness 1077) in paragraph at lines 220--235
 note: Running BibTeX on progress_report.aux ...
 note: warnings were issued by BibTeX; use --print and/or --keep-logs for details.
 note: Rerunning TeX because bibtex was run ...
@@ -360,31 +359,30 @@ warning: progress_report.tex:77:  -> ntxexa
 warning: progress_report.tex:79: Requested font "[LinLibertine_RB.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
 warning: native_db_table:10: 
 Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 8.0pt
-warning: progress_report.tex:123: Underfull \hbox (badness 2293) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 7649) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 4108) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 10000) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 10000) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 3930) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 2080) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 1394) in paragraph at lines 91--123
-warning: progress_report.tex:143: Underfull \hbox (badness 2828) in paragraph at lines 125--143
-warning: progress_report.tex:143: Underfull \hbox (badness 3199) in paragraph at lines 125--143
-warning: progress_report.tex:149: Underfull \hbox (badness 1648) in paragraph at lines 145--149
-warning: progress_report.tex:149: Underfull \hbox (badness 2753) in paragraph at lines 145--149
-warning: progress_report.tex:162: Underfull \hbox (badness 10000) in paragraph at lines 160--162
-warning: progress_report.tex:162: Underfull \hbox (badness 2726) in paragraph at lines 160--162
-warning: progress_report.tex:172: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:123: Underfull \hbox (badness 1117) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 1365) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 3965) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 4832) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 1342) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 1990) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: progress_report.tex:142: Underfull \hbox (badness 2828) in paragraph at lines 125--142
+warning: progress_report.tex:142: Underfull \hbox (badness 3199) in paragraph at lines 125--142
+warning: progress_report.tex:142: Underfull \vbox (badness 2443) has occurred while \output is active
+warning: progress_report.tex:148: Underfull \hbox (badness 1648) in paragraph at lines 144--148
+warning: progress_report.tex:148: Underfull \hbox (badness 2753) in paragraph at lines 144--148
+warning: progress_report.tex:161: Underfull \hbox (badness 10000) in paragraph at lines 159--161
+warning: progress_report.tex:161: Underfull \hbox (badness 2726) in paragraph at lines 159--161
+warning: progress_report.tex:171: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:174: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:174: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
 warning: failure_table:6: 
 Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 7.0pt
-warning: progress_report.tex:193: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:193: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
-warning: progress_report.tex:210: Underfull \hbox (badness 10000) in paragraph at lines 204--210
-warning: progress_report.tex:210: Underfull \hbox (badness 6268) in paragraph at lines 204--210
-warning: progress_report.tex:210: Underfull \hbox (badness 1609) in paragraph at lines 204--210
-warning: progress_report.tex:210: Underfull \hbox (badness 1043) in paragraph at lines 204--210
-warning: progress_report.tex:210: Underfull \vbox (badness 1226) has occurred while \output is active
-warning: progress_report.tex:239: Underfull \hbox (badness 1077) in paragraph at lines 224--239
+warning: progress_report.tex:209: Underfull \hbox (badness 10000) in paragraph at lines 203--209
+warning: progress_report.tex:209: Underfull \hbox (badness 6268) in paragraph at lines 203--209
+warning: progress_report.tex:209: Underfull \hbox (badness 1609) in paragraph at lines 203--209
+warning: progress_report.tex:209: Underfull \hbox (badness 1043) in paragraph at lines 203--209
+warning: progress_report.tex:235: Underfull \hbox (badness 1077) in paragraph at lines 220--235
 warning: progress_report.bbl:51: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
 warning: progress_report.bbl:56: Underfull \vbox (badness 10000) has occurred while \output is active
 warning: progress_report.bbl:335: Underfull \vbox (badness 10000) has occurred while \output is active
@@ -556,36 +554,35 @@ warning: progress_report.tex:77: Requested font "ntxexa" at 6.2pt
 warning: progress_report.tex:77:  -> ntxexa
 warning: native_db_table:10: 
 Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 8.0pt
-warning: progress_report.tex:123: Underfull \hbox (badness 2293) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 7649) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 4108) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 10000) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 10000) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 3930) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 2080) in paragraph at lines 91--123
-warning: progress_report.tex:123: Underfull \hbox (badness 1394) in paragraph at lines 91--123
-warning: progress_report.tex:143: Underfull \hbox (badness 1152) in paragraph at lines 125--143
-warning: progress_report.tex:143: Underfull \hbox (badness 5147) in paragraph at lines 125--143
-warning: progress_report.tex:143: Underfull \hbox (badness 1028) in paragraph at lines 125--143
-warning: progress_report.tex:149: Underfull \hbox (badness 1810) in paragraph at lines 145--149
-warning: progress_report.tex:149: Underfull \hbox (badness 2753) in paragraph at lines 145--149
-warning: progress_report.tex:162: Underfull \hbox (badness 10000) in paragraph at lines 160--162
-warning: progress_report.tex:162: Underfull \hbox (badness 2726) in paragraph at lines 160--162
-warning: progress_report.tex:172: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:123: Underfull \hbox (badness 1117) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 1365) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 3965) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 4832) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 1342) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \hbox (badness 1990) in paragraph at lines 91--123
+warning: progress_report.tex:123: Underfull \vbox (badness 10000) has occurred while \output is active
+warning: progress_report.tex:142: Underfull \hbox (badness 1152) in paragraph at lines 125--142
+warning: progress_report.tex:142: Underfull \hbox (badness 5147) in paragraph at lines 125--142
+warning: progress_report.tex:142: Underfull \hbox (badness 1028) in paragraph at lines 125--142
+warning: progress_report.tex:142: Underfull \vbox (badness 2443) has occurred while \output is active
+warning: progress_report.tex:148: Underfull \hbox (badness 1810) in paragraph at lines 144--148
+warning: progress_report.tex:148: Underfull \hbox (badness 2753) in paragraph at lines 144--148
+warning: progress_report.tex:161: Underfull \hbox (badness 10000) in paragraph at lines 159--161
+warning: progress_report.tex:161: Underfull \hbox (badness 2726) in paragraph at lines 159--161
+warning: progress_report.tex:171: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 8.0pt
+warning: progress_report.tex:174: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
+warning: progress_report.tex:174: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
 warning: failure_table:6: 
 Requested font "[Inconsolatazi4-Regular.otf]/OT:script=latn;language=dflt;+ss03;" at 7.0pt
-warning: progress_report.tex:193: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 9.0pt
-warning: progress_report.tex:193: Requested font "[LinBiolinum_R.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
-warning: progress_report.tex:210: Underfull \hbox (badness 10000) in paragraph at lines 204--210
-warning: progress_report.tex:210: Underfull \hbox (badness 6268) in paragraph at lines 204--210
-warning: progress_report.tex:210: Underfull \hbox (badness 1609) in paragraph at lines 204--210
-warning: progress_report.tex:210: Underfull \hbox (badness 1043) in paragraph at lines 204--210
-warning: progress_report.tex:210: Underfull \vbox (badness 1226) has occurred while \output is active
-warning: progress_report.tex:239: Underfull \hbox (badness 1077) in paragraph at lines 224--239
+warning: progress_report.tex:209: Underfull \hbox (badness 10000) in paragraph at lines 203--209
+warning: progress_report.tex:209: Underfull \hbox (badness 6268) in paragraph at lines 203--209
+warning: progress_report.tex:209: Underfull \hbox (badness 1609) in paragraph at lines 203--209
+warning: progress_report.tex:209: Underfull \hbox (badness 1043) in paragraph at lines 203--209
+warning: progress_report.tex:235: Underfull \hbox (badness 1077) in paragraph at lines 220--235
 warning: progress_report.bbl:51: Requested font "[LinLibertine_RI.otf]/OT:script=latn;language=dflt;+tnum;+lnum;mapping=tex-text;" at 7.0pt
-warning: progress_report.bbl:56: Underfull \vbox (badness 5302) has occurred while \output is active
+warning: progress_report.bbl:56: Underfull \vbox (badness 10000) has occurred while \output is active
 warning: progress_report.bbl:335: Underfull \vbox (badness 10000) has occurred while \output is active
 warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
 note: Running xdvipdfmx ...
-note: Writing `progress_report.pdf` (155.0146484375 KiB)
+note: Writing `progress_report.pdf` (153.3251953125 KiB)
 note: Skipped writing 4 intermediate files (use --keep-intermediates to keep them)

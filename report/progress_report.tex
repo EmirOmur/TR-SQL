@@ -10,12 +10,12 @@
 
 \begin{document}
 \title{TR-SQL: A Turkish Text-to-SQL Benchmark and Error Analysis of LLMs}
-\subtitle{Month-1 Progress Report (CMP461 Database Management Systems, Project P7)}
+\subtitle{Interim Report, Month 1: Turkish Text-to-SQL Benchmark}
 
 \author{Muhammed Emir Ömür}
-\affiliation{\institution{Hacettepe University, Department of Computer Engineering}\city{Ankara}\country{Turkey}}
+\affiliation{\department{Department of Computer Engineering}\institution{Hacettepe University}\city{Ankara}\country{Türkiye}}
 \author{Ecesu Aracı}
-\affiliation{\institution{Hacettepe University, Department of Computer Engineering}\city{Ankara}\country{Turkey}}
+\affiliation{\department{Department of Artificial Intelligence and Data Engineering}\institution{Hacettepe University}\city{Ankara}\country{Türkiye}}
 
 \begin{abstract}
 Text-to-SQL systems are evaluated almost exclusively in English, yet Turkish poses two distinct problems:
@@ -90,7 +90,7 @@ TR-SQL Native-200 & tr & tr (native) & tr & --\\\bottomrule
 \section{Benchmark Construction}
 \textbf{Spider-500 (EN/TR).} 500 of the 1,034 Spider-dev questions were drawn by seeded random sampling
 (\texttt{random.Random(42)}); official hardness labels were recomputed with
-the Spider evaluator (easy 115, medium 225, hard 78, extra 82; full dev: 248/446/174/166). All 500 Turkish
+the Spider evaluator (easy 115, medium 225, hard 78, extra 82; full dev: 248/446/174/166; Fig.~\ref{fig:stats}). All 500 Turkish
 translations were human-verified by Muhammed Emir Ömür (per-item \texttt{reviewer}, \texttt{translation\_status=human\_verified});
 schemas, databases and gold SQL are byte-identical to Spider (automatically checked against \texttt{dev.json}).
 \textbf{Native-200.} 200 questions written directly in Turkish; all 200 questions and their original gold SQL queries were
@@ -117,9 +117,9 @@ queries using each SQL operation; Native-200 is join- and subquery-heavier and u
 \end{figure*}
 \textbf{Human verification} is recorded per item (\texttt{yazan}, \texttt{dogrulayan}, \texttt{reviewer}) as a human
 attestation, separate from automated checks. \textbf{Automated validation.} Automated checks
-(\texttt{scripts/validate\_month1.py}) confirm 500/700 unique ids, present EN/TR questions, valid UTF-8 without mojibake,
+(\texttt{scripts/validate\_month1.py}) confirm unique ids for all 700 items (500 Spider, 200 native), present EN/TR questions, valid UTF-8 without mojibake,
 consistent difficulty labels, and 500/500 Spider and \RNatGoldOk/200 native gold queries executing read-only (v1.1: no empty
-gold result). Fig.~\ref{fig:stats} confirms the subset keeps Spider's hardness mix.
+gold result).
 
 \section{System Setup and Methodology}
 \textbf{Hardware/software.} Windows 11 laptop, NVIDIA RTX 4060 Laptop GPU (8\,GB), 15.6\,GB RAM; Python 3.11.15;
@@ -137,9 +137,8 @@ NULL/float handling, errors, timeouts, write attempts, fences and Turkish string
 \textbf{Reproducibility.} \texttt{scripts/run\_month1.sh} regenerates every number and figure; the official test-suite
 evaluator is run through a wrapper that removes a Windows hang (one \texttt{asyncio} event loop per query exhausted local
 ports) and enforces its 60\,s per-query limit, with scores identical to the unmodified evaluator on all 8 completed runs; each run stores config,
-environment, model digest, prompts, raw outputs and per-question results. Code (MIT), data (Spider-500 CC BY-SA 4.0,
-Native-200 CC BY 4.0) and results are public at \url{https://github.com/EmirOmur/TR-SQL}; the frozen native snapshot
-(sources, URLs, licences, SHA-256) is the asset of release \href{https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1.1-month1}{\texttt{v1.1.1-month1}}.
+environment, model digest, prompts, raw outputs and per-question results. Code (MIT), data and results are public
+(see abstract); the frozen native snapshot is an asset of release \href{https://github.com/EmirOmur/TR-SQL/releases/tag/v1.1.1-month1}{\texttt{v1.1.1-month1}}.
 
 \section{Published Baseline Reproduction}
 We reproduce Table~4 of OmniSQL~\cite{li2025omnisql}: Qwen2.5-Coder-7B-Instruct, Spider dev (all 1,034 questions),
@@ -194,7 +193,7 @@ contain Turkish letters in the generated SQL. \RResultsDiscussion
 \textbf{Native-200.} Under the same zero-shot protocol the model reaches \RNatEX\% EX on the 200 native questions
 (\RNatEXUlasim/\RNatEXIlce/\RNatEXRayli\% on transit/district/rail; \RNatEXKolay/\RNatEXOrta/\RNatEXZor/\RNatEXCokZor\% for
 kolay/orta/zor/çok zor) and \RNatEXCaseFold\% on the \RNatNCaseFold{} case-folding items; on the \RNatNVer{} items whose
-database content is verified identical to authoring time, EX is \RNatEXVer\%. All native numbers use v1.1; under v1.0 EX was
+recorded authoring-time hint-query results are reproduced exactly, EX is \RNatEXVer\%. All native numbers use v1.1; under v1.0 EX was
 \RNatEXvTen\%, one item higher only because tr\_029's empty gold result matched an empty prediction. Re-inferred on v1.1, the
 model writes \texttt{LIKE '\%Karya durağı\%'}, which misses the stored \texttt{KARYA DURAĞIMIZA} because SQLite's \texttt{LIKE}
 does not fold \texttt{ğ}/\texttt{Ğ}: exactly the DBMS-side failure targeted by RQ2. \RNativeDiscussion{}
@@ -209,15 +208,12 @@ Turkish value matching (tr\_029) and over-joins unrelated tables (tr\_013). Thes
 the Weeks 5--8 taxonomy will quantify them with two annotators.
 
 \section{Discussion and Limitations}
-These are Month-1, single-model, single-run results. Greedy decoding is deterministic per configuration, but
-variance across prompts and models is not yet measured. The model is 4-bit quantised. Single-database EX on
+These are single-model, single-run (greedy) results; variance across prompts and models is not yet measured. The model is 4-bit quantised. Single-database EX on
 Spider-500 can over-credit coincidental matches~\cite{zhong2020testsuite}; we therefore also report official TS on the
 same predictions, which confirms (and widens) the gap. Spider-500 does not exercise Turkish cell values
 (Spider data are English), so it isolates the linguistic side of RQ2; the database-specific side needs Native-200,
-which is not comparable to Spider-500 as a controlled language-only experiment (different schemas, domains and
-distributions). The native databases are reconstructions: 19 items depend on daily-republished sources whose
-authoring-time snapshot is lost, so their answers may differ from what the author saw (gold and predictions are
-still executed on the same database, so scoring is consistent). Time-dependent attributes are not modelled: in
+which is not a controlled language-only comparison. The native databases are reconstructions: 19 items depend on daily-republished sources whose
+authoring-time snapshot is lost (gold and predictions still run on the same database, so scoring is consistent). Time-dependent attributes are not modelled: in
 tr\_042 a \emph{ring line} is a route described as a ring service, so a line that runs as a ring only 06:00--09:00 is not counted.
 
 \section{Plan for Weeks 5--8, Risks and Fallback}\label{sec:plan}
@@ -227,9 +223,9 @@ zero-shot and 3-shot (fixed Spider-train exemplars, identical ids for EN/TR); re
 \textbf{W6:} two annotators label 250 sampled failures with a two-level taxonomy (linguistic: schema linking,
 morphology/suffix, lexical; DBMS: case folding, collation, encoding/normalisation, plus other/gold-issue).
 \textbf{W7:} controlled $2\times2$ ablation on Native-200 (collation-aware prompting $\times$ ASCII-normalised schema
-aliases), plus an engine-side control with a Turkish-aware collation UDF; Cohen's $\kappa$ after real double labelling;
-advisor check-in. \textbf{W8:} repeated runs (3 seeds with sampling) for variance, final paper, release, live demo.
-\textbf{Deliverables:} EX/TS per model, labelled errors with $\kappa$, ablation table, release.
+aliases), plus an engine-side control: a Turkish collation for \texttt{=}/\texttt{ORDER BY} and, since SQLite's \texttt{LIKE}
+ignores collations and folds ASCII only, a Turkish-folding \texttt{like()} override; Cohen's $\kappa$ after real double labelling.
+\textbf{W8:} repeated runs (3 seeds with sampling) for variance, final paper, release, live demo.
 \textbf{Risks.} (R1) Further drift of the daily-updated native sources; (R2) larger models do not fit 8\,GB VRAM or are too slow
 ($\approx$3\,s/question zero-shot, $\approx$10\,s with reasoning prompts); (R3) low annotator agreement.
 \textbf{Named fallback --- ``Plan B: small-model, sampled protocol''.} If R2 materialises, we switch to $\le$4B models

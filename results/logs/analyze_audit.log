@@ -1,0 +1,96 @@
+{
+ "ex_en": 77.2,
+ "ex_tr": 59.8,
+ "absolute_gap_pp": 17.4,
+ "relative_drop_pct": 22.54,
+ "paired": {
+  "both_correct": 282,
+  "en_only": 104,
+  "tr_only": 17,
+  "both_wrong": 97
+ },
+ "mcnemar_exact_p": 1.978617798661459e-16,
+ "bootstrap_95ci_gap_pp": [
+  13.4,
+  21.4
+ ],
+ "by_difficulty": {
+  "easy": {
+   "n": 115,
+   "ex_en": 88.7,
+   "ex_tr": 72.17,
+   "gap_pp": 16.52,
+   "ci95": [
+    8.7,
+    24.35
+   ],
+   "en_only": 22,
+   "tr_only": 3,
+   "en_correct": 102,
+   "tr_correct": 83,
+   "ci95_diff_counts": [
+    10,
+    28
+   ]
+  },
+  "medium": {
+   "n": 225,
+   "ex_en": 80.89,
+   "ex_tr": 63.11,
+   "gap_pp": 17.78,
+   "ci95": [
+    12.0,
+    24.0
+   ],
+   "en_only": 47,
+   "tr_only": 7,
+   "en_correct": 182,
+   "tr_correct": 142,
+   "ci95_diff_counts": [
+    27,
+    54
+   ]
+  },
+  "hard": {
+   "n": 78,
+   "ex_en": 73.08,
+   "ex_tr": 60.26,
+   "gap_pp": 12.82,
+   "ci95": [
+    3.85,
+    23.08
+   ],
+   "en_only": 13,
+   "tr_only": 3,
+   "en_correct": 57,
+   "tr_correct": 47,
+   "ci95_diff_counts": [
+    3,
+    18
+   ]
+  },
+  "extra": {
+   "n": 82,
+   "ex_en": 54.88,
+   "ex_tr": 32.93,
+   "gap_pp": 21.95,
+   "ci95": [
+    10.98,
+    32.93
+   ],
+   "en_only": 22,
+   "tr_only": 4,
+   "en_correct": 45,
+   "tr_correct": 27,
+   "ci95_diff_counts": [
+    9,
+    27
+   ]
+  }
+ },
+ "en_right_tr_wrong_status": {
+  "SUCCESS": 93,
+  "DATABASE_ERROR": 3,
+  "UNKNOWN_COLUMN": 8
+ }
+}
